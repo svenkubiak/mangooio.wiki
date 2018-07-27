@@ -14,3 +14,4 @@
 * [Filters](https://github.com/svenkubiak/mangooio/wiki/Filters)
 * [Forms](https://github.com/svenkubiak/mangooio/wiki/Forms)
 * [Session](https://github.com/svenkubiak/mangooio/wiki/Session)
+* [Flash](https://github.com/svenkubiak/mangooio/wiki/Flash) 
