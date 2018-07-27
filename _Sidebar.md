@@ -9,3 +9,4 @@
 * [Working with JSON](https://github.com/svenkubiak/mangooio/wiki/Working-with-JSON)
 * [Authentication](https://github.com/svenkubiak/mangooio/wiki/Authentication)
 * [Asset management](https://github.com/svenkubiak/mangooio/wiki/Asset-management)
+* [Templating](https://github.com/svenkubiak/mangooio/wiki/Templating)
