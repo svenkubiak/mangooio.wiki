@@ -1,7 +1,5 @@
 * [Home](https://github.com/svenkubiak/mangooio/wiki)
-  * Key features
-  * Libraries
-  * Versioning
+* Overview
 * Changelog
   * Latest		
   * 3.x.x	
