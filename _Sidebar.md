@@ -20,3 +20,4 @@
 * [Extensions](https://github.com/svenkubiak/mangooio/wiki/Extensions)
 * [Dependency injection](https://github.com/svenkubiak/mangooio/wiki/Dependency-injection)
 * [Sending emails](https://github.com/svenkubiak/mangooio/wiki/Sending-emails)
+* [Debian init.d script](https://github.com/svenkubiak/mangooio/wiki/Debian-init.d-script)
