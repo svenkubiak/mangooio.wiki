@@ -22,3 +22,58 @@ By convention, if on-the-fly minification is activated mangoo I/O will check for
 Once a file is changed, mangoo I/O will automatically minify the file. Already minified files, for example jquery.min.js will not be minified again. The on-the-fly minification will create a file with the same name, ending with .min.css or .min.js.
 
 Of course you can configure the folder for the CSS and JS files in your application. See Configuration options for more information about this.
+
+## Preprocessing SASS and LESS
+
+When in dev mode, mangoo I/O offers you the ability to preprocess SASS and LESS resources on-the-fly, giving a front-end developer the opportunity to work in the raw SASS and LESS files and have the raw CSS file available for minification or raw use in a template in the framework.
+
+By default preprocessing of SASS and LESS files is disabled and has to be enabled with the following options
+
+```
+application:
+    preprocess:
+          less     : true
+          sass     : true
+```
+
+By convention, if on-the-fly preprocessing is activated mangoo I/O will check for changes in all files ending with .sass or .less which are located in the following folder or and of its sub-folder
+
+```
+/src/main/resources/files/
+```
+
+Once a file is changed, mangoo I/O will automatically preprocess the file and create a corresponding file with the same name and .css as ending. Already existing files will be overwriten. The output files will, by convention, be placed in the following folder
+
+```
+/src/main/resources/files/assets/stylsheet
+```
+
+## Maven goals
+
+Asset minification and preprocessing of SASS/LESS files can not only be done on-the-fly in developement mode, but also via Maven goals, e.g. in your build process.
+
+The following command minifies CSS and JS files
+
+```
+mvn mangooio:minify
+```
+
+The following command preprocesses SASS/LESS files
+
+```
+mvn mangooio:preprocess
+```
+
+Please note, that all preprocessed SASS/LESS and minified CSS files will, by convention, result in a file with the same name as the SASS/LESS/CSS file and a .min.css suffix in the following folder
+
+```
+/src/main/resources/files/assets/stylesheet
+```
+
+Minified JS files will will, by conecntion, result in a file with the same name as the JS file and a .min.js suffice in the following folder
+
+```
+/src/main/resources/files/assets/javascript
+```
+
+If you are using minification and preprocessing it is mandatory to first use preprocessing and do minification in a second step.
