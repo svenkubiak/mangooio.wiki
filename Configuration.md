@@ -48,7 +48,7 @@ config.getString("application.minify.js");
 config.getString(Key.APPLICATION_MINIFY_JS);
 ```
 
-# Modes
+## Modes
 
 By convention, mangoo I/O offers three configuration modes: dev, test and prod. The dev mode is automatically activated when you start your mangoo I/O application with the Maven plugin for local development.
 
@@ -95,7 +95,7 @@ If no mode specific configuration is available, mangoo I/O will look up the defa
 
 In other words, by convention all default values are for the prod mode and will be overwritten, when a mode specific value is found. 
 
-# Encrypted values
+## Encrypted values
 
 All configuration values in the application.yaml configuration file can be encrypted using AES256 encryption. The values will be decrypted once the application starts an will be kept decrypted in-memory as long as the application runs.
 
@@ -127,7 +127,7 @@ The value within the brackets has to be the AES encrypted value. Please note, th
 
 It is recommended to use the build-in encryption functions to create the encrypted values, see [admin interface tools page](https://docs.mangoo.io/administration.html).
 
-# Default values
+## Default values
 
 T
 his is an overview of the out-of-thebox configuration options for the application.yaml and their default values, if the properties are not configured in the application.yaml file.
@@ -185,7 +185,7 @@ his is an overview of the out-of-thebox configuration options for the applicatio
 | smtp.ssl | Wether or not to use SSL with your SMTP server | false |
 | undertow.maxentitysize | The maximum limit of an entity size in byte | 4194304 |
 
-# JVM arguments
+## JVM arguments
 
 mangoo I/O offers the option to pass any configuration value as JVM arugment. In order to use this functionality, you need to set a specific value at the property in the application.yaml configuration file. See the following example:
 
