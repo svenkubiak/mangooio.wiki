@@ -1,0 +1,1 @@
+mangoo I/O uses the [Quartz Scheduler Framework](http://quartz-scheduler.org/) for creating and executing periodic tasks. The integration comes in two flavors: automatic scheduler start and manual scheduler start. Where the automatic scheduling is the default way of using the quartz scheduler.
