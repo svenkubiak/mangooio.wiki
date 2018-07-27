@@ -24,3 +24,4 @@
 * [Routing](https://github.com/svenkubiak/mangooio/wiki/Routing)
 * [Administration](https://github.com/svenkubiak/mangooio/wiki/Administration)
 * [Internationalization](https://github.com/svenkubiak/mangooio/wiki/Internationalization)
+* [Caching](https://github.com/svenkubiak/mangooio/wiki/Caching)
