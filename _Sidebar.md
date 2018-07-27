@@ -7,3 +7,4 @@
 * [Controllers](https://github.com/svenkubiak/mangooio/wiki/Controllers)
 * [Scheduler](https://github.com/svenkubiak/mangooio/wiki/Scheduler)
 * [Working with JSON](https://github.com/svenkubiak/mangooio/wiki/Working-with-JSON)
+* [Authentication](https://github.com/svenkubiak/mangooio/wiki/Authentication)
