@@ -1,4 +1,4 @@
-### Version 4.15.0
+## Version 4.15.0
 
 Unreleased
 
@@ -13,7 +13,7 @@ Unreleased
   * jose4j 0.6.3 -&gt; 0.6.4
   * mockito-core 2.19.0 -&gt; 2.19.1
 
-### Version 4.14.0
+## Version 4.14.0
 
 Released at 01.07.2018
 
@@ -34,7 +34,7 @@ Released at 01.07.2018
   * selenium-java 3.12.0 -&gt; 3.13.0
   * awaitility 3.1.0 -&gt; 3.1.1
 
-### Version 4.13.0
+## Version 4.13.0
 
 Released at 18.05.2018
 
@@ -52,7 +52,7 @@ Released at 18.05.2018
   * mockito-core 2.18.0 -&gt; 2.18.3
   * cactoo 0.30.0 -&gt; 0.33.0
 
-### Version 4.12.0
+## Version 4.12.0
 
 Released at 14.04.2018
 
@@ -71,7 +71,7 @@ Released at 14.04.2018
   * jsass 5.5.6 -&gt; 5.7.0
   * freemarker 2.3.27-incubation -&gt; 2.3.28
 
-### Version 4.11.0
+## Version 4.11.0
 
 Released at 15.03.2018
 
@@ -92,7 +92,7 @@ Released at 15.03.2018
   * scribe-java 5.2.0-java7again -&gt; 5.3.0
   * maven-core 3.5.2 -&gt; 3.5.3
 
-### Version 4.10.0
+## Version 4.10.0
 
 Released at 31.01.2018
 
@@ -114,7 +114,7 @@ Released at 31.01.2018
   * jsass 5.5.4 -&gt; 5.5.5
   * zxing 3.3.1 -&gt; 3.3.2
 
-### Version 4.9.0
+## Version 4.9.0
 
 Released at 21.12.2017
 
@@ -132,7 +132,7 @@ Released at 21.12.2017
   * mockito-core 2.12.0 -&gt; 2.13.0
   * jackson-databind 2.9.2 -&gt; 2.9.3
 
-### Version 4.8.0
+## Version 4.8.0
 
 Release at 17.11.2017
 
@@ -150,19 +150,19 @@ Release at 17.11.2017
   * mockito-core 2.11.0 -&gt; 2.12.0
   * htmlunit-driver 2.27 -&gt; 2.28 
 
-### Version 4.7.2
+## Version 4.7.2
 
 Released at 05.11.2017
 
 * Fixed bug that did not load env specific Log4J2 configuration \(svenkubiak\)
 
-### Version 4.7.1
+## Version 4.7.1
 
 Released at 01.11.2017
 
 * [\#329](https://github.com/svenkubiak/mangooio/issues/329) Fixed bug with custom appenders and Log4J2 configuration \(svenkubiak\)
 
-### Version 4.7.0
+## Version 4.7.0
 
 Released at 25.10.2017
 
@@ -181,7 +181,7 @@ Released at 25.10.2017
   * maven-core 3.5.0 -&gt; 3.5.2
   * zxing 3.3.0 -&gt; 3.3.1
 
-### Version 4.6.0
+## Version 4.6.0
 
 Released at 05.09.2017
 
@@ -203,7 +203,7 @@ Released at 05.09.2017
   * freemarker-java8 1.1.5 -&gt; 1.2.0
   * log4j 2.8.2 -&gt; 2.9.0
 
-### Version 4.5.0
+## Version 4.5.0
 
 Released at 10.07.2017
 
@@ -227,13 +227,13 @@ Released at 10.07.2017
   * governator 1.17.2 -&gt; 1.17.4    
   * htmlunit-driver 2.26 -&gt; 2.27   
 
-### Version 4.4.1
+## Version 4.4.1
 
 Released at 19.05.2017
 
 * Fixed bug in archetype generation \(svenkubiak\)
 
-### Version 4.4.0
+## Version 4.4.0
 
 Released at 02.05.2017
 
@@ -262,26 +262,26 @@ Released at 02.05.2017
   * fast-classpath-scanner 2.0.18 -&gt; 2.0.19
   * greenmail 1.5.3 -&gt; 1.5.4
 
-### Version 4.3.3
+## Version 4.3.3
 
 Released at 21.04.2017
 
 * Fixed concurrency issue in JSON serializer \(svenkubiak, gowthaman-basuvaraj\)
 
-### Version 4.3.2
+## Version 4.3.2
 
 Released at 10.04.2017
 
 * Fixed bug that resulted in not decrypting all encrypted config values in some cases \(svenkubiak\)
 
-### Version 4.3.1
+## Version 4.3.1
 
 Released at 07.04.2017
 
 * [\#284](https://github.com/svenkubiak/mangooio/issues/284) Fixed NPE in CookieParser \(svenkubiak\)
 * [\#282](https://github.com/svenkubiak/mangooio/issues/282) Fixed failing decryption of encrypted config values \(svenkubiak\)
 
-### Version 4.3.0
+## Version 4.3.0
 
 Released at 31.03.2017
 
@@ -297,14 +297,14 @@ Released at 31.03.2017
   * freemarker 2.3.25-incubating -&gt; 2.3.26-incubating
   * jsass 5.4.3 -&gt; 5.5.0
 
-### Version 4.2.1
+## Version 4.2.1
 
 Released at 13.03.2017
 
 * [\#264](https://github.com/svenkubiak/mangooio/issues/264) Fixed bug when controllers where located in sub-package \(svenkubiak\) 
 * [\#267](https://github.com/svenkubiak/mangooio/issues/267) Fixed/Refactored not working location attribute \(svenkubiak\) 
 
-### Version 4.2.0
+## Version 4.2.0
 
 Released at 03.03.2017
 
@@ -324,13 +324,13 @@ Released at 03.03.2017
   * commons-validator 1.5.1 -&gt; 1.6 
   * htmlunit-driver 2.24 -&gt; 2.25
 
-### Version 4.1.1
+## Version 4.1.1
 
 Released at 27.02.2017
 
 * Fixed NPE when request parameter is missing \(svenkubiak\)
 
-### Version 4.1.0
+## Version 4.1.0
 
 Released at 06.02.2017
 
@@ -354,7 +354,7 @@ Released at 06.02.2017
   * scribejava-apis 3.4.1 -&gt; 4.0.0
   * scribejava-core 3.4.1 -&gt; 4.0.0
 
-### Version 4.0.0
+## Version 4.0.0
 
 Released at 30.12.2016
 
@@ -388,20 +388,20 @@ Released at 30.12.2016
   * scribejava-apis 3.2.0 -&gt; 3.4.1
   * scribejava-core 3.2.0 -&gt; 3.4.1
 
-### Version 3.12.0
+## Version 3.12.0
 
 Released at 21.04.2017
 
 * Fixed concurrency issue in JSON serializer
 * Version bumps \(svenkubiak\)
 
-### Version 3.11.0
+## Version 3.11.0
 
 Released at 06.02.2017
 
 * Version bumps \(svenkubiak\)
 
-### Version 3.10.0
+## Version 3.10.0
 
 Released at 15.12.2016
 
@@ -422,7 +422,7 @@ Released at 15.12.2016
   * mockito-core 2.3.4 -&gt; 2.7.0
   * bcprov-jdk15on 1.55 -&gt; 1.56
 
-### Version 3.9.0
+## Version 3.9.0
 
 Released at 26.10.2016
 
@@ -444,14 +444,14 @@ Released at 26.10.2016
   * mockito-core 2.1.0-RC.2 -&gt; 2.2.9
   * htmlunit-driver 2.23 -&gt; 2.23.2
 
-### Version 3.8.1
+## Version 3.8.1
 
 Released at 19.10.2016
 
 * [\#227](https://github.com/svenkubiak/mangooio/issues/227) Response.andContentType now sets the header accordingly \(svenkubiak\)
 * Crypto key now only accepts ASCII characters \(svenkubiak\)
 
-### Version 3.8.0
+## Version 3.8.0
 
 Released at 30.09.2016
 
@@ -473,14 +473,14 @@ Released at 30.09.2016
   * fast-classpath-scanner 2.0.1 -&gt; 2.0.3
   * jjwt 0.6.0 -&gt; 0.7.0
 
-### Version 3.7.1
+## Version 3.7.1
 
 Released at 05.09.2016
 
 * Fixed missing log4j2.yaml file in archetype \(svenkubiak\)
 * Fixed missing dependency when using fluentlenium \(svenkubiak\)
 
-### Version 3.7.0
+## Version 3.7.0
 
 Released at 31.08.2016
 
@@ -500,7 +500,7 @@ Released at 31.08.2016
   * jackson-databind 2.8.1 -&gt; 2.8.2
   * jackson-dataformat-yaml 2.8.1 -&gt; 2.8.2
 
-### Version 3.6.0
+## Version 3.6.0
 
 Released at 18.08.2016
 
@@ -512,7 +512,7 @@ Released at 18.08.2016
   * jersey-media-sse 2.23.1 -&gt; 2.23.2
   * mockito-beta 2.0.89-beta -&gt; 2.0.106-beta
 
-### Version 3.5.0
+## Version 3.5.0
 
 Released at 25.07.2016
 
@@ -530,7 +530,7 @@ Released at 25.07.2016
   * jackson-databind 2.8.0 -&gt; 2.8.1
   * jackson-dataformat-yaml 2.8.0 -&gt; 2.8.1
 
-### Version 3.4.0
+## Version 3.4.0
 
 Released at 07.07.2016
 
@@ -557,7 +557,7 @@ Released at 07.07.2016
 
   * jackson-dataformat-yaml 2.7.5 -&gt;2.8.0
 
-### Version 3.3.0
+## Version 3.3.0
 
 Released at 17.06.2016
 
@@ -573,7 +573,7 @@ Released at 17.06.2016
   * jackson-dataformat-yaml 2.7.4 -&gt;2.7.5
   * jsass 5.1.1 -&gt; 5.2.0
 
-### Version 3.2.0
+## Version 3.2.0
 
 Released at 06.06.2016
 
@@ -584,13 +584,13 @@ Released at 06.06.2016
   * undertow-core 1.3.22.Final -&gt; 1.3.23.Final
   * boon-json 0.6.1 -&gt; 0.6.2
 
-### Version 3.1.1
+## Version 3.1.1
 
 Released at 06.06.2016
 
 * Fixed bug in metrics – Listener now only tracks non Admin UI calls \(svenkubiak\)
 
-### Version 3.1.0
+## Version 3.1.0
 
 Released at 02.06.2016
 
@@ -608,7 +608,7 @@ Released at 02.06.2016
   * log4j-core 2.5 -&gt; 2.6
   * mockito-core 2.0.53-beta -&gt; 2.0.54-beta
 
-### Version 3.0.0
+## Version 3.0.0
 
 Released at 18.05.2016
 
@@ -634,13 +634,13 @@ Released at 18.05.2016
   * jackson-dataformat-yaml 2. 7.3 -&gt; 2.7.4
   * jackson-databind 2.7.3 -&gt; 2.7.4
 
-### Version 2.6.1
+## Version 2.6.1
 
 Released at 17.04.2016
 
 * [\#163](https://github.com/svenkubiak/mangooio/issues/163) Fixed dependency cycle bug when using mangoo-test-utilities \(svenkubiak\)
 
-### Version 2.6.0
+## Version 2.6.0
 
 Released at 15.04.2016
 
@@ -660,13 +660,13 @@ Released at 15.04.2016
   * dsituils 2.3.0 -&gt; 2.3.2
   * mockito 2.0.44-Beta -&gt; 2.0.46-Beta
 
-### Version 2.5.1
+## Version 2.5.1
 
 Released at 20.03.2016
 
 * Documentation fix
 
-### Version 2.5.0
+## Version 2.5.0
 
 * [\#160](https://github.com/svenkubiak/mangooio/issues/160) Fixed ClassCastException in OAuthLoginFilter \(svenkubiak\)
 * [\#159](https://github.com/svenkubiak/mangooio/issues/159) Added authenticity token and form for Pebble \(svenkubiak
@@ -682,14 +682,14 @@ Released at 20.03.2016
   * json-path 2.1.0 -&gt; 2.2.0
   * fleunt-hc 4.5.1 -&gt; 4.5.2
 
-### Version 2.4.1
+## Version 2.4.1
 
 Released at 23.02.2016
 
 * [\#157](https://github.com/svenkubiak/mangooio/issues/157) Fixed bug that prevented authentication wrong showing an error \(svenkubiak\)
 * Added additional methods for mapping collections in JSONUtils \(svenkubiak\)
 
-### Version 2.4.0
+## Version 2.4.0
 
 Released at 20.02.2016
 
@@ -710,13 +710,13 @@ Released at 20.02.2016
   * snakeyaml 1.16 -&gt; 1.17
   * jetty-websocket 8.1.18.v20150929 -&gt; 8.1.19.v20160209
 
-### Version 2.3.1
+## Version 2.3.1
 
 Released at 27.01.2016
 
 * Fxed bug when config injector was initialized in application start \(svenkubiak\)
 
-### Version 2.3.0
+## Version 2.3.0
 
 Released at 26.01.2016
 
@@ -737,7 +737,7 @@ Released at 26.01.2016
   * mockito 2.0.36-Beta -&gt; 2.0.40-Beta
   * dsiutils 2.2.5 -&gt; 2.2.6
 
-### Version 2.2.0
+## Version 2.2.0
 
 Released at 10.01.2016
 
@@ -753,7 +753,7 @@ Released at 10.01.2016
   * bcprov-jdk15on 1.53 -&gt; 1.54
   * mockito 2.0.33-Beta -&gt; 2.0.36-Beta
 
-### Version 2.1.0
+## Version 2.1.0
 
 Released at 21.12.2015
 
@@ -769,7 +769,7 @@ Released at 21.12.2015
   * log4j 2.4.1 -&gt; 2.5
   * mockito 2.0.31-Beta -&gt; 2.0.33-Beta
 
-### Version 2.0.2
+## Version 2.0.2
 
 Released at 17.12.2015
 
@@ -779,13 +779,13 @@ Released at 17.12.2015
 * Sonar refactorings \(svenkubiak\)
 * Updated documentation \(svenkubiak\)
 
-### Version 2.0.1
+## Version 2.0.1
 
 Released at 13.12.2015
 
 * Fixed bug in documentation asciidoc file \(svenkubiak\)
 
-### Version 2.0.0
+## Version 2.0.0
 
 Released at 13.12.2015
 
