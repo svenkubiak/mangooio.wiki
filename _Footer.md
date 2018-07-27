@@ -1,1 +1,1 @@
-mangoo I/O 2015-2018 | @mangooio | contact@mangoo.io
+mangoo I/O 2015-2018 | [@mangoo](https://twitter.com/mangoo_io) | contact@mangoo.io
