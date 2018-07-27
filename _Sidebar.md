@@ -1,9 +1,9 @@
 * Home
-** Key features
-** Libraries
-** Versioning
-*Changelog
-** Latest		
-** 3.x.x	
-** 2.x.x		
-** 1.x.x
+  * Key features
+  * Libraries
+  * Versioning
+* Changelog
+  * Latest		
+  * 3.x.x	
+  * 2.x.x		
+  * 1.x.x
