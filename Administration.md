@@ -42,3 +42,11 @@ The admin interfaces also contain a JSON based health check which gives you info
 
 This URL has also be authenticated using the previously set Basic authentication.
 
+## Sanity checks
+
+Upon application start mangoo I/O performs a variety of sanity checks on the application configuration. These checks are display in the application startup logs and in the administrative interface (if enabled).
+
+![Dashboard](sanitychecksdashboard.png)
+![Logs](sanitycheckslog.png)
+
+Please take the outputs seriously as they are important for the security of your application.
