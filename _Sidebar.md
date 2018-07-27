@@ -18,3 +18,4 @@
 * [Debugging](https://github.com/svenkubiak/mangooio/wiki/Debugging)
 * [Testing](https://github.com/svenkubiak/mangooio/wiki/Testing)
 * [Extensions](https://github.com/svenkubiak/mangooio/wiki/Extensions)
+* [Dependency injection](https://github.com/svenkubiak/mangooio/wiki/Dependency-injection)
