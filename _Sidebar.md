@@ -16,3 +16,4 @@
 * [Session](https://github.com/svenkubiak/mangooio/wiki/Session)
 * [Flash](https://github.com/svenkubiak/mangooio/wiki/Flash) 
 * [Debugging](https://github.com/svenkubiak/mangooio/wiki/Debugging)
+* [Testing](https://github.com/svenkubiak/mangooio/wiki/Testing)
