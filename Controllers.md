@@ -233,3 +233,11 @@ X-Response-Header: 2 ms
 
 This works for all mapped controller routes, except resources, websockets, binary content and server sent events.
 
+## Response headers
+
+mangoo I/O ships with some predifined headers that are send with the response to the client. For example:
+```
+X-ContentType = nosniff
+X-Frame-Options = DENY
+```
+These headers can customized through your application.yaml file using the appropriate config keys. Check the default values on how to set custom headers.
