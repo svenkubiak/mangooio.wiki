@@ -26,3 +26,4 @@
 * [Internationalization](https://github.com/svenkubiak/mangooio/wiki/Internationalization)
 * [Caching](https://github.com/svenkubiak/mangooio/wiki/Caching)
 * [Lifecycle](https://github.com/svenkubiak/mangooio/wiki/Lifecycle)
+* [Logging](https://github.com/svenkubiak/mangooio/wiki/Logging)
