@@ -42,7 +42,7 @@ Now open your default web browser an say hello to your first mangoo I/O applicat
 http://localhost:8080
 ```
 
-#### Using hot-compiling in dev mode
+## Using hot-compiling in dev mode
 
 When in dev mode mangoo I/O supports hot-compiling. This means, that when you change a source file in your IDE of choice the changes are available more or less instantly \(in most cases in less than a second\). As mangoo I/O relies on Java 8, it is important that the files are compiled with the correct flags specific to Java 8. To be more precise, mangoo I/O relies on the parameter flag that enables easy lookup of method parameters.
 
@@ -62,7 +62,7 @@ If you don’t do this, mangoo I/O won’t pass request parameters to your contr
 
 **This is only required in dev mode, as compilation in all other modes is done via Maven and the correct flags are set via the Maven compiler plugin.**
 
-# Structure
+## Structure of an application
 
 If you have created a new mangoo I/O application via the maven archetype, this is the basic file structure of the application
 
