@@ -1,6 +1,6 @@
 mangoo I/O comes with a build in administrative interface, which enables you acces to certain data of the Framework like metrics, cache, scheduler, logger configuration, etc.
 
-![Administration interface](admininterface.png)
+
 
 The administrative interface is disabled by default and needs to be enabled through the following configuration value in the application.yaml file.
 
