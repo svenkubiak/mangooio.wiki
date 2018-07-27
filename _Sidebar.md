@@ -2,7 +2,6 @@
 * [Overview](https://github.com/svenkubiak/mangooio/wiki/Overview)
 * [Changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog)
 * [Migrations](https://github.com/svenkubiak/mangooio/wiki/Migration)
-
 * [Basics](https://github.com/svenkubiak/mangooio/wiki/Basics)
 * [Configuration](https://github.com/svenkubiak/mangooio/wiki/Configuration)
 * [Routing](https://github.com/svenkubiak/mangooio/wiki/Routing)
