@@ -1,4 +1,4 @@
-### Key features
+## Key features
 
 Here are some key features of mangoo I/O in a nutshell:
 
@@ -24,7 +24,7 @@ Here are some key features of mangoo I/O in a nutshell:
 
 One main focus of mangoo I/O was to have a very good and well documented code base. Therefore, mangoo I/O is constantly checked against [SonarQube](http://www.sonarqube.org/) with a rule set of more than 1100 checks. Additionally each build is checked against [Loader.io](http://loader.io/) to ensure, that code changes do not decrease the framework performance.
 
-### Libraries
+## Libraries
 
 Here are some used libraries and their purpose in mangoo I/O.
 
@@ -41,7 +41,7 @@ Here are some used libraries and their purpose in mangoo I/O.
 * [Bouncy Castle](https://www.bouncycastle.org/) – Strong cryptography
 * And many more …
 
-### Versioning
+## Versioning
 
 mangoo I/O will be maintained under the Semantic Versioning guidelines as much as possible.
 
