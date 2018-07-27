@@ -5,3 +5,4 @@
 * [Basics](https://github.com/svenkubiak/mangooio/wiki/Basics)
 * [Configuration](https://github.com/svenkubiak/mangooio/wiki/Configuration)
 * [Controllers](https://github.com/svenkubiak/mangooio/wiki/Controllers)
+* [Scheduler](https://github.com/svenkubiak/mangooio/wiki/Scheduler)
