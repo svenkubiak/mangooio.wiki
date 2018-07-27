@@ -11,3 +11,4 @@
 * [Asset management](https://github.com/svenkubiak/mangooio/wiki/Asset-management)
 * [Templating](https://github.com/svenkubiak/mangooio/wiki/Templating)
 * [Async](https://github.com/svenkubiak/mangooio/wiki/Async)
+* [Filters](https://github.com/svenkubiak/mangooio/wiki/Filters)
