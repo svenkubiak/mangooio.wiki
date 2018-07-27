@@ -7,10 +7,7 @@
   * 3.x.x	
   * 2.x.x		
   * 1.x.x
-* Migrations
-  * Latest		
-  * 3.x.x	
-  * 2.x.x
+* [Migrations](https://github.com/svenkubiak/mangooio/wiki/Migration)
 * Basics
   * Your first application
   * Structure
