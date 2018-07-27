@@ -22,3 +22,5 @@
 * [Sending emails](https://github.com/svenkubiak/mangooio/wiki/Sending-emails)
 * [Debian init.d script](https://github.com/svenkubiak/mangooio/wiki/Debian-init.d-script)
 * [Routing](https://github.com/svenkubiak/mangooio/wiki/Routing)
+* [Administration](https://github.com/svenkubiak/mangooio/wiki/Administration)
+* [Internationalization](https://github.com/svenkubiak/mangooio/wiki/Internationalization)
