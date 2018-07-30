@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#371](https://github.com/svenkubiak/mangooio/issues/371) Provide a charset for the template based emails \(wildunne\)
 * Version bumps \(svenkubiak\)
   * cactoo 0.35 -&gt; 0.36
   * fluentlenium 3.6.0 -&gt; 3.6.1
