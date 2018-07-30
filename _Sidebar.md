@@ -1,4 +1,4 @@
-Announcements
+[Announcements](https://github.com/svenkubiak/mangooio/wiki/Announcements)
 
 * [Home](https://github.com/svenkubiak/mangooio/wiki)
 * [Changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog)
