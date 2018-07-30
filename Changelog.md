@@ -1,6 +1,6 @@
 ## Version 4.15.0
 
-Unreleased
+Released at 30.07.2015
 
 * [\#374](https://github.com/svenkubiak/mangooio/issues/371) Pass messages from attachment to controller \(wildunne\)
 * [\#371](https://github.com/svenkubiak/mangooio/issues/371) Provide a charset for the template based emails \(wildunne\)
