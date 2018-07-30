@@ -1,6 +1,9 @@
 [Home](https://github.com/svenkubiak/mangooio/wiki)
+
 [Announcements](https://github.com/svenkubiak/mangooio/wiki/Announcements)
+
 [Changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog)
+
 [Migrations](https://github.com/svenkubiak/mangooio/wiki/Migration)
 
 * [Getting started](https://github.com/svenkubiak/mangooio/wiki/Basics)
