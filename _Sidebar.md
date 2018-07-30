@@ -1,9 +1,9 @@
+[Home](https://github.com/svenkubiak/mangooio/wiki)
 [Announcements](https://github.com/svenkubiak/mangooio/wiki/Announcements)
+[Changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog)
+[Migrations](https://github.com/svenkubiak/mangooio/wiki/Migration)
 
-* [Home](https://github.com/svenkubiak/mangooio/wiki)
-* [Changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog)
-* [Migrations](https://github.com/svenkubiak/mangooio/wiki/Migration)
-* [Basics](https://github.com/svenkubiak/mangooio/wiki/Basics)
+* [Getting started](https://github.com/svenkubiak/mangooio/wiki/Basics)
 * [Configuration](https://github.com/svenkubiak/mangooio/wiki/Configuration)
 * [Routing](https://github.com/svenkubiak/mangooio/wiki/Routing)
 * [Lifecycle](https://github.com/svenkubiak/mangooio/wiki/Lifecycle)
