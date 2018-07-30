@@ -94,6 +94,7 @@ Session
 Form
 Flash
 Authentication
+Messages
 ```
 
 It will be explained how this classes can be used in the next chapters.
