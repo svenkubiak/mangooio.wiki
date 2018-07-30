@@ -2,3 +2,26 @@
 I am very pleased to announce the availability of mangoo I/O 4.14.0. This is a maintenance release with version bumps.
 
 See the full changelog for all release information and the migration guide for migration instructions.
+
+## mangoo I/O 4.13.0 has been released - 18.04.2018
+I am very pleased to announce the availability of mangoo I/O 4.13.0. This is a maintenance release with version bumps.
+
+Please note, that due to security issues with the used JWT this release will break API compatibility. Please consider reading the migration guides on this release, before upgrading to this release.
+
+See the full changelog for all release information and the migration guide for migration instructions.
+
+## mangoo I/O 4.12.0 has been released - 14.03.2018
+I am very pleased to announce the availability of mangoo I/O 4.12.0. This is a maintenance release with version bumps.
+
+See the full changelog for all release information and the migration guide for migration instructions.
+
+## Java Roadmap - 21.03.2018
+As you might have know by now, Oracle has released Java 10 as General Availability, following the new (time-based release cycle). This also means, that Java 9 already has reached End-of-life being only 6 months available.
+
+Java 10 will also have a six month lifecycle, being End-of-life when Java 11 hits the public in September 2018.
+
+What does this mean for mangoo I/O?
+
+While I am curious to see and work with new features in upcoming releases, I don’t think it is reasonable to jump on the JDK train every 6 months. Nevertheless, I will make sure that mangoo I/O runs on the latest version of Java. In other words, mangoo I/O 4.x will run on Java 9 and Java 10, but will still require Java 8 as a minimum version.
+
+With the upcoming mangoo I/O version 5.0 Java 11 will be the target version. Meaning, once Java 8 becomes End-of-life we will make the switch to Java 11 as a minimum version. While mangoo I/O 4.x will go into maintenance mode right after 5.0 release.
