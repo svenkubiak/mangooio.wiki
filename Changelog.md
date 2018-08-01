@@ -2,8 +2,6 @@
 
 Unreleased
 
-* [\#374](https://github.com/svenkubiak/mangooio/issues/371) Pass messages from attachment to controller \(wildunne\)
-* [\#371](https://github.com/svenkubiak/mangooio/issues/371) Provide a charset for the template based emails \(wildunne\)
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * log4j 2.11.0 -&gt; 2.11.1
