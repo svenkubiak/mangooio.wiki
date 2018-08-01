@@ -1,3 +1,15 @@
+## Version 4.16.0
+
+Unreleased
+
+* [\#374](https://github.com/svenkubiak/mangooio/issues/371) Pass messages from attachment to controller \(wildunne\)
+* [\#371](https://github.com/svenkubiak/mangooio/issues/371) Provide a charset for the template based emails \(wildunne\)
+* Sonar refactorings (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * log4j 2.11.0 -&gt; 2.11.1
+  * mockito-core 2.20.1 -&gt; 2.21.0
+
+
 ## Version 4.15.0
 
 Released at 30.07.2015
@@ -13,7 +25,7 @@ Released at 30.07.2015
   * undertow-core 2.0.9-Final -&gt; 2.0.11-Final
   * jodd-mail 5.0.2 -&gt; 5.0.3
   * jose4j 0.6.3 -&gt; 0.6.4
-  * mockito-core 2.19.0 -&gt; 2.19.1
+  * mockito-core 2.19.0 -&gt; 2.20.1
 
 ## Version 4.14.0
 
