@@ -4,9 +4,8 @@ Unreleased
 
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * log4j 2.11.0 -&gt; 2.11.1
+  * htmlunit 2.32.0 -&gt; 2.32.1
   * mockito-core 2.20.1 -&gt; 2.21.0
-
 
 ## Version 4.15.0
 
