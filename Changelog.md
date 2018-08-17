@@ -6,6 +6,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * htmlunit 2.32.0 -&gt; 2.32.1
   * mockito-core 2.20.1 -&gt; 2.21.0
+  * undertow-core 2.0.11-Final -&gt; 2.0.13-Final
 
 ## Version 4.15.0
 
