@@ -2,7 +2,6 @@
 
 Unreleased
 
-* Sonar refactorings (svenkubiak)
 * [\#379](https://github.com/svenkubiak/mangooio/issues/371) Support of inheritence of controller methods \(wildunne\)
 * Migrated from fast-classpath-scanner to classgraph (svenkubiak)
 * Version bumps \(svenkubiak\)
