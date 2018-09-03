@@ -1,6 +1,6 @@
 ## Version 4.16.0
 
-Unreleased
+Released at 03.09.2018
 
 * [\#380](https://github.com/svenkubiak/mangooio/issues/380) Fixed invalidation of session cookie due to wrong path \(wildunne\)
 * [\#379](https://github.com/svenkubiak/mangooio/issues/379) Support of inheritence of controller methods \(wildunne\)
