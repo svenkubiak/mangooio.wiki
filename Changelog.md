@@ -7,6 +7,11 @@ Unreleased
   * htmlunit 2.32.0 -&gt; 2.32.1
   * mockito-core 2.20.1 -&gt; 2.21.0
   * undertow-core 2.0.11-Final -&gt; 2.0.13-Final
+  * jobb-mail 5.0.3 -&gt; 5.0.4
+  * greenmail 1.5.7 -&gt; 1.5.8
+  * ehcache-clustered 3.5.2 -&gt; 3.6.0
+  * fast-classpath-scanner -&gt; classgraph 4.1.5
+  * commons-lang3 3.7 -&gt; 3.8
 
 ## Version 4.15.0
 
