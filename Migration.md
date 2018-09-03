@@ -1,5 +1,12 @@
+## From 4.15.0 to 4.16.0
+This is a drop-in replacement.
+
+## From 4.14.0 to 4.15.0
+This is a drop-in replacement.
+
 ## From 4.13.0 to 4.14.0
 This is a drop-in replacement.
+
 ## From 4.12.0 to 4.13.0
 
 Due to security concerns in regards to JWT, refactorings where required that break API compatability.
