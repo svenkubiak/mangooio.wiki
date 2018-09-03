@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#380](https://github.com/svenkubiak/mangooio/issues/380) Fixed invalidation of session cookie due to wrong path \(wildunne\)
 * [\#379](https://github.com/svenkubiak/mangooio/issues/379) Support of inheritence of controller methods \(wildunne\)
 * [\#378](https://github.com/svenkubiak/mangooio/issues/378) Migrated from fast-classpath-scanner to classgraph (svenkubiak)
 * Version bumps \(svenkubiak\)
