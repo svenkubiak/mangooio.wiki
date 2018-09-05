@@ -1,3 +1,9 @@
+## Version 5.0.0
+
+Unreleased
+
+* [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
+
 ## Version 4.17.0
 
 Unreleased
