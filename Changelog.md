@@ -2,7 +2,10 @@
 
 Unreleased
 
+* [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
+* Sonar refactorings (svenkubiak)
+
 
 ## Version 4.17.0
 
