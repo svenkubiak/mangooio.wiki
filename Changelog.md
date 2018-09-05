@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#351](https://github.com/svenkubiak/mangooio/issues/351) Moved RequestHelper to RequestUtils \(svenkubiak\)
 * [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
 * Sonar refactorings (svenkubiak)
