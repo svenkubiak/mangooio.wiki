@@ -4,7 +4,7 @@ Unreleased
 
 * [\#385](https://github.com/svenkubiak/mangooio/issues/385) Removed cooke versioning \(svenkubiak\)
 * [\#367](https://github.com/svenkubiak/mangooio/issues/367) Migrated admin area to Admin LTE 3 \(svenkubiak\)
-* [\#361](https://github.com/svenkubiak/mangooio/issues/361) Switched to Jood Props for configuration handling \(svenkubiak\)
+* [\#361](https://github.com/svenkubiak/mangooio/issues/361) Switched to Jodd Props for configuration handling \(svenkubiak\)
 * [\#351](https://github.com/svenkubiak/mangooio/issues/351) Moved RequestHelper to RequestUtils \(svenkubiak\)
 * [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
