@@ -7,6 +7,7 @@ Unreleased
 * [\#361](https://github.com/svenkubiak/mangooio/issues/361) Switched to Jodd Props for configuration handling \(svenkubiak\)
 * [\#351](https://github.com/svenkubiak/mangooio/issues/351) Moved RequestHelper to RequestUtils \(svenkubiak\)
 * [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
+* [\#283](https://github.com/svenkubiak/mangooio/issues/283) Migrated to JUnit 5 \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
 * Added public/private key handling for encrypted configuration values
 * Sonar refactorings (svenkubiak)
