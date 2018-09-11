@@ -3,6 +3,7 @@
 Unreleased
 
 * [\#385](https://github.com/svenkubiak/mangooio/issues/385) Removed cooke versioning \(svenkubiak\)
+* [\#384](https://github.com/svenkubiak/mangooio/issues/385) Cleanup of Log4j2 integration \(svenkubiak\)
 * [\#367](https://github.com/svenkubiak/mangooio/issues/367) Migrated admin area to Admin LTE 3 \(svenkubiak\)
 * [\#361](https://github.com/svenkubiak/mangooio/issues/361) Switched to Jodd Props for configuration handling \(svenkubiak\)
 * [\#351](https://github.com/svenkubiak/mangooio/issues/351) Moved RequestHelper to RequestUtils \(svenkubiak\)
