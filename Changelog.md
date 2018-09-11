@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#388](https://github.com/svenkubiak/mangooio/issues/388) Removed X-Response-Time header \(svenkubiak\)
 * [\#385](https://github.com/svenkubiak/mangooio/issues/385) Removed cooke versioning \(svenkubiak\)
 * [\#384](https://github.com/svenkubiak/mangooio/issues/384) Cleanup of Log4j2 integration \(svenkubiak\)
 * [\#367](https://github.com/svenkubiak/mangooio/issues/367) Migrated admin area to Admin LTE 3 \(svenkubiak\)
