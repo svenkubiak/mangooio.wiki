@@ -11,7 +11,7 @@ Unreleased
 * [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
 * [\#283](https://github.com/svenkubiak/mangooio/issues/283) Migrated to JUnit 5 \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
-* Support and required Java 11
+* Support and require Java 11
 * Added public/private key handling for encrypted configuration values
 * Sonar refactorings (svenkubiak)
 
