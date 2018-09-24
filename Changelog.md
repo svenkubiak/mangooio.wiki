@@ -20,7 +20,16 @@ Unreleased
 
 ## Version 4.17.0
 
-Unreleased
+* Version bumps \(svenkubiak\)
+  * jackson-databind 2.9.6 -&gt; 2.9.7
+  * scribejava 5.5.0 -&gt; 5.6.0
+  * classgraph 4.1.5 -&gt; 4.2.1
+  * commongs-lang 3.8 -&gt; 3.8.1
+  * ehcache-clustered 3.6.0 -&gt; 3.6.1
+  * fluentlenium 3.6.1 -&gt; 3.7.0
+  * mockito-core 2.21.0 -&gt; 2.22.0
+  * guice 4.2.0 -&gt; 4.2.1
+  * dsiutils 2.5.1 -&gt; 2.5.2
 
 ## Version 4.16.0
 
