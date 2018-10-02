@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#392](https://github.com/svenkubiak/mangooio/issues/392) Added EventBus metrics to admin area \(svenkubiak\)
 * [\#391](https://github.com/svenkubiak/mangooio/issues/391) New programmatically routing system \(svenkubiak\)
 * [\#390](https://github.com/svenkubiak/mangooio/issues/390) Added [jCasbin](https://github.com/casbin/jcasbin) as authorization provider \(svenkubiak\)
 * [\#388](https://github.com/svenkubiak/mangooio/issues/388) Removed X-Response-Time header \(svenkubiak\)
