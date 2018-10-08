@@ -35,7 +35,7 @@ Unreleased
   * dsiutils 2.5.1 -&gt; 2.5.2
   * cactoos 0.36 -&gt; 0.38
   * jodd-mail 5.0.4 -&gt; 5.0.5
-  * scribe-java 
+  * scribe-java 5.6.0 -&gt; 6.0.0
 
 ## Version 4.16.0
 
