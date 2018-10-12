@@ -20,8 +20,13 @@ Unreleased
 * Added public/private key handling for encrypted configuration values
 * Sonar refactorings (svenkubiak)
 
+## Version 4.18.0
+
+Unreleased
 
 ## Version 4.17.0
+
+Released at 12.10.2018
 
 * Version bumps \(svenkubiak\)
   * jackson-databind 2.9.6 -&gt; 2.9.7
