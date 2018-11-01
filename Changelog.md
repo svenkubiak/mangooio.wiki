@@ -16,6 +16,7 @@ Unreleased
 * [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
 * [\#283](https://github.com/svenkubiak/mangooio/issues/283) Migrated to JUnit 5 \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
+* Removed OAuth Filters and Libraries
 * Removed benchmark and examples projects
 * Support and require Java 11
 * Added public/private key handling for encrypted configuration values
@@ -24,6 +25,13 @@ Unreleased
 ## Version 4.18.0
 
 Unreleased
+
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.0.13-Final -&gt; 2.0.15-Final
+  * guice 4.2.1 -&gt; 4.2.2
+  * freemarker-java8 1.2.0 -&gt; 1.3.0
+  * classgraph 4.2.12 -&gt; 4.4.12
+  * selenium-java 3.14.0 -&gt; 3.141.0
 
 ## Version 4.17.0
 
