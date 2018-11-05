@@ -1,9 +1,5 @@
 Development of mangoo I/O started in mid 2015 out of the interest on how difficult it would be to create an intuitive, developer friendly, full stack Java web framework from scratch.
 
-<aside class="notice">
-You must replace `meowmeowmeow` with your personal API key.
-</aside>
-
 After I had a fresh new breeze of Java development for the web with the [Play Framework](https://www.playframework.com/) \(Version 1\), contributions to the [Ninja Framework](http://www.ninjaframework.org/) and having seen a lot of cumbersome "Enterprise" applications, I thought it was time for yet another full stack Java web framework.
 
 For me, developing mangoo I/O will always be about having a developer friendly, fluent and easy to understand web framework with a small learning curve for the Java ecosystem. Along with pure Java development, this will be the untouchable base line.
