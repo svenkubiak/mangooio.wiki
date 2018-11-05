@@ -32,6 +32,7 @@ Unreleased
   * freemarker-java8 1.2.0 -&gt; 1.3.0
   * classgraph 4.2.12 -&gt; 4.4.12
   * selenium-java 3.14.0 -&gt; 3.141.0
+  * htmlunit-driver 2.33.0 -&gt; 2.33.1
 
 ## Version 4.17.0
 
