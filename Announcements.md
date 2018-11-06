@@ -1,4 +1,9 @@
-## 12.09.2018 - mangoo I/O 4.17.0 has been released
+## 05.11.2018 - mangoo I/O 4.18.0 has been released
+I am very pleased to announce the availability of mangoo I/O 4.18.0. This is a maintenance release with version bumps.
+
+See the full changelog for all release information and the migration guide for migration instructions.
+
+## 12.10.2018 - mangoo I/O 4.17.0 has been released
 I am very pleased to announce the availability of mangoo I/O 4.17.0. This is a maintenance release with version bumps.
 
 See the full changelog for all release information and the migration guide for migration instructions.
