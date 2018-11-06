@@ -24,7 +24,7 @@ Unreleased
 
 ## Version 4.18.0
 
-Unreleased
+Released at 05.11.2018
 
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.13-Final -&gt; 2.0.15-Final
