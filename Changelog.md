@@ -16,7 +16,8 @@ Unreleased
 * [\#293](https://github.com/svenkubiak/mangooio/issues/293) Removed ambiguous CLI args \(svenkubiak\)
 * [\#283](https://github.com/svenkubiak/mangooio/issues/283) Migrated to JUnit 5 \(svenkubiak\)
 * [\#273](https://github.com/svenkubiak/mangooio/issues/273) Removed all deprecated methods and classes \(svenkubiak\)
-* Added public/private key handling for encrypted configuration values
+* Added public/private key handling for encrypted configuration values (svenkubiak)
+* Removed FluentLenium integration in test project (svenkubiak)
 * Removed ETag for dynamic content (svenkubiak)
 * Removed OAuth Filters and Libraries (svenkubiak)
 * Removed benchmark and examples projects (svenkubiak)
