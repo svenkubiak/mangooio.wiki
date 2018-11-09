@@ -1,3 +1,113 @@
+## From 4.x.x to 5.0.0
+mangoo I/O 5.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading to version 5.0.0:
+
+**Java version**
+
+Java 11 is now required and supported. It is recommended to set a maven property
+
+	<properties>
+		<java.version>11</java.version>
+	</properties>
+
+and set the source and target variable accordingly in the compiler plugin
+
+	<plugin>
+		<groupId>org.apache.maven.plugins</groupId>
+		<artifactId>maven-compiler-plugin</artifactId>
+		<version>3.8.0</version>
+		<configuration>
+			<source>${java.version}</source>
+			<target>${java.version}</target>
+			<compilerArgument>-parameters</compilerArgument>
+			<optimize>true</optimize>
+			<debug>false</debug>
+		</configuration>
+	</plugin>
+	
+**Plugin versions**
+
+It is recommended to check that your plugins are at the latest available versions.
+
+**Maven Surefire Plugin**
+
+In previous versions the Surefire Plugin was used to execute the Unit test via a TestSuite. This has been removed and the according configuration can be removed in the Maven Plugin.
+
+	<plugin>
+		<groupId>org.apache.maven.plugins</groupId>
+		<artifactId>maven-surefire-plugin</artifactId>
+		<version>3.0.0-M1</version>
+	</plugin>	
+	
+**Maven Jar Plugin**
+
+As integration of Log4j2 has become cleaner (more on that see below), the Log4j2-test file needs to be filtered when the JAR is created. Therefore, the following configuration needs to be added to the Jar Plugin
+	
+	<plugin>
+		<groupId>org.apache.maven.plugins</groupId>
+		<artifactId>maven-jar-plugin</artifactId>
+		<version>3.1.0</version>
+		<configuration>
+			<excludes>
+				<exclude>**/log4j2-test*</exclude>
+			</excludes>
+		</configuration>
+	</plugin>
+	
+**Renamed conf package**
+
+The previously named "conf" package containing the Google Guice Module configration and the Lifecycle class has been renamed to "app" and must be renamed accordingly.
+
+**Renamed Lifecycle class**
+
+The previously named "Lifecycle" class is now called "Bootstrap" and must be renamed accordingly. It must also implement the new "MangooBootstrap" interface instead of "MangooLifecycle". 
+
+**Updated Module configuration**
+
+In additional of the renaming the Lifecylce class, the binding in the module configuration needs to be updated accordingly
+
+	bind(MangooBootstrap.class).to(Bootstrap.class);
+
+**Removed AuthenticationFilter**
+
+The AuthenticationFilter has been removed as this is now handled via the new programmatically routes configuration (more on that see below).
+
+**Removed ETag for dynamic content**
+
+The ETag function for dynmaic content has been removed. Please update your inovcations of the Response class accordingly.
+
+**Cleanup of Log4j2 integration**
+
+The integration of Log4j2 is now much cleaner and closer to the standard. You are not bound anymore to use the configuration via *.yaml files and can now use all available file extensiosn to configure your logging. That being sad, the Jackson yaml library has been removed from mangoo-core. If you want to continue using the exsiting yaml file configuraiton you need to added the following dependency
+
+	<dependency>
+		<groupId>com.fasterxml.jackson.dataformat</groupId>
+		<artifactId>jackson-dataformat-yaml</artifactId>
+		<version>2.9.7</version>
+	</dependency>
+
+Furthermore, the integration now follows the [automatic configuration](https://logging.apache.org/log4j/2.x/manual/configuration.html) of Log4j2, looking for specific files during the startup process. This means, that the previous environment specific configuration with log4j2.prod.yaml, log4j2.dev.yaml and log4j2.test.yaml has been dropped. In order to configure Log4j2 to specific environment, we are now following the Log4j2 standard by using
+
+	log4j2-test.*
+
+for dev and test. And
+
+	log4j2.*
+	
+for production environments. 
+
+This makes it important to filter the test Log4j2 test configuration during the JAR build (see above). If the Log4j2 test configuration is not filtered during JAR build, it will become active in production.
+
+**New config.props**
+
+The previously used yaml configration (application.yaml) has been dropped in favour of [Jodd props](https://jodd.org/props) which give much more flexibility when it comes to cofiguring the application. Please refer to the [updated documentation](https://github.com/svenkubiak/mangooio/wiki/Configuration) on how to setup the new Jodd props based configuration file.
+
+**Migrated to JUnit5**
+
+mangoo I/O has been updated from JUnit4 to JUnit5. Please refer to the [updated documentaion](https://github.com/svenkubiak/mangooio/wiki/Testing) on how to configure and run Unit tests with the updated version.
+
+**New programmatically routing**
+Configuration of routes through the routes.yaml file has been dropeed in favour of a programmatically route configuration. Please refer to the [updated documentation](https://github.com/svenkubiak/mangooio/wiki/Routing) on how to setup routes programmatically.
+
 ## From 4.17.0 to 4.18.0
 This is a drop-in replacement.
 
