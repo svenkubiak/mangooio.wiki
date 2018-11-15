@@ -23,6 +23,9 @@ Unreleased
 * Removed benchmark and examples projects (svenkubiak)
 * Support and require Java 11 (svenkubiak)
 * Sonar refactorings (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * ehcache 3.6.1 -&gt; 3.6.2
+  * junit 4.12 -&gt; 5.3.1
 
 ## Version 4.18.0
 
