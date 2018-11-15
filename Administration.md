@@ -4,7 +4,7 @@ mangoo I/O comes with a build in administrative interface, which enables you acc
 
 The administrative interface is disabled by default and needs to be enabled through the following configuration value in the application.yaml file.
 
-```
+```yaml
 application:
      admin:
           enable: true
