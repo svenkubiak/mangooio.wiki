@@ -26,6 +26,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * ehcache 3.6.1 -&gt; 3.6.2
   * junit 4.12 -&gt; 5.3.1
+  * awaitility 3.1.2 -&gt; 3.1.3
 
 ## Version 4.18.0
 
