@@ -28,6 +28,7 @@ Unreleased
   * junit 4.12 -&gt; 5.3.1
   * awaitility 3.1.2 -&gt; 3.1.3
   * guava 27.0-jre -&gt; 27.0.1-jre
+  * mockito-core 2.23.0 -&gt; 2.23.4
 
 ## Version 4.18.0
 
