@@ -18,7 +18,7 @@
 * [Async](https://github.com/svenkubiak/mangooio/wiki/Async)
 * [Filters](https://github.com/svenkubiak/mangooio/wiki/Filters)
 * [Forms](https://github.com/svenkubiak/mangooio/wiki/Forms)
-* [Sessions](https://github.com/svenkubiak/mangooio/wiki/Session)
+* [Session](https://github.com/svenkubiak/mangooio/wiki/Session)
 * [Flash](https://github.com/svenkubiak/mangooio/wiki/Flash) 
 * [Internationalization](https://github.com/svenkubiak/mangooio/wiki/Internationalization)
 * [Caching](https://github.com/svenkubiak/mangooio/wiki/Caching)
