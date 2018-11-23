@@ -1,6 +1,6 @@
 ## Version 5.0.0
 
-Unreleased
+Released at 26.11.2018
 
 * [\#393](https://github.com/svenkubiak/mangooio/issues/393) Refactored HTTP test classes to JDK9 introduced java.net.http \(svenkubiak\)
 * [\#392](https://github.com/svenkubiak/mangooio/issues/392) Added EventBus metrics to admin area \(svenkubiak\)

@@ -1,48 +1,68 @@
-## xx.11.2018 - mangoo I/O 5.0.0 has been released
+## mangoo I/O 5.0.0 has been released
+##### 26.11.2018 
+
 I am very pleased to announce the next major step in mangoo I/O with the release of 5.0.0.
 
 This major version focuses on improving the overall framework experience as well as changes that make it even more developer friendly.
 
-See the full changelog for all release information and the migration guide for migration instructions. As this is a major release it will definitly break API compatibility.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the [migration guide](https://github.com/svenkubiak/mangooio/wiki/Migration#from-4180-to-5000) for migration instructions. As this is a major release it will definitly break API compatibility.
 
-## 05.11.2018 - mangoo I/O 4.18.0 has been released
+mangoo I/O 3.x.x has now reach legacy status and 4.x.x will go into maintenance mode.
+
+## mangoo I/O 4.18.0 has been released
+##### 05.11.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.18.0. This is a maintenance release with version bumps.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 12.10.2018 - mangoo I/O 4.17.0 has been released
+## mangoo I/O 4.17.0 has been released
+##### 12.10.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.17.0. This is a maintenance release with version bumps.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 03.09.2018 - mangoo I/O 4.16.0 has been released
+## mangoo I/O 4.16.0 has been released
+##### 03.09.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.16.0. This is a maintenance release with version bumps and some fixes.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 30.07.2018 - mangoo I/O 4.15.0 has been released
+## mangoo I/O 4.15.0 has been released
+##### 30.07.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.15.0. This is a maintenance release with version bumps and some fixes.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 05.07.2018 - mangoo I/O 4.14.0 has been released
+## mangoo I/O 4.14.0 has been released
+##### 05.07.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.14.0. This is a maintenance release with version bumps.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 18.04.2018 - mangoo I/O 4.13.0 has been released 
+## mangoo I/O 4.13.0 has been released 
+##### 18.04.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.13.0. This is a maintenance release with version bumps.
 
 Please note, that due to security issues with the used JWT this release will break API compatibility. Please consider reading the migration guides on this release, before upgrading to this release.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 14.03.2018 - mangoo I/O 4.12.0 has been released
+## mangoo I/O 4.12.0 has been released
+##### 14.03.2018
+
 I am very pleased to announce the availability of mangoo I/O 4.12.0. This is a maintenance release with version bumps.
 
-See the full changelog for all release information and the migration guide for migration instructions.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
 
-## 21.03.2018 - Java Roadmap
+##  Java Roadmap
+##### 21.03.2018
+
 As you might have know by now, Oracle has released Java 10 as General Availability, following the new (time-based release cycle). This also means, that Java 9 already has reached End-of-life being only 6 months available.
 
 Java 10 will also have a six month lifecycle, being End-of-life when Java 11 hits the public in September 2018.
