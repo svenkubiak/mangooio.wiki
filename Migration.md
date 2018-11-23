@@ -23,7 +23,7 @@ and set the source and target variable accordingly in the compiler plugin
 			<debug>false</debug>
 		</configuration>
 	</plugin>
-	
+
 **Plugin versions**
 
 It is recommended to check that your plugins are at the latest available versions.
@@ -37,11 +37,10 @@ In previous versions the Surefire Plugin was used to execute the Unit test via a
 		<artifactId>maven-surefire-plugin</artifactId>
 		<version>3.0.0-M1</version>
 	</plugin>	
-	
+
 **Maven Jar Plugin**
 
 As integration of Log4j2 has become cleaner (more on that see below), the Log4j2-test file needs to be filtered when the JAR is created. Therefore, the following configuration needs to be added to the Jar Plugin
-	
 	<plugin>
 		<groupId>org.apache.maven.plugins</groupId>
 		<artifactId>maven-jar-plugin</artifactId>
@@ -52,7 +51,7 @@ As integration of Log4j2 has become cleaner (more on that see below), the Log4j2
 			</excludes>
 		</configuration>
 	</plugin>
-	
+
 **Renamed conf package**
 
 The previously named "conf" package containing the Google Guice Module configration and the Lifecycle class has been renamed to "app" and must be renamed accordingly.
@@ -92,7 +91,7 @@ Furthermore, the integration now follows the [automatic configuration](https://l
 for dev and test. And
 
 	log4j2.*
-	
+
 for production environments. 
 
 This makes it important to filter the test Log4j2 test configuration during the JAR build (see above). If the Log4j2 test configuration is not filtered during JAR build, it will become active in production.

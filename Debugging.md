@@ -1,24 +1,24 @@
 Debugging in mangoo I/O can be done in different ways. Probably the best use case is to connect via jpda. By default, mangoo I/O opens a jpda connection at Port 8000 which you can connect via your IDE of choice. Please note, that you require the mangooio-maven-plugin to use this feature.
 
-```
+```properties
 <plugin>
-                <groupId>io.mangoo</groupId>
-                <artifactId>mangooio-maven-plugin</artifactId>
-                <version>${mangooio.version}</version>
+    <groupId>io.mangoo</groupId>
+    <artifactId>mangooio-maven-plugin</artifactId>
+    <version>${mangooio.version}</version>
 </plugin>
 ```
 
 You can customize the jpda port by setting and additional attribute
 
 
-```
+```properties
 <plugin>
-                <groupId>io.mangoo</groupId>
-                <artifactId>mangooio-maven-plugin</artifactId>
-                <version>${mangooio.version}</version>
-                <configuration>
-                    <jpdaPort>8090</jpdaPort>
-                </configuration>
+    <groupId>io.mangoo</groupId>
+    <artifactId>mangooio-maven-plugin</artifactId>
+    <version>${mangooio.version}</version>
+    <configuration>
+    	<jpdaPort>8090</jpdaPort>
+    </configuration>
 </plugin>
 ```
 

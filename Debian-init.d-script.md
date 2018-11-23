@@ -85,7 +85,7 @@ exit 0
 
 Place this script in /etc/init.d and use it as follows
 
-```
+```bash
 chmod +x /etc/init.d/MyScript
 /etc/init.d/MyScript (start|stop|restart|status)
 ```

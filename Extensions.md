@@ -1,4 +1,4 @@
-Some capabilities, like persistence, are not parte of the mangoo I/O core. So in order to provide additional features, you can user one of the following extensions.
+Some capabilities, like persistence, are not part of the mangoo I/O core. So in order to provide additional features, you can use one of the following extensions.
 
 **Hibernate Extension**
 
@@ -20,5 +20,5 @@ This is an easly plugable extension for the mangoo I/O framework to work with El
 
 [https://github.com/MarkVink/mangooio-elasticsearch-extension](https://github.com/MarkVink/mangooio-elasticsearch-extension)
 
-If you have created an extension for mangoo I/O and would like to list it here, just let me know (contact@mangoo.io).
+If you have created an extension for mangoo I/O and would like to list it here, just let me know (sk@svenkubiak.de).
 

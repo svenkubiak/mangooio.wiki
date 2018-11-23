@@ -7,7 +7,8 @@ import io.mangoo.routing.Response;
 
 public class ApplicationController {
     public Response index() {
-        return Response.withOk().andContent("hello", hello);
+        String foo = "Hello world!";
+        return Response.withOk().andContent("foo", foo);
     }
 }
 ```
@@ -24,17 +25,17 @@ or more concrete
 /src/main/resources/templates/ApplicationController/index.ftl
 ```
 
-With the previously mapped request in the routes.yaml file, a request to “/” will render the index.ftl template and send the template along with a HTTP Status OK to the browser.
+With the previously mapped request in the Bootstrap.java file, a request to “/” will render the index.ftl template and send the template along with a HTTP Status OK to the browser.
 
 ## Request and query parameters
 
 
-mangoo I/O makes it very easy to handle request or query parameter. Lets imagine you have the following mapping in your Routes class.
+mangoo I/O makes it very easy to handle request or query parameter. Lets imagine you have the following mapping in your Bootstrap class.
 
-```
-- method: GET
-  url: /user/{id}
-  mapping: ApplicationController.index
+```java
+Bind.controller(MyController.class).withRoutes(
+	On.get().to("/foo/{id}").respondeWith("myMethod")
+);
 ```
 
 Note the {id} in the URL, that defines that this part of the URL is a request parameter.
@@ -60,7 +61,7 @@ mangoo I/O will automatically convert the passed parameters into your required d
 
 The following method parameters are available in mangoo I/O controller methods by default and can be used as a request or query parameter.
 
-```
+```java
 String
 Integer/int
 Float/float
@@ -86,9 +87,9 @@ and LocalDateTime is parsed as
 ISO_LOCAL_DATE_TIME "yyyy-MM-ddThh:mm:ss"
 ```
 
-The following classes can also be used directly in controller methods, but can not be used as a request or query parameter
+The following classes can also be used directly in controller methods, but **can not** be used as a request or query parameter
 
-```
+```java
 Request
 Session
 Form
@@ -106,9 +107,12 @@ The heart of mangoo I/O \(and probably of all web frameworks\) is the handling o
 
 A DispatcherHandler is created at framework startup for each mapped controller from the routes.yaml file, waiting to receive a request. From the DispatcherHandler the request chain is as follows:
 
-```
-LocalHandler
+```java
+LimitHandler
+LocaleHandler
 InboundCookiesHandler
+AuthenticationHandler
+AuthorizationHandler
 FormHandler
 RequestHandler
 OutboundCookiesHandler
@@ -119,7 +123,7 @@ By using Google Guice features you have the option to customized each handler an
 
 To overwrite a handler, first bind the handler to you custom handler in your Modules class.
 
-```
+```java
 bind(LocaleHandler.class).to(MyLocaleHandler.class);
 ```
 
@@ -197,43 +201,6 @@ public Response index(Request request) {
 }
 ```
 
-## Etag with dynamic content
-
-“ETag” or “entity tag” enables web application to make use of cached resources by allowing conditional requests from the client. This is widely used for static resources like CSS or JS files.
-
-mangoo I/O offers this functionality for dynamic content as well. To make use of an entity tag, simply add the following method at the returning response in your controller method.
-
-If you are using a front-end HTTP server, please check the documentation on how it handles ETag, as the popular nginx web server deliberately strips ETags once gzip is applied.
-
-```java
-public Response index() {
-    return Response.withOk().andETag();
-}
-```
-
-For more information on how ETag works, click [here](https://de.wikipedia.org/wiki/HTTP_ETag).
-
-## Response timer
-
-Some times it can be useful to check how much time a request spends in the code, from the time the request comes in and the response is send. mangoo I/O offers you a specific header for this case, which is disabled by default. You can activate this header for eacht request by adding the timer attribute in your routes.yaml.
-
-```
-- method: GET
-  url: /
-  mapping: ApplicationController.index
-  timer: true
-
-```
-
-This will add an additional X-Response-Header to the response.
-
-```
-X-Response-Header: 2 ms
-
-```
-
-This works for all mapped controller routes, except resources, websockets, binary content and server sent events.
-
 ## Response headers
 
 mangoo I/O ships with some predifined headers that are send with the response to the client. For example:
@@ -241,4 +208,4 @@ mangoo I/O ships with some predifined headers that are send with the response to
 X-ContentType = nosniff
 X-Frame-Options = DENY
 ```
-These headers can customized through your application.yaml file using the appropriate config keys. Check the default values on how to set custom headers.
+These headers can customized through your config.props file using the appropriate config keys. Check the default values on how to set custom headers.

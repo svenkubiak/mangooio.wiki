@@ -6,16 +6,15 @@ When in dev mode, mangoo I/O offers you the ability to minify CSS and JS resourc
 
 By default minification of CSS and JS resources is disabled and has to be enable with the following options
 
-```
-application:
-    minify:
-          js     : true
-          css    : true
+```properties
+[application]
+	minify.js = true
+	minify.css = true
 ```
 
 By convention, if on-the-fly minification is activated mangoo I/O will check for changes in all files ending with .css or .js that have no “min” in their file name and are located in the following folder
 
-```
+```properties
 /src/main/resources/files/assets
 ```
 
@@ -29,22 +28,21 @@ When in dev mode, mangoo I/O offers you the ability to preprocess SASS and LESS 
 
 By default preprocessing of SASS and LESS files is disabled and has to be enabled with the following options
 
-```
-application:
-    preprocess:
-          less     : true
-          sass     : true
+```properties
+[application]
+preprocess.less = true
+preprocess.less = true
 ```
 
 By convention, if on-the-fly preprocessing is activated mangoo I/O will check for changes in all files ending with .sass or .less which are located in the following folder or and of its sub-folder
 
-```
+```properties
 /src/main/resources/files/
 ```
 
 Once a file is changed, mangoo I/O will automatically preprocess the file and create a corresponding file with the same name and .css as ending. Already existing files will be overwriten. The output files will, by convention, be placed in the following folder
 
-```
+```properties
 /src/main/resources/files/assets/stylsheet
 ```
 
@@ -54,25 +52,25 @@ Asset minification and preprocessing of SASS/LESS files can not only be done on-
 
 The following command minifies CSS and JS files
 
-```
+```bash
 mvn mangooio:minify
 ```
 
 The following command preprocesses SASS/LESS files
 
-```
+```bash
 mvn mangooio:preprocess
 ```
 
 Please note, that all preprocessed SASS/LESS and minified CSS files will, by convention, result in a file with the same name as the SASS/LESS/CSS file and a .min.css suffix in the following folder
 
-```
+```bash
 /src/main/resources/files/assets/stylesheet
 ```
 
 Minified JS files will will, by conecntion, result in a file with the same name as the JS file and a .min.js suffice in the following folder
 
-```
+```bash
 /src/main/resources/files/assets/javascript
 ```
 

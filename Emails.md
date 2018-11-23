@@ -1,19 +1,50 @@
-mangoo I/O uses the mature [Apache commons email](https://commons.apache.org/proper/commons-email) to make sending eMails as easy as possible. If you want to send an eMail via mangoo I/O you need the Mail utility class. See for example:
+mangoo I/O uses [Jodd Email](https://jodd.org/email/) to make sending eMails as easy as possible. If you want to send an eMail via mangoo I/O you need the Mail utility class. See the following example:
 
 ```java
-Mail.newMail()
-    .withRecipient("sansa.stark@winterfell.com")
-    .withSubject("Lord of light")
-    .withTemplate("emails/simple.ftl")
-    .withContent("king", "geofrey")
+Mail.build()
+    .withBuilder(Email.create()
+                 .from("Jon Snow <jon.snow@winterfell.com>")
+                 .to("sansa.stark@winterfell.com")
+                 .subject("Lord of light"))
+    .templateMessage("emails/simple.ftl", content)
     .send();
 ```
 
-By convention mangoo I/O will lookup email templates in the “/templates” folder. From there you can use subfolder as you wish - see in the above example. If you don’t want to use the message body from a rendered template, you can also pass your custom body with the withBody(...) method.
+Please note, that variables like Session, Flash, etc. which are automatically availabie in the normal template mechanism, are **not** available when sending emails. You have to pass them via the withContent method.
 
-Please note, that variables like Session, Flash, etc. which are automatically availabie in the normal template mechanism, are not available when sending emails. You have to pass them via the withContent method.
+All messages using a template will be set to HTML automatically.
 
-Default encoding for mail content is UTF-8.
+You can also send messages using plain text body. See the following example:
+
+```java
+Mail.build()
+    .withBuilder(Email.create()
+                 .from("Jon Snow <jon.snow@winterfell.com>")
+                 .to("sansa.stark@westeros.com")
+                 .subject("Lord of light")
+                 .textMessage("what is dead may never die"))
+    .send();
+```
+
+You can als send a messages with an attachment. See the following example:
+
+
+
+```java
+Mail.build()
+    .withBuilder(Email.create()
+                 .from("Jon Snow <jon.snow@winterfell.com>")
+                 .to("sansa.stark@westeros.com")
+                 .subject("Lord of light")
+                 .textMessage("what is dead may never die")
+                 .attachment(EmailAttachment.with()
+                             .name("some name")
+                             .content(file))
+             	)
+    .send();
+```
+
+Default encoding for eMails is UTF-8.
 
 #### Configuring the SMTP connection
 
@@ -26,15 +57,15 @@ Simply inject the SMTP server
 
 ```java
 @Inject
-private Smtp smtp;
+private SmtpMock smtpMock;
 ```
 
 And start anywhere you want
 
 ```java
-smtp.start();
+smtpMock.start();
 ```
 
-A good practice would be to use the lifecycle for this purpose.
+The mocked SMTP server uses the configuration within config.props for host and port of the SMTP server and the start method only has an affect in dev and test mode. 
 
-The mocked SMTP server uses the configuration within application.yaml for host and port of the SMTP server and the start method only has an affect in dev and test mode. The mocked SMTP will not start in prod mode.
+Please note, that the SmtpMock class is part of the mangooio-test maven artifact.
