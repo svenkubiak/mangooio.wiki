@@ -1,3 +1,10 @@
+## xx.11.2018 - mangoo I/O 5.0.0 has been released
+I am very pleased to announce the next major step in mangoo I/O with the release of 5.0.0.
+
+This major version focuses on improving the overall framework experience as well as changes that make it even more developer friendly.
+
+See the full changelog for all release information and the migration guide for migration instructions. As this is a major release it will definitly break API compatibility.
+
 ## 05.11.2018 - mangoo I/O 4.18.0 has been released
 I am very pleased to announce the availability of mangoo I/O 4.18.0. This is a maintenance release with version bumps.
 

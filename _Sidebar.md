@@ -8,7 +8,7 @@
 * [Getting started](https://github.com/svenkubiak/mangooio/wiki/Getting-started)
 * [Configuration](https://github.com/svenkubiak/mangooio/wiki/Configuration)
 * [Routing](https://github.com/svenkubiak/mangooio/wiki/Routing)
-* [Lifecycle](https://github.com/svenkubiak/mangooio/wiki/Lifecycle)
+* [Bootstrap](https://github.com/svenkubiak/mangooio/wiki/Bootstrap)
 * [Controllers](https://github.com/svenkubiak/mangooio/wiki/Controllers)
 * [Dependency injection](https://github.com/svenkubiak/mangooio/wiki/Dependency-injection)
 * [Templating](https://github.com/svenkubiak/mangooio/wiki/Templating)
