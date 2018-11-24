@@ -5,7 +5,7 @@ I am very pleased to announce the next major step in mangoo I/O with the release
 
 This major version focuses on improving the overall framework experience as well as changes that make it even more developer friendly.
 
-See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the [migration guide](https://github.com/svenkubiak/mangooio/wiki/Migration#from-4180-to-5000) for migration instructions. As this is a major release it will definitly break API compatibility.
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the [migration guide](https://github.com/svenkubiak/mangooio/wiki/Migration#from-4180-to-500) for migration instructions. As this is a major release it will definitly break API compatibility.
 
 mangoo I/O 3.x.x has now reached legacy status and 4.x.x will go into maintenance mode.
 
