@@ -58,7 +58,7 @@ Once Maven has downloaded all required dependencies you should see the mangoo I/
                           |___/                                  
 
 
-https://github.com/svenkubiak/mangooio | @mangoo_io | 5.0.0-RC1
+https://github.com/svenkubiak/mangooio | @mangoo_io | 5.0.0
 
 10:55:26.399 [main] INFO  io.mangoo.core.Application - HTTP connector listening @127.0.0.1:9090
 10:55:26.407 [main] INFO  io.mangoo.core.Application - mangoo I/O application started in 9051 ms in dev mode. Enjoy.

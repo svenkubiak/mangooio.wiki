@@ -26,9 +26,9 @@ Mail.build()
     .send();
 ```
 
-You can als send a messages with an attachment. See the following example:
+** E-Mails with attachment **
 
-
+You can als send messages with an attachment. See the following example:
 
 ```java
 Mail.build()

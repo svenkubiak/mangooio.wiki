@@ -1,4 +1,4 @@
-mangoo I/O comes with pre-configures Caches based on [Ehcache](http://www.ehcache.org/). To use the default cache in your application, simply inject the cache class.
+mangoo I/O ships with pre-configures Caches based on [Ehcache](http://www.ehcache.org/). To use the default cache in your application, simply inject the cache class.
 
 ```java
 @Inject
@@ -17,7 +17,7 @@ The default mangoo I/O cache has no expiration of entries. So you need to handle
 
 #### Creating a custom cache
 
-mangoo I/O comes with way of creating custom cache according to your needs. See the following example on how to register a custom cache.
+mangoo I/O enables your to create custom caches according to your requirement. See the following example on how to register a custom cache.
 
 ```java
 
@@ -29,4 +29,6 @@ CacheConfiguration<String, Object> configuration = CacheConfigurationBuilder
 Cache cache = Application.getInstance(CacheProvider.class).registerCacheConfiguration(CACHE_NAME, configuration);
 ```
 
-Probably a good place to do such a initialization is the [Lifecycle](https://docs.mangoo.io/lifecycle.html) Class.
+This examples creates a cache with 20.000 entries and an expiration timeoout of 10 minutes.
+
+Probably a good place to do such a cache initialization is the [Bootstrap](https://github.com/svenkubiak/mangooio/wiki/Bootstrap) Class.

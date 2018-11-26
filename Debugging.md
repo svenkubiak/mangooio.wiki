@@ -22,7 +22,7 @@ You can customize the jpda port by setting and additional attribute
 </plugin>
 ```
 
-As an alternative, you could create a Class with a simple Main method and start your application as follows in debug.
+As an alternative you could create a Class with a simple Main method and start your application as follows in debug in your IDE of choice.
 
 ```java
 package main;

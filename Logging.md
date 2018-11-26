@@ -25,7 +25,7 @@ for production environments.
 
 This makes it important to filter the test Log4j2 test configuration during the JAR build. If the Log4j2 test configuration is not filtered during JAR build, it will become active in production. Filter any Log4j2 configuration that should not be in a production environment by using the maven-jar-plugin with the following configuration:
 
-```
+```properties
 <plugin>
 	<groupId>org.apache.maven.plugins</groupId>
 	<artifactId>maven-jar-plugin</artifactId>

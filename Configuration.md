@@ -1,4 +1,4 @@
-mangoo I/O relies on one configuration file for your hole application. The configuration is based on [Jodd Props](https://jodd.org/props/) The properties based file config.props file is located in the src/main/resources folder, along with all other files that are not Java classes. You can add and customize settings, simply by adding a value in the config.props file, for example
+mangoo I/O relies on one configuration file for your application which is based on [Jodd Props](https://jodd.org/props/). The properties based config.props file is located in the src/main/resources folder, along with all other files that are not Java classes. You can add and customize settings by simply adding a value in the config.props file, for example
 
 ```properties
 [application]
