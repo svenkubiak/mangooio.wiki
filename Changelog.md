@@ -1,3 +1,9 @@
+## Version 5.0.1
+
+Unreleased
+
+* Fixed bug that displayed the state of a job incorrectly in the admin interface
+
 ## Version 5.0.0
 
 Released at 26.11.2018
