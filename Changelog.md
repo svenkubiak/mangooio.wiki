@@ -1,8 +1,17 @@
+## Version 5.1.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.0.15.Final -&gt; 2.0.16.Final
+  * junit 5.3.1 -&gt; 5.3.2
+  * junit-platform 1.3.1 -&gt; 1.3.2
+
 ## Version 5.0.1
 
 Unreleased
 
-* Fixed bug that displayed the state of a job incorrectly in the admin interface
+* Fixed bug that displayed the state of a job incorrectly in the admin interface (svenkubiak)
 
 ## Version 5.0.0
 
