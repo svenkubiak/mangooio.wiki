@@ -6,6 +6,7 @@ Unreleased
   * undertow-core 2.0.15.Final -&gt; 2.0.16.Final
   * junit 5.3.1 -&gt; 5.3.2
   * junit-platform 1.3.1 -&gt; 1.3.2
+  * greenmail 1.5.8 -&gt; 1.5.9
 
 ## Version 5.0.1
 
