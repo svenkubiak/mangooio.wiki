@@ -10,7 +10,7 @@ Unreleased
 
 ## Version 5.0.1
 
-Unreleased
+Released at 03.12.2018
 
 * Fixed bug that displayed the state of a job incorrectly in the admin interface (svenkubiak)
 
