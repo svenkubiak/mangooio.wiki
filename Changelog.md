@@ -10,7 +10,7 @@ Unreleased
   * junit-platform 1.3.1 -&gt; 1.3.2
   * greenmail 1.5.8 -&gt; 1.5.9
   * cactoos-matcher 0.11 -&gt; 0.12
-  * classgraph 4.6.1 -&gt; 4.6.7
+  * classgraph 4.6.1 -&gt; 4.6.8
   * awaitility 3.1.3 -&gt; 3.1.5
 
 ## Version 5.0.1
