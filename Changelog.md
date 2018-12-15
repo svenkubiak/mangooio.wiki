@@ -3,6 +3,7 @@
 Unreleased
 
 * [\#401](https://github.com/svenkubiak/mangooio/issues/393) Added method in Response class for sending unrendered body content \(svenkubiak\)
+* Fixed NPE when using JS/CSS minification in development mode
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.15.Final -&gt; 2.0.16.Final
   * junit 5.3.1 -&gt; 5.3.2
