@@ -1,6 +1,6 @@
 ## Version 5.1.0
 
-Unreleased
+16.12.2018
 
 * [\#401](https://github.com/svenkubiak/mangooio/issues/393) Added method in Response class for sending unrendered body content \(svenkubiak\)
 * Fixed NPE when using JS/CSS minification in development mode
@@ -12,6 +12,7 @@ Unreleased
   * cactoos-matcher 0.11 -&gt; 0.12
   * classgraph 4.6.1 -&gt; 4.6.8
   * awaitility 3.1.3 -&gt; 3.1.5
+  * jackson 2.9.7 -&gt; 2.9.8
 
 ## Version 5.0.1
 
