@@ -1,3 +1,10 @@
+## mangoo I/O 5.1.0 has been released
+##### 16.12.2018
+
+I am very pleased to announce the availability of mangoo I/O 5.1.0. This is a maintenance release with version bumps.
+
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the migration guide for migration instructions.
+
 ## mangoo I/O 5.0.0 has been released
 ##### 26.11.2018 
 
