@@ -1,3 +1,11 @@
+## Version 5.2.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * classgraph 4.6.8 -&gt; 4.6.10
+  * plexus-utils 3.1.0 -&gt; 3.1.1
+
 ## Version 5.1.0
 
 16.12.2018
