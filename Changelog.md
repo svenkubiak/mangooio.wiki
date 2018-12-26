@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#404](https://github.com/svenkubiak/mangooio/issues/404) Upgrade LessCSS Compiler to 2.0.0 \(agabrys\)
 * Version bumps \(svenkubiak\)
   * classgraph 4.6.8 -&gt; 4.6.10
   * plexus-utils 3.1.0 -&gt; 3.1.1
@@ -10,7 +11,7 @@ Unreleased
 
 16.12.2018
 
-* [\#401](https://github.com/svenkubiak/mangooio/issues/393) Added method in Response class for sending unrendered body content \(svenkubiak\)
+* [\#401](https://github.com/svenkubiak/mangooio/issues/401) Added method in Response class for sending unrendered body content \(svenkubiak\)
 * Fixed NPE when using JS/CSS minification in development mode
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.15.Final -&gt; 2.0.16.Final
