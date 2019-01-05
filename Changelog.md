@@ -4,7 +4,7 @@ Unreleased
 
 * [\#404](https://github.com/svenkubiak/mangooio/issues/404) Upgraded LessCSS Compiler to 2.0.0 \(agabrys\)
 * Version bumps \(svenkubiak\)
-  * classgraph 4.6.8 -&gt; 4.6.10
+  * classgraph 4.6.8 -&gt; 4.6.12
   * plexus-utils 3.1.0 -&gt; 3.1.1
 
 ## Version 5.1.0
