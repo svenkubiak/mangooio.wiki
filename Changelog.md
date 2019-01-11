@@ -4,6 +4,7 @@ Unreleased
 
 * [\#404](https://github.com/svenkubiak/mangooio/issues/404) Upgraded LessCSS Compiler to 2.0.0 \(agabrys\)
 * Changed handling of additional Security headers (svenkubiak)
+* Changed handling of assets in admin interface (svenkubiak)
 * Added Feature-Policy header (svenkubiak)
 * Version bumps \(svenkubiak\)
   * classgraph 4.6.8 -&gt; 4.6.12
