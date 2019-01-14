@@ -1,6 +1,6 @@
 ## Version 5.2.0
 
-14.02.2019
+14.01.2019
 
 * [\#404](https://github.com/svenkubiak/mangooio/issues/404) Upgraded LessCSS Compiler to 2.0.0 \(agabrys\)
 * Changed handling of additional Security headers (svenkubiak)
