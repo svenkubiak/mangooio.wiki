@@ -1,3 +1,10 @@
+## Version 5.3.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * classgraph 4.6.13 -&gt; 4.6.14
+
 ## Version 5.2.0
 
 14.01.2019
@@ -8,7 +15,7 @@
 * Added Feature-Policy header (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * classgraph 4.6.8 -&gt; 4.6.12
+  * classgraph 4.6.8 -&gt; 4.6.13
   * plexus-utils 3.1.0 -&gt; 3.1.1
 
 ## Version 5.1.0
