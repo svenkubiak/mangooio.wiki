@@ -6,6 +6,7 @@ Unreleased
   * classgraph 4.6.13 -&gt; 4.6.18
   * undertow 2.0.16.Final -&gt; 2.0.17.Final
   * jose4j 0.6.4 -&gt; 0.6.5
+  * cactoos-macthers 0.12 -&gt; 0.13
 
 ## Version 5.2.0
 
