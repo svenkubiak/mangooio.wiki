@@ -4,6 +4,7 @@ Unreleased
 
 * [\#409](https://github.com/svenkubiak/mangooio/issues/409) Added optional 2FA for admin area, controller and request routes \(svenkubiak\)
 * Fixed a bug in TotpUtils that returned an incorrect 2FA QR Code (svenkubiak)
+* Sonar refactorings
 * Version bumps \(svenkubiak\)
   * classgraph 4.6.13 -&gt; 4.6.18
   * undertow 2.0.16.Final -&gt; 2.0.17.Final
