@@ -10,6 +10,8 @@ Unreleased
   * undertow 2.0.16.Final -&gt; 2.0.17.Final
   * jose4j 0.6.4 -&gt; 0.6.5
   * cactoos-matchers 0.12 -&gt; 0.13
+  * httpmime 4.5.6 -&gt; 4.5.7
+  * awaitility 3.1.5 -&gt; 3.1.6
 
 ## Version 5.2.0
 
