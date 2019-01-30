@@ -6,13 +6,14 @@ Unreleased
 * Fixed a bug in TotpUtils that returned an incorrect 2FA QR Code (svenkubiak)
 * Sonar refactorings
 * Version bumps \(svenkubiak\)
-  * classgraph 4.6.13 -&gt; 4.6.22
+  * classgraph 4.6.13 -&gt; 4.6.25
   * undertow 2.0.16.Final -&gt; 2.0.17.Final
   * jose4j 0.6.4 -&gt; 0.6.5
   * cactoos-matchers 0.12 -&gt; 0.13
   * httpmime 4.5.6 -&gt; 4.5.7
   * awaitility 3.1.5 -&gt; 3.1.6
   * plexus-component-annotations 1.7.1 -&gt; 2.0.0
+  * jcasbin 1.1.0 -&gt; 1.2.0
 
 ## Version 5.2.0
 
