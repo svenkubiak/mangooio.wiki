@@ -5,7 +5,7 @@ Unreleased
 * [\#409](https://github.com/svenkubiak/mangooio/issues/409) Added optional 2FA for admin area, controller and request routes \(svenkubiak\)
 * Fixed a bug in TotpUtils that returned an incorrect 2FA QR Code (svenkubiak)
 * Increased startup time of maven plugin by around 15% (svenkubiak)
-* JDPA Debug is now disabled by default (svenkubiak)
+* JDPA Debug in maven plugin is now disabled by default (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * classgraph 4.6.13 -&gt; 4.6.32
