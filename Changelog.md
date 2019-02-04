@@ -8,14 +8,16 @@ Unreleased
 * JDPA Debug is now disabled by default (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * classgraph 4.6.13 -&gt; 4.6.29
+  * classgraph 4.6.13 -&gt; 4.6.32
   * undertow 2.0.16.Final -&gt; 2.0.17.Final
   * jose4j 0.6.4 -&gt; 0.6.5
   * cactoos-matchers 0.12 -&gt; 0.13
+  * cactoos 0.38 -&gt; 0.39
   * httpmime 4.5.6 -&gt; 4.5.7
   * awaitility 3.1.5 -&gt; 3.1.6
   * plexus-component-annotations 1.7.1 -&gt; 2.0.0
   * jcasbin 1.1.0 -&gt; 1.2.0
+  * mockito-core 2.23.4 -&gt; 2.24.0
 
 ## Version 5.2.0
 
