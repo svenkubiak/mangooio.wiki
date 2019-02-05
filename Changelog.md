@@ -1,6 +1,6 @@
 ## Version 5.3.0
 
-Unreleased
+Released at 05.02.2018
 
 * [\#409](https://github.com/svenkubiak/mangooio/issues/409) Added optional 2FA for admin area, controller and request routes \(svenkubiak\)
 * Temporal fix für [CVE-2018-20433](https://nvd.nist.gov/vuln/detail/CVE-2018-20433) until [Quartz library gets updated](https://github.com/quartz-scheduler/quartz/issues/316) (svenkubiak)
