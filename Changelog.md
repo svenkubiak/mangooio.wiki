@@ -1,3 +1,11 @@
+## Version 5.4.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * jodd-props 5.0.6 -&gt; 5.0.7
+  * jodd-mail 5.0.6 -&gt; 5.0.7
+
 ## Version 5.3.0
 
 Released at 05.02.2018
