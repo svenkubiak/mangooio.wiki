@@ -30,7 +30,7 @@ Released at 05.02.2018
 
 ## Version 5.2.0
 
-14.01.2019
+Released at 14.01.2019
 
 * [\#404](https://github.com/svenkubiak/mangooio/issues/404) Upgraded LessCSS Compiler to 2.0.0 \(agabrys\)
 * Changed handling of additional Security headers (svenkubiak)
@@ -43,7 +43,7 @@ Released at 05.02.2018
 
 ## Version 5.1.0
 
-16.12.2018
+Released at 16.12.2018
 
 * [\#401](https://github.com/svenkubiak/mangooio/issues/401) Added method in Response class for sending unrendered body content \(svenkubiak\)
 * Fixed NPE when using JS/CSS minification in development mode
