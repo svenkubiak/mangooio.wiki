@@ -5,6 +5,8 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * jodd-props 5.0.6 -&gt; 5.0.7
   * jodd-mail 5.0.6 -&gt; 5.0.7
+  * junit-jupiter 5.4.0-RC2 -&gt; 5.4.0
+  * junit-platform 1.4.0-RC2 -&gt; 1.4.0
 
 ## Version 5.3.0
 
