@@ -3,6 +3,9 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
+  * log4j 2.11.1 -&gt; 2.11.2
+  * bcprov-jdk15on 1.60 -&gt; 1.61
+  * cactoos-matchers 0.13 -&gt; 0.14
   * jodd-props 5.0.6 -&gt; 5.0.7
   * jodd-mail 5.0.6 -&gt; 5.0.7
   * junit-jupiter 5.4.0-RC2 -&gt; 5.4.0
