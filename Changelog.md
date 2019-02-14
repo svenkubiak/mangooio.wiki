@@ -10,6 +10,7 @@ Unreleased
   * jodd-mail 5.0.6 -&gt; 5.0.7
   * junit-jupiter 5.4.0-RC2 -&gt; 5.4.0
   * junit-platform 1.4.0-RC2 -&gt; 1.4.0
+  * classgraph 4.6.13 -&gt; 4.8.0
 
 ## Version 5.3.0
 
