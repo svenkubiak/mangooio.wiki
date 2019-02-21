@@ -3,6 +3,7 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
+  * undertow-core 2.0.17.Final -&gt; 2.0.18.Final
   * log4j 2.11.1 -&gt; 2.11.2
   * bcprov-jdk15on 1.60 -&gt; 1.61
   * cactoos-matchers 0.13 -&gt; 0.14
