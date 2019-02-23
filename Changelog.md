@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#414](https://github.com/svenkubiak/mangooio/issues/414) Fixed bug that calculated the error rate metric in admin interface incorrectly \(svenkubiak\)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.17.Final -&gt; 2.0.18.Final
   * log4j 2.11.1 -&gt; 2.11.2
