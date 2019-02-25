@@ -4,7 +4,7 @@ Unreleased
 
 * [\#414](https://github.com/svenkubiak/mangooio/issues/414) Fixed bug that calculated the error rate metric in admin interface incorrectly \(svenkubiak\)
 * Version bumps \(svenkubiak\)
-  * undertow-core 2.0.17.Final -&gt; 2.0.18.Final
+  * undertow-core 2.0.17.Final -&gt; 2.0.19.Final
   * log4j 2.11.1 -&gt; 2.11.2
   * bcprov-jdk15on 1.60 -&gt; 1.61
   * cactoos-matchers 0.13 -&gt; 0.14
@@ -12,7 +12,7 @@ Unreleased
   * jodd-mail 5.0.6 -&gt; 5.0.8
   * junit-jupiter 5.4.0-RC2 -&gt; 5.4.0
   * junit-platform 1.4.0-RC2 -&gt; 1.4.0
-  * classgraph 4.6.13 -&gt; 4.8.2
+  * classgraph 4.6.13 -&gt; 4.8.8
   * mockito-core 2.24.0 -&gt; 2.24.5
 
 ## Version 5.3.0
