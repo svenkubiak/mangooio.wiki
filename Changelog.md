@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [\#415](https://github.com/svenkubiak/mangooio/issues/415) Fixed incorrect styling of error page in dev mode \(svenkubiak\)
 * [\#414](https://github.com/svenkubiak/mangooio/issues/414) Fixed bug that calculated the error rate metric in admin interface incorrectly \(svenkubiak\)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.17.Final -&gt; 2.0.19.Final
