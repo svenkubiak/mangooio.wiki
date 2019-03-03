@@ -4,6 +4,7 @@ Unreleased
 
 * [\#415](https://github.com/svenkubiak/mangooio/issues/415) Fixed incorrect styling of error page in dev mode \(svenkubiak\)
 * [\#414](https://github.com/svenkubiak/mangooio/issues/414) Fixed bug that calculated the error rate metric incorrectly \(svenkubiak\)
+* Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.17.Final -&gt; 2.0.19.Final
   * log4j 2.11.1 -&gt; 2.11.2
@@ -199,7 +200,7 @@ Released at 18.05.2018
 * [\#363](https://github.com/svenkubiak/mangooio/issues/363) Keys are now enforced to at least 512 Bit and validated on startup \(svenkubiak\)
 * [\#360](https://github.com/svenkubiak/mangooio/issues/360) Switched from commons-email to jodd-email \(svenkubiak\)
 * [\#358](https://github.com/svenkubiak/mangooio/issues/358) Refactored and increased cookie handling and security \(svenkubiak\)
-* Fixed concurrency bug in dispatcherHandler \(svenkubiak\)
+* Fixed concurrency bug in DispatcherHandler \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
 * Version bumps \(svenkubiak\) 
   * undertow-core 2.0.4.Final -&gt; 2.0.7.Final
