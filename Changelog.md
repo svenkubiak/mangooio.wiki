@@ -16,7 +16,7 @@ Unreleased
   * junit-jupiter 5.4.0-RC2 -&gt; 5.4.0
   * junit-platform 1.4.0-RC2 -&gt; 1.4.0
   * classgraph 4.6.13 -&gt; 4.8.12
-  * mockito-core 2.24.0 -&gt; 2.24.5
+  * mockito-core 2.24.0 -&gt; 2.25.0
   * jsass 5.7.3 -&gt; 5.7.4
 
 ## Version 5.3.0
