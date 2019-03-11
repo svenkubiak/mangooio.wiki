@@ -11,13 +11,15 @@ Unreleased
   * bcprov-jdk15on 1.60 -&gt; 1.61
   * cactoos-matchers 0.13 -&gt; 0.14
   * cactoos 0.39 -&gt; 0.40
-  * jodd-props 5.0.6 -&gt; 5.0.9
-  * jodd-mail 5.0.6 -&gt; 5.0.9
+  * jodd-props 5.0.6 -&gt; 5.0.10
+  * jodd-mail 5.0.6 -&gt; 5.0.10
   * junit-jupiter 5.4.0-RC2 -&gt; 5.4.0
   * junit-platform 1.4.0-RC2 -&gt; 1.4.0
-  * classgraph 4.6.13 -&gt; 4.8.12
+  * classgraph 4.6.13 -&gt; 4.8.14
   * mockito-core 2.24.0 -&gt; 2.25.0
   * jsass 5.7.3 -&gt; 5.7.4
+  * guava 27.0.1-jre -&gt; 27.1-jre
+  * plexus-utils 3.1.1 -&gt; 3.2.0
 
 ## Version 5.3.0
 
