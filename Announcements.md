@@ -1,7 +1,7 @@
-## mangoo I/O 5.3.0 has been released
+## mangoo I/O 5.4.0 has been released
 ##### 11.03.2019
 
-I am very pleased to announce the availability of mangoo I/O 5.3.0. This is a maintenance release with version bumps and also contains a temporal security fix for an Quartz scheduler library. Update asap is recommended.
+I am very pleased to announce the availability of mangoo I/O 5.4.0. This is a maintenance release with version bumps.
 
 ## mangoo I/O 5.3.0 has been released
 ##### 05.02.2019
