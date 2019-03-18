@@ -1,3 +1,12 @@
+## Version 5.5.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * junit-juniper 5.4.0 -&gt; 5.4.1
+  * junit-platform 1.4.0 -&gt; 1.4.1
+  * mockito-core 2.25.0 -&gt; 2.25.1
+
 ## Version 5.4.0
 
 Released at 11.03.2019
