@@ -2,6 +2,7 @@
 
 Unreleased
 
+* MinRequestTime in Metrics is now counted only if MinRequestTime > 0 (svenkubiak)
 * Version bumps \(svenkubiak\)
   * junit-juniper 5.4.0 -&gt; 5.4.1
   * junit-platform 1.4.0 -&gt; 1.4.1
