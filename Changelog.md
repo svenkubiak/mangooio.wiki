@@ -7,6 +7,7 @@ Unreleased
   * junit-juniper 5.4.0 -&gt; 5.4.1
   * junit-platform 1.4.0 -&gt; 1.4.1
   * mockito-core 2.25.0 -&gt; 2.25.1
+  * classgraph 4.8.14 -&gt; 4.8.15
 
 ## Version 5.4.0
 
