@@ -10,6 +10,7 @@ Unreleased
   * classgraph 4.8.14 -&gt; 4.8.21
   * greenmail 1.5.9 -&gt; 1.5.10
   * c3p0 0.9.5.3 -&gt; 0.9.5.4
+  * quartz 2.3.0 -&gt; 2.3.1
 
 ## Version 5.4.0
 
