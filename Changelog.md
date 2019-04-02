@@ -13,6 +13,8 @@ Unreleased
   * quartz 2.3.0 -&gt; 2.3.1
   * jsass 5.7.4 -&gt; 5.8.0
   * httpmime 4.5.7 -&gt; 4.5.8
+  * jodd-props 5.0.10 -&gt; 5.0.11
+  * jodd-mail 5.0.10 -&gt; 5.0.11
 
 ## Version 5.4.0
 
