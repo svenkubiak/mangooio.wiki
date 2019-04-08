@@ -4,10 +4,11 @@ Unreleased
 
 * MinRequestTime in Metrics is now counted only if MinRequestTime > 0 (svenkubiak)
 * Version bumps \(svenkubiak\)
+  * undertow-core 2.0.19.Final -&gt; 2.0.20.Final
   * junit-juniper 5.4.0 -&gt; 5.4.1
   * junit-platform 1.4.0 -&gt; 1.4.1
   * mockito-core 2.25.0 -&gt; 2.25.1
-  * classgraph 4.8.14 -&gt; 4.8.23
+  * classgraph 4.8.14 -&gt; 4.8.24
   * greenmail 1.5.9 -&gt; 1.5.10
   * c3p0 0.9.5.3 -&gt; 0.9.5.4
   * quartz 2.3.0 -&gt; 2.3.1
