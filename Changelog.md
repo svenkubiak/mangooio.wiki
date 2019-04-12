@@ -16,6 +16,7 @@ Unreleased
   * httpmime 4.5.7 -&gt; 4.5.8
   * jodd-props 5.0.10 -&gt; 5.0.11
   * jodd-mail 5.0.10 -&gt; 5.0.11
+  * ehcache-clustered 3.7.0 -&gt; 3.7.1
 
 ## Version 5.4.0
 
