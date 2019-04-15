@@ -11,12 +11,14 @@ Unreleased
   * classgraph 4.8.14 -&gt; 4.8.24
   * greenmail 1.5.9 -&gt; 1.5.10
   * c3p0 0.9.5.3 -&gt; 0.9.5.4
+  * maven 3.6.0 -&gt; 3.6.1
   * quartz 2.3.0 -&gt; 2.3.1
   * jsass 5.7.4 -&gt; 5.8.0
   * httpmime 4.5.7 -&gt; 4.5.8
-  * jodd-props 5.0.10 -&gt; 5.0.11
-  * jodd-mail 5.0.10 -&gt; 5.0.11
+  * jodd-props 5.0.10 -&gt; 5.0.12
+  * jodd-mail 5.0.10 -&gt; 5.0.12
   * ehcache-clustered 3.7.0 -&gt; 3.7.1
+  * commons-lang3 3.8.1 -&gt; 3.9
 
 ## Version 5.4.0
 
