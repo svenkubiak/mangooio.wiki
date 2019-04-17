@@ -1,6 +1,6 @@
 ## Version 5.5.0
 
-Unreleased
+Released at 17.04.2019
 
 * MinRequestTime in Metrics is now counted only if MinRequestTime > 0 (svenkubiak)
 * Bumped to latest version of Bootstrap and jQuery in Admin interface (svenkubiak)
