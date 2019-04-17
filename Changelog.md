@@ -3,6 +3,8 @@
 Unreleased
 
 * MinRequestTime in Metrics is now counted only if MinRequestTime > 0 (svenkubiak)
+* Bumped to latest version of Bootstrap and jQuery in Admin interface (svenkubiak)
+* Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.19.Final -&gt; 2.0.20.Final
   * junit-juniper 5.4.0 -&gt; 5.4.1
