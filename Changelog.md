@@ -2,6 +2,10 @@
 
 Unreleased
 
+* Version bumps \(svenkubiak\)
+  * classgraph 4.8.24 -&gt; 4.8.25
+  * cactoos 0.40 -&gt; 0.41
+
 ## Version 5.5.0
 
 Released at 17.04.2019
