@@ -3,7 +3,7 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
-  * classgraph 4.8.24 -&gt; 4.8.27
+  * classgraph 4.8.24 -&gt; 4.8.31
   * cactoos 0.40 -&gt; 0.41
   * cactoos-matcher 0.14 -&gt; 0.15
   * jcasbin 1.20 -&gt; 1.30
