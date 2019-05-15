@@ -3,10 +3,12 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
-  * classgraph 4.8.24 -&gt; 4.8.34
+  * classgraph 4.8.24 -&gt; 4.8.35
   * cactoos 0.40 -&gt; 0.41
   * cactoos-matcher 0.14 -&gt; 0.15
   * jcasbin 1.20 -&gt; 1.30
+  * jodd-mail 5.0.12 -&gt; 5.0.13
+  * jodd-props 5.0.12 -&gt; 5.0.13
 
 ## Version 5.5.0
 
