@@ -10,6 +10,7 @@ Unreleased
   * jodd-mail 5.0.12 -&gt; 5.0.13
   * jodd-props 5.0.12 -&gt; 5.0.13
   * jackson-databind 2.9.8 -&gt; 2.9.9
+  * zxing 3.3.3 -&gt; 3.4.0
 
 ## Version 5.5.0
 
