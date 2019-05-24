@@ -1,6 +1,10 @@
-## Version 5.6.0
+## Version 5.7.0
 
 Unreleased
+
+## Version 5.6.0
+
+Release at 24.05.2019
 
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.24 -&gt; 4.8.35
