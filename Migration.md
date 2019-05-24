@@ -1,3 +1,6 @@
+## From 5.5.0 to 5.6.0
+This is a drop-in replacement.
+
 ## From 5.4.0 to 5.5.0
 This is a drop-in replacement.
 
