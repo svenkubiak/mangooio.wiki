@@ -2,6 +2,9 @@
 
 Unreleased
 
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.0.20.Final -&gt; 2.0.21.Final
+
 ## Version 5.6.0
 
 Release at 24.05.2019
