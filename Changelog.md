@@ -5,6 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.20.Final -&gt; 2.0.21.Final
   * mockito-core 2.27.0 -&gt; 2.28.2
+  * cactoos-matcher 0.15 -&gt; 0.16
 
 ## Version 5.6.0
 
