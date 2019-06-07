@@ -6,6 +6,9 @@ Unreleased
   * undertow-core 2.0.20.Final -&gt; 2.0.21.Final
   * mockito-core 2.27.0 -&gt; 2.28.2
   * cactoos-matcher 0.15 -&gt; 0.16
+  * bcprov-jdk15on 1.61 -&gt; 1.62
+  * junit-platform 1.5.0-M1 -&gt; 1.5.0-RC1
+  * junit-jupiter 5.5.0-M1 -&gt; 5.5.0-RC1
 
 ## Version 5.6.0
 
