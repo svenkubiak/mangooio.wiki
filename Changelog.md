@@ -10,6 +10,8 @@ Unreleased
   * bcprov-jdk15on 1.61 -&gt; 1.62
   * junit-platform 1.5.0-M1 -&gt; 1.5.0-RC1
   * junit-jupiter 5.5.0-M1 -&gt; 5.5.0-RC1
+  * httpmime 4.5.8 -&gt; 4.5.9
+  * guava 27.1-jre -&gt; 28.0-jre
 
 ## Version 5.6.0
 
