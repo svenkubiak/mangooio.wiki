@@ -1,3 +1,12 @@
+## Version 5.8.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.0.21.Final -&gt; 2.0.22.Final
+  * classgraph 4.8.40 -&gt; 4.8.41
+  * jsass 5.8.0 -&gt; 5.9.1
+
 ## Version 5.7.0
 
 Released at 15.06.2019
