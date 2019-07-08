@@ -6,6 +6,17 @@ Unreleased
   * undertow-core 2.0.21.Final -&gt; 2.0.22.Final
   * classgraph 4.8.40 -&gt; 4.8.41
   * jsass 5.8.0 -&gt; 5.9.1
+  * log4j 2.11.2 -&gt; 2.12.0
+  * Jersey 2.28 -&gt; 2.29
+  * Junit 5.5.0-RC1 -&gt; 5.5.0
+  * Junit Platform 1.5.0-RC1 -&gt; 1.5.0
+  * Jodd-Mail 5.0.13 -&gt; 5.1.0
+  * Jodd-Props 5.0.13 -&gt; 5.1.0
+  * JCasbin 1.3.0 -&gt; 1.4.0
+  * Jackson-Databind 2.9.9 -&gt; 2.9.9.1
+  * Cactoos 0.41 -&gt; 0.42
+  * Classgraph 5.9.1 -&gt; 5.9.2
+  * ZT-Exec 1.10 -&gt; 1.11 
 
 ## Version 5.7.0
 
