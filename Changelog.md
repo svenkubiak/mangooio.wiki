@@ -16,7 +16,8 @@ Unreleased
   * Jackson-Databind 2.9.9 -&gt; 2.9.9.1
   * Cactoos 0.41 -&gt; 0.42
   * Classgraph 5.9.1 -&gt; 5.9.2
-  * ZT-Exec 1.10 -&gt; 1.11 
+  * zt-exec 1.10 -&gt; 1.11 
+  * mockito-core 2.28.2 -&gt; 3.0.0
 
 ## Version 5.7.0
 
