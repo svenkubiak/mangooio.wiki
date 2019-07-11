@@ -18,6 +18,7 @@ Unreleased
   * Classgraph 5.9.1 -&gt; 5.9.2
   * zt-exec 1.10 -&gt; 1.11 
   * mockito-core 2.28.2 -&gt; 3.0.0
+  * plexus-utils 3.2.0 -&gt; 3.2.1
 
 ## Version 5.7.0
 
