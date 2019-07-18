@@ -1,6 +1,6 @@
 ## Version 5.8.0
 
-Unreleased
+Released at 18.07.2019
 
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.21.Final -&gt; 2.0.22.Final
