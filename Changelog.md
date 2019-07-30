@@ -7,7 +7,6 @@ Unreleased
   * Junit Platform 1.5.0 -&gt; 1.5.1
   * Jackson-Databin 2.9.9.1 -&gt; 2.10.0.pr1
   * ehcache-clustered 3.7.1 -&gt; 3.8.0
-  * dsiutils 2.5.4 -&gt; 2.5.5
 
 ## Version 5.8.0
 
