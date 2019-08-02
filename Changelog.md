@@ -8,6 +8,19 @@ Unreleased
   * Jackson-Databin 2.9.9.1 -&gt; 2.9.9.2
   * ehcache-clustered 3.7.1 -&gt; 3.8.0
   * undertow-core 2.0.22.Final -&gt; 2.0.23.Final
+  * Sonar refactorings
+
+## Version 5.8.1
+
+Released at 02.08.2019
+
+* Version bumps \(svenkubiak\)
+  * Junit 5.5.0 -&gt; 5.5.1
+  * Junit Platform 1.5.0 -&gt; 1.5.1
+  * Jackson-Databin 2.9.9.1 -&gt; 2.9.9.2
+  * ehcache-clustered 3.7.1 -&gt; 3.8.0
+  * undertow-core 2.0.22.Final -&gt; 2.0.23.Final
+  * Sonar refactorings
  
 ## Version 5.8.0
 
