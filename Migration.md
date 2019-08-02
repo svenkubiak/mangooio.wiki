@@ -1,3 +1,6 @@
+## From 5.8.0 to 5.8.1
+This is a drop-in replacement.
+
 ## From 5.7.0 to 5.8.0
 This is a drop-in replacement.
 
