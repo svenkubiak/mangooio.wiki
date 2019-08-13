@@ -9,7 +9,7 @@ Unreleased
   * ehcache-clustered 3.7.1 -&gt; 3.8.0
   * jackson-databind 2.9.9.2 - 2.9.9.3
   * log4j 2.12.0 -&gt; 2.12.1
-  * undertow-core 2.0.22.Final -&gt; 2.0.23.Final
+  * undertow-core 2.0.22.Final -&gt; 2.0.24.Final
   * Sonar refactorings
 
 ## Version 5.8.1
