@@ -10,6 +10,7 @@ Unreleased
   * jackson-databind 2.9.9.2 - 2.9.9.3
   * log4j 2.12.0 -&gt; 2.12.1
   * undertow-core 2.0.22.Final -&gt; 2.0.24.Final
+  * classgraph 4.8.43 -&gt; 4.8.44
   * Sonar refactorings
 
 ## Version 5.8.1
