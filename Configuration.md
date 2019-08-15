@@ -130,6 +130,7 @@ This is an overview of the out-of-thebox configuration options for the applicati
 | application.admin.enable | Enable or disable the administrative /@admin URL | false |
 | application.admin.username | The username for all administrative URLs | – |
 | application.admin.password | The password for all administrative URLs as JBcrypt hashed value | – |
+| application.admin.secret | The secret for 2FA for administrative access | – |
 | application.jwt.encrypt | Whether to encrypt the Json Web Token or not | false |
 | application.headers.xssprotection | Header for XSS protection | 1 |
 | application.headers.xcontenttypeoptions | Header for X-ContentType options | nosniff |
@@ -151,6 +152,9 @@ This is an overview of the out-of-thebox configuration options for the applicati
 | smtp.password | The password of your SMTP server | – |
 | smtp.from | The default SMTP from address | mangoo I/O application noreply@example.com |
 | smtp.ssl | Wether or not to use SSL with your SMTP server | false |
+| smtp.debug | Wether or not to use debug mode for your SMTP server | false |
+| smtp.plaintexttls | Wether to use plaintext TLS for your SMTP server | false |
+| smtp.starttls | Wether to use STARTTLS for your SMTP server | true |
 | undertow.maxentitysize | The maximum limit of an entity size in byte | 4194304 |
 
 ## JVM arguments
