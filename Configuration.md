@@ -12,7 +12,7 @@ Config values are accessed in your application with a dot-notation. If you have 
 ```properties
 [application]
 	minify.js = true
-    minify.css = true
+        minify.css = true
 ```
 
 this would be accessible by the following keys in your application
