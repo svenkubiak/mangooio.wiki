@@ -1,7 +1,9 @@
 ## Version 5.9.0
 
-Unreleased
+Released at 15.08.2019
 
+* Fixed async mail sending (svenkubiak)
+* Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * Junit 5.5.0 -&gt; 5.5.1
   * Junit Platform 1.5.0 -&gt; 1.5.1
@@ -11,7 +13,6 @@ Unreleased
   * log4j 2.12.0 -&gt; 2.12.1
   * undertow-core 2.0.22.Final -&gt; 2.0.24.Final
   * classgraph 4.8.43 -&gt; 4.8.44
-  * Sonar refactorings
 
 ## Version 5.8.1
 
