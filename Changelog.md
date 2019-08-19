@@ -1,3 +1,13 @@
+## Version 5.10.0
+
+Unreleased
+
+* Sonar refactorings (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.0.24.Final -&gt; 2.0.25.Final
+  * classgraph 4.8.44 -&gt; 4.8.45
+  * freemarker 2.8.23 -&gt; 2.8.24
+
 ## Version 5.9.0
 
 Released at 15.08.2019
