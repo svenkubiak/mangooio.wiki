@@ -5,8 +5,9 @@ Unreleased
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.24.Final -&gt; 2.0.25.Final
-  * classgraph 4.8.44 -&gt; 4.8.46
+  * classgraph 4.8.44 -&gt; 4.8.47
   * freemarker 2.8.23 -&gt; 2.8.24
+  * guava 28.0-jre -&gt; 28.1-jre
 
 ## Version 5.9.0
 
