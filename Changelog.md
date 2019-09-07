@@ -3,6 +3,7 @@
 Unreleased
 
 * [\#431](https://github.com/svenkubiak/mangooio/issues/431) Added CORS handler \(svenkubiak\)
+* Upgraded Admin Dashboard to latest AdminLTE version
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.24.Final -&gt; 2.0.26.Final
