@@ -10,7 +10,7 @@ Unreleased
   * classgraph 4.8.44 -&gt; 4.8.47
   * freemarker 2.8.23 -&gt; 2.8.24
   * guava 28.0-jre -&gt; 28.1-jre
-  * awaitility 4.0.0-rc1 -&gt; 4.0.0
+  * awaitility 4.0.0-rc1 -&gt; 4.0.1
 
 ## Version 5.9.0
 
