@@ -11,6 +11,8 @@ Unreleased
   * freemarker 2.8.23 -&gt; 2.8.24
   * guava 28.0-jre -&gt; 28.1-jre
   * awaitility 4.0.0-rc1 -&gt; 4.0.1
+  * juniper 5.5.1 -&gt; 5.5.2
+  * juniper-platform 1.5.1 -&gt; 1.5.2
 
 ## Version 5.9.0
 
