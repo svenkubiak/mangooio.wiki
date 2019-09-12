@@ -1,3 +1,9 @@
+## Version 5.10.1
+
+Released at 12.09.2019
+
+* Bumped BeanUtils version to 1.9.4 to fix CVE-2019-10086 (svenkubiak)
+
 ## Version 5.10.0
 
 Released at 12.09.2019
