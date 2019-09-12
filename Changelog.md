@@ -1,6 +1,6 @@
 ## Version 5.10.0
 
-Unreleased
+Released at 12.09.2019
 
 * [\#431](https://github.com/svenkubiak/mangooio/issues/431) Added CORS handler \(svenkubiak\)
 * Upgraded Admin Dashboard to latest AdminLTE version
