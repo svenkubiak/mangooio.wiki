@@ -26,6 +26,7 @@ Here are some key features of mangoo I/O in a nutshell:
 * Strong cryptography and enforced security
 * Build-in EventBus for asynchronous tasks
 * Administrative interface
+* Supports CORS
 * Build-in asset minification
 * Flexible testing tools
 * Simple Deployment and CI-Integration
@@ -52,12 +53,12 @@ Here are some used libraries and their purpose in mangoo I/O.
 
 ## By the numbers
 
-* 1.243 Sonar rules
-* 9.057 Lines of code
-* 2.346 Commits
-* 538 Unit tests
-* 3 years development maturity
-* 243 cups of coffee (estimated)
+* 1.335 Sonar rules
+* 9.472 Lines of code
+* 2.566 Commits
+* 554 Unit tests
+* 4+ years development maturity
+* 283 cups of coffee (estimated)
 
 ## Resources
 
