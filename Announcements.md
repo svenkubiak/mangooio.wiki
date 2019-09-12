@@ -1,7 +1,12 @@
+## mangoo I/O 5.10.0 has been released
+##### 12.09.2019
+
+I am very pleased to announce the availability of mangoo I/O 5.10.0. This versions ships with a new CORS handler and with version bumps.
+
 ## mangoo I/O 5.9.0 has been released
 ##### 15.08.2019
 
-I am very pleased to announce the availability of mangoo I/O 5.8.0. This is a maintenance release with version bumps.
+I am very pleased to announce the availability of mangoo I/O 5.9.0. This is a maintenance release with version bumps.
 
 ## mangoo I/O 5.8.1 has been released
 ##### 02.08.2019
