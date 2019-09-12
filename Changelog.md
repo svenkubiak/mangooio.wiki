@@ -14,6 +14,8 @@ Unreleased
   * juniper 5.5.1 -&gt; 5.5.2
   * juniper-platform 1.5.1 -&gt; 1.5.2
   * httpmime 4.5.9 -&gt; 4.5.10
+  * bouncycastle 1.62 -&gt; 1.63
+  * jersey 2.29 -&gt; 2.29.1
 
 ## Version 5.9.0
 
