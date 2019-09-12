@@ -1,3 +1,8 @@
+## mangoo I/O 5.10.1 has been released
+##### 12.09.2019
+
+I am very pleased to announce the availability of mangoo I/O 5.10.1. This is a maintenance release that fixed a dependency CVE.
+
 ## mangoo I/O 5.10.0 has been released
 ##### 12.09.2019
 
