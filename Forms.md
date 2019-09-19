@@ -45,9 +45,9 @@ No lets imagine that you want to validate, that the firstname and lastname from 
 
 ```java
 public Response form(Form form) {
-    form.validation().email("email");
-    form.validation().required("firstname");
-    form.validation().required("lastname");
+    form.expectEmail("email");
+    form.expectValue("firstname");
+    form.expectValue("lastname");
 
     if (form.isValid()) {
         //Handle form
@@ -121,4 +121,3 @@ validation.url={0} must be a valid URL
 validation.regex={0} is invalid
 validation.numeric={0} must be an numeric value
 ```
-
