@@ -3,6 +3,7 @@
 * Version bumps \(svenkubiak\)
   * cactoos-matcher 0.17 -&gt; 0.18
   * jsass 5.9.2 -&gt; 5.10.1
+  * bouncycastle 1.63 -&gt; 1.64
 
 ## Version 5.10.1
 
