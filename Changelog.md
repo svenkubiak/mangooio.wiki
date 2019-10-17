@@ -8,6 +8,7 @@ Unreleased
   * bouncycastle 1.63 -&gt; 1.64
   * undertow-core 2.0.26.Final -&gt; 2.0.27.Final
   * classgraph 4.8.47 -&gt; 4.8.48
+  * hamcrest 2.2-rc1 -&gt; 2.3
 
 ## Version 5.10.1
 
