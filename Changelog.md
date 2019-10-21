@@ -7,7 +7,7 @@ Unreleased
   * jsass 5.9.2 -&gt; 5.10.1
   * bouncycastle 1.63 -&gt; 1.64
   * undertow-core 2.0.26.Final -&gt; 2.0.27.Final
-  * classgraph 4.8.47 -&gt; 4.8.48
+  * classgraph 4.8.47 -&gt; 4.8.52
   * hamcrest 2.2-rc1 -&gt; 2.2
 
 ## Version 5.10.1
