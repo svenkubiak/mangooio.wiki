@@ -5,11 +5,12 @@ Unreleased
 * Updated AdminLTE3 to latest version
 * Version bumps \(svenkubiak\)
   * cactoos-matcher 0.17 -&gt; 0.18
-  * jsass 5.9.2 -&gt; 5.10.1
+  * jsass 5.9.2 -&gt; 5.10.2
   * bouncycastle 1.63 -&gt; 1.64
   * undertow-core 2.0.26.Final -&gt; 2.0.27.Final
   * classgraph 4.8.47 -&gt; 4.8.52
   * hamcrest 2.2-rc1 -&gt; 2.2
+  * greenmail 1.5.10 -&gt; 1.5.11
 
 ## Version 5.10.1
 
