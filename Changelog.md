@@ -11,6 +11,8 @@ Unreleased
   * classgraph 4.8.47 -&gt; 4.8.52
   * hamcrest 2.2-rc1 -&gt; 2.2
   * greenmail 1.5.10 -&gt; 1.5.11
+  * quartz 2.3.1 -&gt; 2.3.2
+  * plexus-components 2.0.0 -&gt; 2.1.0
 
 ## Version 5.10.1
 
