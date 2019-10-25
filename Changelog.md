@@ -1,6 +1,6 @@
 ## Version 5.11.0
 
-Unreleased
+Released at 24.10.2019
 
 * Updated AdminLTE3 to latest version
 * Version bumps \(svenkubiak\)
@@ -13,6 +13,7 @@ Unreleased
   * greenmail 1.5.10 -&gt; 1.5.11
   * quartz 2.3.1 -&gt; 2.3.2
   * plexus-components 2.0.0 -&gt; 2.1.0
+  * jose4j 0.6.5 -&gt; 0.7.0
 
 ## Version 5.10.1
 
