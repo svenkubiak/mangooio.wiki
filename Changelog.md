@@ -8,7 +8,7 @@ Unreleased
 
 Released at 24.10.2019
 
-* Updated AdminLTE3 to latest version
+* Updated AdminLTE3 to latest version (svenkubiak)
 * Version bumps \(svenkubiak\)
   * cactoos-matcher 0.17 -&gt; 0.18
   * jsass 5.9.2 -&gt; 5.10.2
