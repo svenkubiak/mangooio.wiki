@@ -1,3 +1,9 @@
+## Version 5.12.0
+
+Unreleased
+
+* [#440](https://github.com/svenkubiak/mangooio/issues/440) Added option to inject config values (svenkubiak)
+
 ## Version 5.11.0
 
 Released at 24.10.2019
