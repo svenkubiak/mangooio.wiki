@@ -2,9 +2,9 @@
 
 Unreleased
 
-* [#440](https://github.com/svenkubiak/mangooio/issues/440) Added option to inject config values (svenkubiak)
 * [#443](https://github.com/svenkubiak/mangooio/issues/443) Enhanced Scheduler with "Every" option (svenkubiak)
 * [#441](https://github.com/svenkubiak/mangooio/issues/441) Wrapped eMail implementation to make it more fluent (svenkubiak)
+* [#440](https://github.com/svenkubiak/mangooio/issues/440) Added option to inject config values (svenkubiak)
 
 ## Version 5.11.0
 
