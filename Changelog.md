@@ -6,7 +6,7 @@ Unreleased
 * [#441](https://github.com/svenkubiak/mangooio/issues/441) Wrapped eMail implementation to make it more fluent (svenkubiak)
 * [#440](https://github.com/svenkubiak/mangooio/issues/440) Added option to inject config values (svenkubiak)
 * [#435](https://github.com/svenkubiak/mangooio/issues/435) Added new ThinJAR generation (svenkubiak)
-* Updated Admin area to AdminLTE 3 Final
+* Updated Admin area to AdminLTE3 Final
 * Sonar refactorings
 
 ## Version 5.11.0
