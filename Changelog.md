@@ -8,6 +8,8 @@ Unreleased
 * [#435](https://github.com/svenkubiak/mangooio/issues/435) Added new ThinJAR generation (svenkubiak)
 * Updated Admin area to AdminLTE3 Final
 * Sonar refactorings
+* Version bumps \(svenkubiak\)
+  * classgraph 4.8.52 -&gt; 4.8.53
 
 ## Version 5.11.0
 
