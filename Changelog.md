@@ -12,6 +12,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.52 -&gt; 4.8.53
   * jsass 5.10.2 -&gt; 5.10.3
+  * undertow-core 2.0.27.Final -&gt; 2.0.28.Final
 
 ## Version 5.11.0
 
