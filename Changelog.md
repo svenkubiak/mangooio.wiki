@@ -10,7 +10,7 @@ Unreleased
 * Updated Admin area to AdminLTE3 Final (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * classgraph 4.8.52 -&gt; 4.8.53
+  * classgraph 4.8.52 -&gt; 4.8.54
   * jsass 5.10.2 -&gt; 5.10.3
   * undertow-core 2.0.27.Final -&gt; 2.0.28.Final
 
