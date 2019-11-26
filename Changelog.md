@@ -1,6 +1,6 @@
 ## Version 5.12.0
 
-Unreleased
+Released at 28.11.2019
 
 * [#443](https://github.com/svenkubiak/mangooio/issues/443) Enhanced Scheduler with "Every" option (svenkubiak)
 * [#442](https://github.com/svenkubiak/mangooio/issues/442) Minor refactorings on Form object to make it more fluent (svenkubiak)
