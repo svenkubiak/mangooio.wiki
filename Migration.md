@@ -1,3 +1,6 @@
+## From 5.11.0 to 5.12.0
+This is a drop-in replacement.
+
 ## From 5.10.0 to 5.11.0
 This is a drop-in replacement.
 
