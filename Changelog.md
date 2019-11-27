@@ -1,5 +1,12 @@
 ## Version 5.12.0
 
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * classgraph 4.8.54 -&gt; 4.8.55
+
+## Version 5.12.0
+
 Released at 28.11.2019
 
 * [#443](https://github.com/svenkubiak/mangooio/issues/443) Enhanced Scheduler with "Every" option (svenkubiak)
