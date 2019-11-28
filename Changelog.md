@@ -3,7 +3,7 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
-  * classgraph 4.8.54 -&gt; 4.8.55
+  * classgraph 4.8.54 -&gt; 4.8.56
 
 ## Version 5.12.0
 
