@@ -5,6 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.54 -&gt; 4.8.58
   * mockito-core 3.1.0 -&gt; 3.2.0
+  * cactoos 0.42 -&gt; 0.43
 
 ## Version 5.12.0
 
