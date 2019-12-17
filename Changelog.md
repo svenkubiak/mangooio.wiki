@@ -4,7 +4,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.54 -&gt; 4.8.58
-  * mockito-core 3.1.0 -&gt; 3.2.0
+  * mockito-core 3.1.0 -&gt; 3.2.4
   * cactoos 0.42 -&gt; 0.43
   * log4j 2.12.1 -&gt; 2.13.0
 
