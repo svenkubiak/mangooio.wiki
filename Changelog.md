@@ -3,10 +3,14 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
+  * undertow-core 2.0.28.Final -&gt; 2.0.29.Final
   * classgraph 4.8.54 -&gt; 4.8.58
   * mockito-core 3.1.0 -&gt; 3.2.4
   * cactoos 0.42 -&gt; 0.43
   * log4j 2.12.1 -&gt; 2.13.0
+  * guava 28.1-jre -&gt; 28.2-jre
+  * awaitility 4.0.1 -&gt; 4.0.2
+  * jackson 2.10.1 -&gt; 2.10.2
 
 ## Version 5.12.0
 
