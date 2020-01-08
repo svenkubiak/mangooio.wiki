@@ -2,6 +2,7 @@
 
 Unreleased
 
+* config.props does now support empty values (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.28.Final -&gt; 2.0.29.Final
   * classgraph 4.8.54 -&gt; 4.8.60
