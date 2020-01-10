@@ -1,1 +1,1 @@
-mangoo I/O 2015-2019 | [@mangoo_io](https://twitter.com/mangoo_io) | sk@svenkubiak.de
+mangoo I/O 2015-2020 | [@mangoo_io](https://twitter.com/mangoo_io) | sk@svenkubiak.de
