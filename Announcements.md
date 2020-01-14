@@ -1,3 +1,8 @@
+## mangoo I/O 5.13.0 has been released
+##### 14.01.2019
+
+I am very pleased to announce the availability of mangoo I/O 5.13.0. This is a maintenance release with version bumps.
+
 ## mangoo I/O 5.12.0 has been released
 ##### 28.11.2019
 
