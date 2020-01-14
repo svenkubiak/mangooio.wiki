@@ -1,6 +1,6 @@
 ## Version 5.13.0
 
-Unreleased
+Released at 14.01.2019
 
 * config.props does now support empty values (svenkubiak)
 * Version bumps \(svenkubiak\)
