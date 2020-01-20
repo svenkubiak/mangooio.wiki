@@ -1,3 +1,22 @@
+## Version 5.14.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * http-mime 4.5.10 -&gt; 4.5.11
+
+## Version 5.13.2
+
+Released at 19.01.2019
+
+* No changes release due to Maven Central issues (svenkubiak)
+
+## Version 5.13.1
+
+Released at 17.01.2019
+
+* No changes release due to Maven Central issues (svenkubiak)
+
 ## Version 5.13.0
 
 Released at 14.01.2019
