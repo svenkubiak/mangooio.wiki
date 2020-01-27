@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [#452](https://github.com/svenkubiak/mangooio/issues/452) Updated AdminLTE to latest version (svenkubiak)
 * Version bumps \(svenkubiak\)
   * http-mime 4.5.10 -&gt; 4.5.11
   * prettytime 4.0.2.Final -&gt; 4.0.3.Final
