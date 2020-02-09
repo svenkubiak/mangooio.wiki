@@ -6,6 +6,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * http-mime 4.5.10 -&gt; 4.5.11
   * prettytime 4.0.2.Final -&gt; 4.0.3.Final
+  * classgraph 4.8.60 -&gt; 4.8.62
 
 ## Version 5.13.2
 
