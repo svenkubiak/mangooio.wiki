@@ -2,6 +2,7 @@
 
 Unreleased
 
+* [#454](https://github.com/svenkubiak/mangooio/issues/454) Switched to JavaSimpleMail (svenkubiak)
 * [#452](https://github.com/svenkubiak/mangooio/issues/452) Updated AdminLTE to latest version (svenkubiak)
 * Version bumps \(svenkubiak\)
   * http-mime 4.5.10 -&gt; 4.5.11
