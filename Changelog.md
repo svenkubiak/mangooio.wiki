@@ -1,6 +1,6 @@
 ## Version 5.14.0
 
-Unreleased
+Released at 14.02.2019
 
 * [#454](https://github.com/svenkubiak/mangooio/issues/454) Switched to JavaSimpleMail (svenkubiak)
 * [#452](https://github.com/svenkubiak/mangooio/issues/452) Updated AdminLTE to latest version (svenkubiak)
