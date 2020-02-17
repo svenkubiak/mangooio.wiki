@@ -1,3 +1,10 @@
+## Version 5.15.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * classgraph 4.8.62 -&gt; 4.8.64
+
 ## Version 5.14.0
 
 Released at 14.02.2019
