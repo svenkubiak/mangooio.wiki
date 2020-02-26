@@ -5,6 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.62 -&gt; 4.8.65
   * mockito-core 3.2.4 -&gt; 3.3.0
+  * prettytime 4.0.3.Final -&gt; 4.0.4.Final
 
 ## Version 5.14.0
 
