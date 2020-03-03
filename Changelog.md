@@ -9,6 +9,7 @@ Unreleased
   * mockito-core 3.2.4 -&gt; 3.3.0
   * prettytime 4.0.3.Final -&gt; 4.0.4.Final
   * log4j 2.13.0 -&gt; 2.13.1
+  * jackson-databind 2.10.2 -&gt; 2.10.3
 
 ## Version 5.14.0
 
