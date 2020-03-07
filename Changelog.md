@@ -5,6 +5,7 @@ Unreleased
 * Added startup check if application is started as root \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
 * Version bumps \(svenkubiak\)
+  * httpmime 4.5.11 -&gt; 4.5.12
   * freemarker 2.3.29 -&gt; 2.3.30
   * classgraph 4.8.62 -&gt; 4.8.65
   * mockito-core 3.2.4 -&gt; 3.3.0
