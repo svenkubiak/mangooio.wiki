@@ -3,6 +3,7 @@
 Unreleased
 
 * Added startup check if application is started as root \(svenkubiak\)
+* Switched RegEx parsing to Google re2j \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
 * Version bumps \(svenkubiak\)
   * httpmime 4.5.11 -&gt; 4.5.12
