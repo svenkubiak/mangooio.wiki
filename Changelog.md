@@ -1,6 +1,6 @@
 ## Version 5.15.0
 
-Unreleased
+Released at 12.03.2020
 
 * Added startup check if application is started as root \(svenkubiak\)
 * Switched RegEx parsing to Google re2j \(svenkubiak\)
@@ -17,7 +17,7 @@ Unreleased
 
 ## Version 5.14.0
 
-Released at 14.02.2019
+Released at 14.02.2020
 
 * [#454](https://github.com/svenkubiak/mangooio/issues/454) Switched to JavaSimpleMail (svenkubiak)
 * [#452](https://github.com/svenkubiak/mangooio/issues/452) Updated AdminLTE to latest version (svenkubiak)
@@ -30,19 +30,19 @@ Released at 14.02.2019
 
 ## Version 5.13.2
 
-Released at 19.01.2019
+Released at 19.01.2020
 
 * No changes release due to Maven Central issues (svenkubiak)
 
 ## Version 5.13.1
 
-Released at 17.01.2019
+Released at 17.01.2020
 
 * No changes release due to Maven Central issues (svenkubiak)
 
 ## Version 5.13.0
 
-Released at 14.01.2019
+Released at 14.01.2020
 
 * config.props does now support empty values (svenkubiak)
 * Version bumps \(svenkubiak\)
