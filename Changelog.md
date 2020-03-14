@@ -1,3 +1,10 @@
+## Version 5.16.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * mockito-core 3.3.0 -&gt; 3.3.3
+
 ## Version 5.15.0
 
 Released at 12.03.2020
