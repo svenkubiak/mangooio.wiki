@@ -4,6 +4,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * mockito-core 3.3.0 -&gt; 3.3.3
+  * guice 4.2.2 -&gt; 4.2.3
 
 ## Version 5.15.0
 
