@@ -5,6 +5,8 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * mockito-core 3.3.0 -&gt; 3.3.3
   * guice 4.2.2 -&gt; 4.2.3
+  * junit 5.6.0 -&gt; 5.6.1
+  * junit-platform 1.6.0 -&gt; 1.6.1
 
 ## Version 5.15.0
 
