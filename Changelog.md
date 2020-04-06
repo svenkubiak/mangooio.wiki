@@ -7,9 +7,11 @@ Unreleased
   * guice 4.2.2 -&gt; 4.2.3
   * junit 5.6.0 -&gt; 5.6.1
   * junit-platform 1.6.0 -&gt; 1.6.1
-  * classgraph 4.8.65 -&gt; 4.8.67
+  * classgraph 4.8.65 -&gt; 4.8.68
   * commons-lang3 3.9 -&gt; 3.10
   * jackson-databind 2.10.3 -&gt; 2.11.0.rc1
+  * greenmail 1.5.11 -&gt; 1.5.12
+  * bcprov-jdk15on 1.64 -&gt; 1.65
 
 ## Version 5.15.0
 
