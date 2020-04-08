@@ -29,6 +29,7 @@ Released at 12.03.2020
   * log4j 2.13.0 -&gt; 2.13.1
   * jackson-databind 2.10.2 -&gt; 2.10.3
   * jodd-props 5.1.3 -&gt; 5.1.4
+  * undertow 2.0.29.Final -&gt; 2.0.30.Final
 
 ## Version 5.14.0
 
