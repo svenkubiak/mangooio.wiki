@@ -1,6 +1,6 @@
 ## Version 5.16.0
 
-Unreleased
+Released at 09.04.2020
 
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
