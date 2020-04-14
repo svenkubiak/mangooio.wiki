@@ -1,3 +1,15 @@
+## Version 5.17.0
+
+Unreleased
+
+* Sonar refactorings (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * classgraph 4.8.68 -&gt; 4.8.69
+  * junit 5.6.1 -&gt; 5.6.2
+  * junit-platform 1.6.1 -&gt; 1.6.2
+  * greenmail 1.5.12 -&gt; 1.5.13
+  * guava 28.2-jre -&gt; 29.0-jre
+
 ## Version 5.16.0
 
 Released at 09.04.2020
