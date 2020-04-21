@@ -30,7 +30,6 @@ Here are some key features of mangoo I/O in a nutshell:
 * Build-in asset minification
 * Flexible testing tools
 * Simple Deployment and CI-Integration
-* Preprocessor for LESS and SASS
 * i18N Internationalization
 * And many more...
 

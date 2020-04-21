@@ -1,3 +1,17 @@
+## Version 6.0.0
+
+Unreleased
+
+* [#466](https://github.com/svenkubiak/mangooio/issues/466) Removed 2FA from BasicAuthentication (svenkubiak)
+* [#458](https://github.com/svenkubiak/mangooio/issues/458) Removed SASS and LESS precompiler (svenkubiak)
+* [#444](https://github.com/svenkubiak/mangooio/issues/444) Switched to Paseto for JWT handling (svenkubiak)
+* [#444](https://github.com/svenkubiak/mangooio/issues/444) Renamed Filter interfaces (svenkubiak)
+* [#439](https://github.com/svenkubiak/mangooio/issues/439) Switched Admin UI to Bulma (svenkubiak)
+* [#436](https://github.com/svenkubiak/mangooio/issues/436) Switched Authentication of Admin UI (svenkubiak)
+* [#434](https://github.com/svenkubiak/mangooio/issues/434) Added persistence (svenkubiak)
+* Sonar refactorings (svenkubiak)
+* Removed deprecations (svenkubiak)
+
 ## Version 5.17.0
 
 Unreleased
@@ -170,7 +184,7 @@ Released at 02.08.2019
   * ehcache-clustered 3.7.1 -&gt; 3.8.0
   * undertow-core 2.0.22.Final -&gt; 2.0.23.Final
   * Sonar refactorings
- 
+
 ## Version 5.8.0
 
 Released at 18.07.2019
@@ -189,7 +203,7 @@ Released at 18.07.2019
   * Jackson-Databind 2.9.9 -&gt; 2.9.9.1
   * Cactoos 0.41 -&gt; 0.42
   * Classgraph 5.9.1 -&gt; 5.9.2
-  * zt-exec 1.10 -&gt; 1.11 
+  * zt-exec 1.10 -&gt; 1.11
   * mockito-core 2.28.2 -&gt; 3.0.0
   * plexus-utils 3.2.0 -&gt; 3.2.1
 
@@ -452,7 +466,7 @@ Released at 18.05.2018
 * [\#358](https://github.com/svenkubiak/mangooio/issues/358) Refactored and increased cookie handling and security \(svenkubiak\)
 * Fixed concurrency bug in DispatcherHandler \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
-* Version bumps \(svenkubiak\) 
+* Version bumps \(svenkubiak\)
   * undertow-core 2.0.4.Final -&gt; 2.0.7.Final
   * htmlunit-driver 2.29.0 -&gt; 2.31.0
   * fast-classpath-scanner 2.18.1 -&gt; 2.20.0
@@ -471,7 +485,7 @@ Released at 14.04.2018
 * [\#343](https://github.com/svenkubiak/mangooio/issues/350) Added groovy script to auto generate keys in archetype generation \(svenkubiak\)
 * Improved sanity checks \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
-* Version bumps \(svenkubiak\) 
+* Version bumps \(svenkubiak\)
   * undertow-core 2.0.1.Final -&gt; 2.0.4.Final
   * ehcache-clustered 3.5.0 -&gt; 3.5.2
   * log4j 2.10.0 -&gt; 2.11.0
@@ -484,8 +498,8 @@ Released at 14.04.2018
 
 Released at 15.03.2018
 
-* Sonar refactorings \(svenkubiak\) 
-* Version bumps \(svenkubiak\) 
+* Sonar refactorings \(svenkubiak\)
+* Version bumps \(svenkubiak\)
   * undertow 1.4.22.Final -&gt; 2.0.1.Final
   * fast-classpath-scanner 2.12.0 -&gt; 2.18.0
   * selenium-java 3.8.1 -&gt; 3.11.0
@@ -507,14 +521,14 @@ Released at 31.01.2018
 
 * [\#344](https://github.com/svenkubiak/mangooio/issues/344) Added multikey encryption/decryption for config values \(svenkubiak\)
 * [\#342](https://github.com/svenkubiak/mangooio/issues/342) Session and Authentication cookie now use separate sign and encryption keys \(svenkubiak\)
-* Updated AdminLTE and additional CSS/JS to latest version \(svenkubiak\) 
+* Updated AdminLTE and additional CSS/JS to latest version \(svenkubiak\)
 * Added RandomString method to CryptoUtils \(svenkubiak\)
 * Added additional validators \(svenkubiak\)
 * Sanity checks are now also display in @admin interface \(svenkubiak\)
-* Sonar refactorings \(svenkubiak\) 
-* Version bumps \(svenkubiak\) 
+* Sonar refactorings \(svenkubiak\)
+* Version bumps \(svenkubiak\)
   * undertow-core 1.4.21.Final -&gt; 1.4.22.Final
-  * httpmime 4.5.4 -&gt; 4.5.5 
+  * httpmime 4.5.4 -&gt; 4.5.5
   * bcprov-jdk15on 1.58 -&gt; 1.59
   * fast-classpath-scanner 2.9.3 -&gt; 2.12.0
   * htmlunit-driver 2.28.4 -&gt; 2.29.0
@@ -528,16 +542,16 @@ Released at 31.01.2018
 Released at 21.12.2017
 
 * Added option to enable metrics independently of @admin interface \(svenkubiak\)
-* Metrics now count all requests \(svenkubiak\) 
-* Sonar refactorings \(svenkubiak\) 
-* Version bumps \(svenkubiak\) 
+* Metrics now count all requests \(svenkubiak\)
+* Sonar refactorings \(svenkubiak\)
+* Version bumps \(svenkubiak\)
   * htmlunit-driver 2.28 -&gt; 2.28.4
   * jsass 5.5.3 -&gt; 5.5.4
-  * scribe-java 4.2.0 -&gt; 5.0.0 
+  * scribe-java 4.2.0 -&gt; 5.0.0
   * log4j 2.9.1 -&gt; 2.10.0    
   * greenmail 1.5.5 -&gt; 1.5.6
-  * httpmime 4.5.3 -&gt; 4.5.4 
-  * selenium-java 3.7.1 -&gt; 3.8.1 
+  * httpmime 4.5.3 -&gt; 4.5.4
+  * selenium-java 3.7.1 -&gt; 3.8.1
   * mockito-core 2.12.0 -&gt; 2.13.0
   * jackson-databind 2.9.2 -&gt; 2.9.3
 
@@ -548,16 +562,16 @@ Release at 17.11.2017
 * [\#332](https://github.com/svenkubiak/mangooio/issues/332) Added option to reset Metrics \(svenkubiak\)
 * [\#328](https://github.com/svenkubiak/mangooio/issues/328) Added REST/JSON call to @admin pages \(svenkubiak\)
 * [\#327](https://github.com/svenkubiak/mangooio/issues/327) Added sanity checks to application startup \(svenkubiak\)
-* Repleaced LESS4j with new LESS compiler due to outdated dependencies \(with CVEs\) in LESS4j \(svenkubiak\) 
-* Sonar refactorings \(svenkubiak\) 
-* Version bumps \(svenkubiak\) 
+* Repleaced LESS4j with new LESS compiler due to outdated dependencies \(with CVEs\) in LESS4j \(svenkubiak\)
+* Sonar refactorings \(svenkubiak\)
+* Version bumps \(svenkubiak\)
   * commons-lang3 3.6 -&gt; 3.7
   * undertow-core 1.4.20.Final -&gt; 1.4.21.Final
   * fast-classpath-scanner 2.8.0 -&gt; 2.9.3
   * freemarker 2.3.26-incubating -&gt; 2.3.27-incubating
   * selenium-java 3.6.0 -&gt; 3.7.1
   * mockito-core 2.11.0 -&gt; 2.12.0
-  * htmlunit-driver 2.27 -&gt; 2.28 
+  * htmlunit-driver 2.27 -&gt; 2.28
 
 ## Version 4.7.2
 
@@ -577,7 +591,7 @@ Released at 25.10.2017
 
 * Added additional Unit tests \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
-* Version bumps \(svenkubiak\) 
+* Version bumps \(svenkubiak\)
   * jackson-databind 2.9.0.pr4 -&gt; 2.9.2
   * mockito-core 2.9.0 -&gt; 2.11.0
   * log4j 2.9.0 -&gt; 2.9.1
@@ -599,14 +613,14 @@ Released at 05.09.2017
 * [\#312](https://github.com/svenkubiak/mangooio/issues/312) Refactored TOTP support \(svenkubiak\)
 * [\#304](https://github.com/svenkubiak/mangooio/issues/304) Cleanup of dependencies \(svenkubiak\)
 * Sonar refactorings \(svenkubiak\)
-* Version bumps \(svenkubiak\) 
-  * undertow 1.4.18.Final -&gt; 1.4.20.Final 
+* Version bumps \(svenkubiak\)
+  * undertow 1.4.18.Final -&gt; 1.4.20.Final
   * ehcache-clsutered 3.3.1 -&gt; 3.4.0
-  * scribe-java 4.1.2 -&gt; 4.2.0 
+  * scribe-java 4.1.2 -&gt; 4.2.0
   * jsass 5.5.2 -&gt; 5.5.3
   * fluentlenium 3.2.0 -&gt; 3.3.0
-  * fast-classpath-scanner 2.4.2 -&gt; 2.4.7 
-  * commons-email 1.4 -&gt; 1.5 
+  * fast-classpath-scanner 2.4.2 -&gt; 2.4.7
+  * commons-email 1.4 -&gt; 1.5
   * zt-exec 1.9 -&gt; 1.10
   * bcprov-jdk15on 1.57 -&gt; 1.58
   * freemarker-java8 1.1.5 -&gt; 1.2.0
@@ -619,7 +633,7 @@ Released at 10.07.2017
 * [\#309](https://github.com/svenkubiak/mangooio/issues/302) Added EventBus \(svenkubiak\)
 * [\#308](https://github.com/svenkubiak/mangooio/issues/308) Upgraded AdminLTE for Admin pages \(svenkubiak\)
 * [\#302](https://github.com/svenkubiak/mangooio/issues/302) Added Governator for Google Guice enhancements \(svenkubiak\)
-* Removed unused CSS and JS files in archetype \(svenkubiak\) 
+* Removed unused CSS and JS files in archetype \(svenkubiak\)
 * Refactored internal enums \(svenkubiak\)
 * Version bumps \(svenkubiak\)
   * undertow 1.4.13.Final -&gt; 1.4.18.Final
@@ -628,11 +642,11 @@ Released at 10.07.2017
   * greenmail 1.5.4 -&gt; 1.5.5
   * bcprov-jdk15on 1.56 -&gt; 1.57
   * scribe-java 4.1.0 -&gt; 4.1.2
-  * mockito-core 2.7.22 -&gt; 2.8.47 
-  * guava 21.0 -&gt; 22.0 
+  * mockito-core 2.7.22 -&gt; 2.8.47
+  * guava 21.0 -&gt; 22.0
   * json-path 2.2.0 -&gt; 2.4.0   
   * dsiutils 2.3.6 -&gt; 2.4.0   
-  * scribe-java 4.1.1 -&gt; 4.1.2 
+  * scribe-java 4.1.1 -&gt; 4.1.2
   * governator 1.17.2 -&gt; 1.17.4    
   * htmlunit-driver 2.26 -&gt; 2.27   
 
@@ -667,7 +681,7 @@ Released at 02.05.2017
   * fluentlenium-assertj 3.1.1 -&gt; 3.2.0
   * fluentlenium-junit 3.1.1 -&gt; 3.2.0  
   * log4j 2.8.1 -&gt; 2.8.2
-  * jackson-databind 2.8.7 -&gt; 2.8.8 
+  * jackson-databind 2.8.7 -&gt; 2.8.8
   * fast-classpath-scanner 2.0.18 -&gt; 2.0.19
   * greenmail 1.5.3 -&gt; 1.5.4
 
@@ -710,19 +724,19 @@ Released at 31.03.2017
 
 Released at 13.03.2017
 
-* [\#264](https://github.com/svenkubiak/mangooio/issues/264) Fixed bug when controllers where located in sub-package \(svenkubiak\) 
-* [\#267](https://github.com/svenkubiak/mangooio/issues/267) Fixed/Refactored not working location attribute \(svenkubiak\) 
+* [\#264](https://github.com/svenkubiak/mangooio/issues/264) Fixed bug when controllers where located in sub-package \(svenkubiak\)
+* [\#267](https://github.com/svenkubiak/mangooio/issues/267) Fixed/Refactored not working location attribute \(svenkubiak\)
 
 ## Version 4.2.0
 
 Released at 03.03.2017
 
-* [\#259](https://github.com/svenkubiak/mangooio/issues/259) Added additional methods for 2FA in Authentication class \(svenkubiak\) 
+* [\#259](https://github.com/svenkubiak/mangooio/issues/259) Added additional methods for 2FA in Authentication class \(svenkubiak\)
 * [\#256](https://github.com/svenkubiak/mangooio/issues/256) Added handling of multivalue form fields \(svenkubiak\)
 * [\#255](https://github.com/svenkubiak/mangooio/issues/255) Fixed wrong spelling in validation messages \(wildunne\)
 * Sonar refactorings \(svenkubiak\)
 * Version bumps \(svenkubiak\)
-  * undertow-core 1.4.10.Final -&gt; 1.4.11.Final 
+  * undertow-core 1.4.10.Final -&gt; 1.4.11.Final
   * log4j 2.8 -&gt; 2.8.1
   * mockito-core 2.7.3 -&gt; 2.7.13
   * ehcache-clustered 3.2.0 -&gt; 3.3.0  
@@ -730,7 +744,7 @@ Released at 03.03.2017
   * dsiutils 2.3.3 -&gt; 2.3.6
   * jackson-databind 2.8.6 -&gt; 2.8.7
   * jackson-dataformat-yaml 2.8.6 -&gt; 2.8.7
-  * commons-validator 1.5.1 -&gt; 1.6 
+  * commons-validator 1.5.1 -&gt; 1.6
   * htmlunit-driver 2.24 -&gt; 2.25
 
 ## Version 4.1.1
