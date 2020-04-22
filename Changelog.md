@@ -3,6 +3,7 @@
 Unreleased
 
 * [#466](https://github.com/svenkubiak/mangooio/issues/466) Removed 2FA from BasicAuthentication (svenkubiak)
+* [#463](https://github.com/svenkubiak/mangooio/issues/463) Re-organized Maven dependencies structure (svenkubiak)
 * [#458](https://github.com/svenkubiak/mangooio/issues/458) Removed SASS and LESS precompiler (svenkubiak)
 * [#444](https://github.com/svenkubiak/mangooio/issues/444) Switched to Paseto for JWT handling (svenkubiak)
 * [#444](https://github.com/svenkubiak/mangooio/issues/444) Renamed Filter interfaces (svenkubiak)
