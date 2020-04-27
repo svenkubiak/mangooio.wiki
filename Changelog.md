@@ -15,7 +15,7 @@ Unreleased
 * Removed deprecations (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.30.Final -&gt; 2.1.0.Final
-  * classgraph 4.8.68 -&gt; 4.8.75
+  * classgraph 4.8.68 -&gt; 4.8.77
   * junit 5.6.1 -&gt; 5.7.0-M1
   * junit-platform 1.6.1 -&gt; 1.7.0-M1
   * greenmail 1.5.12 -&gt; 1.5.13
@@ -23,6 +23,7 @@ Unreleased
   * commons-codec 1.12 -&gt; 1.14
   * log4j2 2.13.1 -&gt; 2.13.2
   * freemarker-java8 1.3.0 -&gt; 2.0.0
+  * jackson-databind 2.11.0.rc1 -&gt; 2.11.0
 
 ## Version 5.17.0
 
