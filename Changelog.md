@@ -3,6 +3,7 @@
 Unreleased
 
 * [#466](https://github.com/svenkubiak/mangooio/issues/466) Removed 2FA from BasicAuthentication (svenkubiak)
+* [#465](https://github.com/svenkubiak/mangooio/issues/465) Added persistence example to archetype (svenkubiak)
 * [#464](https://github.com/svenkubiak/mangooio/issues/464) Checked and removed unused enums (svenkubiak)
 * [#463](https://github.com/svenkubiak/mangooio/issues/463) Re-organized Maven dependencies structure (svenkubiak)
 * [#458](https://github.com/svenkubiak/mangooio/issues/458) Removed SASS and LESS precompiler (svenkubiak)
