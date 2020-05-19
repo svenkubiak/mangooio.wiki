@@ -11,12 +11,12 @@ Unreleased
 * [#444](https://github.com/svenkubiak/mangooio/issues/444) Renamed Filter interfaces (svenkubiak)
 * [#439](https://github.com/svenkubiak/mangooio/issues/439) Switched Admin UI to Bulma (svenkubiak)
 * [#436](https://github.com/svenkubiak/mangooio/issues/436) Switched Authentication of Admin UI (svenkubiak)
-* [#434](https://github.com/svenkubiak/mangooio/issues/434) Added persistence (svenkubiak)
+* [#434](https://github.com/svenkubiak/mangooio/issues/434) Added persistence to core (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Removed deprecations (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * undertow-core 2.0.30.Final -&gt; 2.1.0.Final
-  * classgraph 4.8.68 -&gt; 4.8.77
+  * undertow-core 2.0.30.Final -&gt; 2.1.1.Final
+  * classgraph 4.8.68 -&gt; 4.8.78
   * junit 5.6.1 -&gt; 5.7.0-M1
   * junit-platform 1.6.1 -&gt; 1.7.0-M1
   * greenmail 1.5.12 -&gt; 1.5.13
@@ -25,18 +25,7 @@ Unreleased
   * log4j2 2.13.1 -&gt; 2.13.2
   * freemarker-java8 1.3.0 -&gt; 2.0.0
   * jackson-databind 2.11.0.rc1 -&gt; 2.11.0
-
-## Version 5.17.0
-
-Unreleased
-
-* Sonar refactorings (svenkubiak)
-* Version bumps \(svenkubiak\)
-  * classgraph 4.8.68 -&gt; 4.8.69
-  * junit 5.6.1 -&gt; 5.6.2
-  * junit-platform 1.6.1 -&gt; 1.6.2
-  * greenmail 1.5.12 -&gt; 1.5.13
-  * guava 28.2-jre -&gt; 29.0-jre
+  * awaitility 4.0.2 -&gt; 4.0.3
 
 ## Version 5.16.0
 
