@@ -13,7 +13,7 @@ Unreleased
 * [#436](https://github.com/svenkubiak/mangooio/issues/436) Switched Authentication of Admin UI (svenkubiak)
 * [#434](https://github.com/svenkubiak/mangooio/issues/434) Added persistence to core (svenkubiak)
 * Sonar refactorings (svenkubiak)
-* Removed deprecations (svenkubiak)
+* Removed all deprecations (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.0.30.Final -&gt; 2.1.1.Final
   * classgraph 4.8.68 -&gt; 4.8.78
