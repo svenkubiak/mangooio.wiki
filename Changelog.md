@@ -1,3 +1,9 @@
+## Version 6.1.0
+
+Unreleased
+
+* [#471](https://github.com/svenkubiak/mangooio/issues/471) Added cache metrics to admin dashboard (svenkubiak)
+
 ## Version 6.0.0
 
 Released at 03.07.2020
