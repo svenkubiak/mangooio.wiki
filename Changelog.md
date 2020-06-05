@@ -3,6 +3,8 @@
 Unreleased
 
 * [#471](https://github.com/svenkubiak/mangooio/issues/471) Added cache metrics to admin dashboard (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.1.2.Final -&gt; 2.1.3.Final
 
 ## Version 6.0.0
 
