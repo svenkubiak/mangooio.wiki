@@ -3,8 +3,11 @@
 Unreleased
 
 * [#471](https://github.com/svenkubiak/mangooio/issues/471) Added cache metrics to admin dashboard (svenkubiak)
+* Added /@admin/health endpoint (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.1.2.Final -&gt; 2.1.3.Final
+  * re2j 1.3 -&gt; 1.4
+  * classgraph 4.8.83 -&gt; 4.8.84
 
 ## Version 6.0.0
 
