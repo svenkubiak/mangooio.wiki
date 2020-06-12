@@ -1,6 +1,22 @@
 ## From 5.x.x to 6.0.0
 mangoo I/O 6.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading to 6.x:
 
+**Removed 2FA from Basic authentication**
+In previous versions it was possible to add and additional 2FA to basic authentication. This functionality has been removed.
+
+**Removed SASS and LESS precompiler**
+The precompiler functionality for SASS and LESS has been removed, mainly due to the fact that both Libraries were blowing up the FatJAR by more than 10MB.
+
+**Renamed Filter interfaces**
+The naming of the global and per request filter has changed.
+"MangooFilter" is now "PerRequestFilter" and "MangooRequestFilter"is nor "OncePerRequestFilter".
+
+**Switched Authentication of Admin UI**
+The Admin UI was accessible through Basic authentication. This has been changed to a Form/Cookie based authentication and now offers the option to add 2FA to the Admin UI. Configuration of credentials for the Admin UI remains unchanged.
+
+**Added persistence to core**
+One of the biggest changes in this version is the additional persistence based on MongoDB/Morphia to the Core. There is no need to add the additional mangooio-mongodb-extension anymore.
+
 ## From 5.15.0 to 5.16.0
 This is a drop-in replacement.
 
