@@ -13,6 +13,7 @@
 * [Dependency injection](https://github.com/svenkubiak/mangooio/wiki/Dependency-injection)
 * [Templating](https://github.com/svenkubiak/mangooio/wiki/Templating)
 * [Working with JSON](https://github.com/svenkubiak/mangooio/wiki/Working-with-JSON)
+* [Persistence](https://github.com/svenkubiak/mangooio/wiki/Persistence)
 * [CORS](https://github.com/svenkubiak/mangooio/wiki/CORS)
 * [Authentication](https://github.com/svenkubiak/mangooio/wiki/Authentication)
 * [Authorization](https://github.com/svenkubiak/mangooio/wiki/Authorization)
