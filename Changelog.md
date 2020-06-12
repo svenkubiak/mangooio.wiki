@@ -7,7 +7,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * undertow-core 2.1.2.Final -&gt; 2.1.3.Final
   * re2j 1.3 -&gt; 1.4
-  * classgraph 4.8.83 -&gt; 4.8.84
+  * classgraph 4.8.83 -&gt; 4.8.85
 
 ## Version 6.0.0
 
