@@ -7,9 +7,10 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * undertow-core 2.1.2.Final -&gt; 2.1.3.Final
   * re2j 1.3 -&gt; 1.4
-  * classgraph 4.8.83 -&gt; 4.8.86
+  * classgraph 4.8.83 -&gt; 4.8.87
   * SimpleMail 6.0.4 -&gt; 6.0.5
-
+  * jackson-databind 2.11.1 -&gt; 2.11.1
+  
 ## Version 6.0.0
 
 Released at 03.07.2020
