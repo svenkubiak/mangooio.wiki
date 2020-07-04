@@ -10,6 +10,7 @@ Unreleased
   * classgraph 4.8.83 -&gt; 4.8.87
   * SimpleMail 6.0.4 -&gt; 6.0.5
   * jackson-databind 2.11.1 -&gt; 2.11.1
+  * greenmail 1.5.13 -&gt; 1.5.14
   
 ## Version 6.0.0
 
