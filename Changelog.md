@@ -1,6 +1,6 @@
 ## Version 6.1.0
 
-Unreleased
+Released at 06.07.2020
 
 * [#471](https://github.com/svenkubiak/mangooio/issues/471) Added cache metrics to admin dashboard (svenkubiak)
 * Added /@admin/health endpoint (svenkubiak)
@@ -14,7 +14,7 @@ Unreleased
   
 ## Version 6.0.0
 
-Released at 03.07.2020
+Released at 03.06.2020
 
 * [#466](https://github.com/svenkubiak/mangooio/issues/466) Removed 2FA from BasicAuthentication (svenkubiak)
 * [#465](https://github.com/svenkubiak/mangooio/issues/465) Added persistence example to archetype (svenkubiak)
