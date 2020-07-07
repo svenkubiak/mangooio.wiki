@@ -2,6 +2,7 @@
 
 Unreleased
 
+* Added option to add multiple credentials for persistence (svenkubiak)
 * Version bumps \(svenkubiak\)
   * morphia-core 2.0.0-RC1 -&gt; 2.0.0
   * jodd-props 5.1.4 -&gt; 5.1.5
