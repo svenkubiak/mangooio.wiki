@@ -1,3 +1,11 @@
+## Version 6.2.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * morphia-core 2.0.0-RC1 -&gt; 2.0.0
+  * jodd-props 5.1.4 -&gt; 5.1.5
+
 ## Version 6.1.0
 
 Released at 06.07.2020
