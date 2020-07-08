@@ -6,6 +6,8 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * morphia-core 2.0.0-RC1 -&gt; 2.0.0
   * jodd-props 5.1.4 -&gt; 5.1.5
+  * jcasbin 1.4.0 -&gt; 1.5.0
+  * bouncycastle 1.65.01 -&gt; 1.66
 
 ## Version 6.1.0
 
