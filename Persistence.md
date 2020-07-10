@@ -1,6 +1,6 @@
 mangoo I/O comes with a ready-to-use integration into [mongoDB](https://www.mongodb.com/) and leverages [Morphia](https://morphia.dev/) as an ORM.
 
-**Configuration**
+## Configuration
 
 To setup a mongoDB connection use the follow configuration values
 
@@ -17,7 +17,7 @@ To setup a mongoDB connection use the follow configuration values
 		
 One important value is `mongo.embedded = true`. This will start an embedded mongoDB for local development and testing purposes. Make sure that this is set to false (default) on production environments.
 
-**Morphia**
+## Morphia
 
 Morphia makes it easy to model the persitence objects. See the following example.
 
@@ -36,7 +36,7 @@ Morphia makes it easy to model the persitence objects. See the following example
 
 @Enity marks a Class as a mongoDB entity. Please refere to the Morphia documentation for more details.
 
-**Datastore**
+## Datastore
 
 Once the configuration is done and your models are mapped, you can start working using the Datastore.
 
@@ -66,7 +66,7 @@ For specific queries you can use the fluent Morphia API, using the query() metho
                 .iterator()
                 .toList();
                 
-**Multiple connections/users**
+## Multiple connections/users
 
 If you want to setup multiple connection with e.g. multiple users, you need to slightly change the way you retrieve the datastore.
 
