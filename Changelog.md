@@ -9,6 +9,9 @@ Unreleased
   * jodd-props 5.1.4 -&gt; 5.1.5
   * jcasbin 1.4.0 -&gt; 1.5.0
   * bouncycastle 1.65.01 -&gt; 1.66
+  * commons-lang3 3.10 -&gt; 3.11
+  * mockito-core 3.3.3 -&gt; 3.4.4
+  * SimpleMail 6.1.0 -&gt; 6.4.0
 
 ## Version 6.1.0
 
