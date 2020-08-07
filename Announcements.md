@@ -1,5 +1,10 @@
+## mangoo I/O 6.2.0 has been released
+##### 07.08.2020
+
+I am very pleased to announce the availability of mangoo I/O 6.2.0. This is a maintenance release with version bumps.
+
 ## mangoo I/O 6.1.0 has been released
-##### 09.04.2020
+##### 06.07.2020
 
 I am very pleased to announce the availability of mangoo I/O 6.1.0. This is a maintenance release with version bumps.
 
