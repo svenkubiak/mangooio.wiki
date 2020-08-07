@@ -1,6 +1,6 @@
 ## Version 6.2.0
 
-Unreleased
+Released at 07.08.2020
 
 * Added option to add multiple credentials for persistence (svenkubiak)
 * Sonar refactorings (svenkubiak)
