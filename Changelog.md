@@ -11,7 +11,7 @@ Unreleased
   * bouncycastle 1.65.01 -&gt; 1.66
   * commons-lang3 3.10 -&gt; 3.11
   * mockito-core 3.3.3 -&gt; 3.4.6
-  * SimpleMail 6.1.0 -&gt; 6.4.1
+  * SimpleMail 6.1.0 -&gt; 6.4.3
   * Jackson-Databind 2.11.1 -&gt; 2.11.2
 
 ## Version 6.1.0
