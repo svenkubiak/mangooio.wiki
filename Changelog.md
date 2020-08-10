@@ -1,6 +1,7 @@
 ## Version 6.3.0
 
-Unreleased
+* Version bumps \(svenkubiak\)
+  * commons-validator 1.6 -&gt; 1.7
 
 ## Version 6.2.0
 
