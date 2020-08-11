@@ -3,6 +3,7 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
+  * jodd-props 5.1.5 -&gt; 5.1.6
   * commons-validator 1.6 -&gt; 1.7
 
 ## Version 6.2.0
