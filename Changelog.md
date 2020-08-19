@@ -5,7 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * jodd-props 5.1.5 -&gt; 5.1.6
   * commons-validator 1.6 -&gt; 1.7
-  * mockito-core 3.4.6 -&gt; 3.5.0
+  * mockito-core 3.4.6 -&gt; 3.5.2
   * greenmail 1.5.14 -&gt; 1.6.0
 
 ## Version 6.2.0
