@@ -9,6 +9,7 @@ Unreleased
   * greenmail 1.5.14 -&gt; 1.6.0
   * classgraph 4.8.87 -&gt; 4.8.88
   * commons-codec 1.14 -&gt; 1.15
+  * zt-exec 1.11 -&gt; 1.12
 
 ## Version 6.2.0
 
