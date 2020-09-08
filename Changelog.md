@@ -10,6 +10,7 @@ Unreleased
   * classgraph 4.8.87 -&gt; 4.8.88
   * commons-codec 1.14 -&gt; 1.15
   * zt-exec 1.11 -&gt; 1.12
+  * cactoos-matcher 0.18 -&gt; 0.19
 
 ## Version 6.2.0
 
