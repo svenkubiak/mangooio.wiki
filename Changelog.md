@@ -7,10 +7,11 @@ Unreleased
   * commons-validator 1.6 -&gt; 1.7
   * mockito-core 3.4.6 -&gt; 3.5.10
   * greenmail 1.5.14 -&gt; 1.6.0
-  * classgraph 4.8.87 -&gt; 4.8.88
+  * classgraph 4.8.87 -&gt; 4.8.90
   * commons-codec 1.14 -&gt; 1.15
   * zt-exec 1.11 -&gt; 1.12
   * cactoos-matcher 0.18 -&gt; 0.19
+  * commons-io 2.7 -&gt; 2.8.0
 
 ## Version 6.2.0
 
