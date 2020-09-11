@@ -1,6 +1,6 @@
 ## Version 6.3.0
 
-Unreleased
+Released at 11.09.2020
 
 * Version bumps \(svenkubiak\)
   * jodd-props 5.1.5 -&gt; 5.1.6
