@@ -3,9 +3,12 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
-  * junit 5.7.0-M1 -&gt; 5.7.
+  * junit 5.7.0-M1 -&gt; 5.7.0
   * junit-platform 1.7.0-M1 -&gt; 1.7.0
   * undertow-core 2.1.3.Final -&gt; 2.2.0.Final
+  * morphia-core 2.0.0 -&gt; 2.0.1
+  * jodd-props 5.1.6 -&gt; 5.2.0
+  * mockito-core 3.5.10 -&gt; 3.5.11
 
 ## Version 6.3.0
 
