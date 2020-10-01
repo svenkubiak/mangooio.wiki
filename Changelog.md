@@ -9,6 +9,7 @@ Unreleased
   * morphia-core 2.0.0 -&gt; 2.0.1
   * jodd-props 5.1.6 -&gt; 5.2.0
   * mockito-core 3.5.10 -&gt; 3.5.11
+  * jcasbin 1.5.0 -&gt; 1.6.0
 
 ## Version 6.3.0
 
