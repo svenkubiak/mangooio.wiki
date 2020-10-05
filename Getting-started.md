@@ -29,7 +29,7 @@ If all requirements are fulfilled, you are read to go to create your first mango
 mangoo I/O comes with a ready-to-use Maven archetype, which will get your first application started in no time. To create your first application execute the following Maven command:
 
 ```bash
-mvn archetype:generate -DarchetypeGroupId=io.mangoo -DarchetypeArtifactId=mangooio-maven-archetype -DarchetypeVersion=5.11.0
+mvn archetype:generate -DarchetypeGroupId=io.mangoo -DarchetypeArtifactId=mangooio-maven-archetype -DarchetypeVersion=6.3.0
 ```
 
 You will be prompted for a group and artifact id. You also have to set an application name which is mandatory. 
