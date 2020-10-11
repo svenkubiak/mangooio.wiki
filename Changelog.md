@@ -11,6 +11,8 @@ Unreleased
   * mockito-core 3.5.10 -&gt; 3.5.11
   * jcasbin 1.5.0 -&gt; 1.6.0
   * jackson-databind 2.11.2 -&gt; 2.11.3
+  * re2j 1.4 -&gt; 1.5
+  * maven-resolver 1.4.2 -&gt; 1.6.1
  
 ## Version 6.3.0
 
