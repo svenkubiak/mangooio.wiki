@@ -6,13 +6,14 @@ Unreleased
   * junit 5.7.0-M1 -&gt; 5.7.0
   * junit-platform 1.7.0-M1 -&gt; 1.7.0
   * undertow-core 2.1.3.Final -&gt; 2.2.2.Final
-  * morphia-core 2.0.0 -&gt; 2.0.1
-  * jodd-props 5.1.6 -&gt; 5.2.0
+  * morphia-core 2.0.0 -&gt; 2.0.2
+  * jodd-props 5.1.6 -&gt; 6.0.1
   * mockito-core 3.5.10 -&gt; 3.5.11
   * jcasbin 1.5.0 -&gt; 1.6.0
   * jackson-databind 2.11.2 -&gt; 2.11.3
   * re2j 1.4 -&gt; 1.5
   * maven-resolver 1.4.2 -&gt; 1.6.1
+  * guava 29.0-jre -&gt; 30.0-jre
  
 ## Version 6.3.0
 
