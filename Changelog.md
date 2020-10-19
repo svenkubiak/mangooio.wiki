@@ -1,6 +1,6 @@
 ## Version 6.4.0
 
-Unreleased
+Released at 19.10.2020
 
 * Version bumps \(svenkubiak\)
   * junit 5.7.0-M1 -&gt; 5.7.0
