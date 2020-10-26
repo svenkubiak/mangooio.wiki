@@ -1,3 +1,10 @@
+## Version 6.5.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * org.simplejavamail 6.4.3 -&gt; 6.4.4
+
 ## Version 6.4.0
 
 Released at 19.10.2020
