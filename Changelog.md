@@ -4,6 +4,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * org.simplejavamail 6.4.3 -&gt; 6.4.4
+  * mockito-core 3.5.15 -&gt; 3.6.0
 
 ## Version 6.4.0
 
