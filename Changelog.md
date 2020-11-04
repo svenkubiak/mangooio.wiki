@@ -6,6 +6,7 @@ Unreleased
   * org.simplejavamail 6.4.3 -&gt; 6.4.4
   * mockito-core 3.5.15 -&gt; 3.6.0
   * cactoos 0.46 -&gt; 0.47
+  * bouncycastle 1.66 -&gt; 1.67
 
 ## Version 6.4.0
 
