@@ -5,8 +5,10 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * org.simplejavamail 6.4.3 -&gt; 6.4.4
   * mockito-core 3.5.15 -&gt; 3.6.0
-  * cactoos 0.46 -&gt; 0.47
+  * cactoos 0.46 -&gt; 0.48
   * bouncycastle 1.66 -&gt; 1.67
+  * greenmail 1.60 -&gt; 1.61
+  * log4j 2.13.3 -&gt; 2.14.0
 
 ## Version 6.4.0
 
