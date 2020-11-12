@@ -9,6 +9,7 @@ Unreleased
   * bouncycastle 1.66 -&gt; 1.67
   * greenmail 1.60 -&gt; 1.61
   * log4j 2.13.3 -&gt; 2.14.0
+  * morphia-core 2.0.2 -&gt; 2.1.0
 
 ## Version 6.4.0
 
