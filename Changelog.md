@@ -10,6 +10,8 @@ Unreleased
   * greenmail 1.60 -&gt; 1.61
   * log4j 2.13.3 -&gt; 2.14.0
   * morphia-core 2.0.2 -&gt; 2.1.0
+  * cactoos-matchers 0.21 -&gt; 0.22
+  * jackson-databind 2.12.0-rc1 -&gt; 2.12.0-rc2
 
 ## Version 6.4.0
 
