@@ -48,11 +48,11 @@ Besides the controller class or method filter, there is a special filter which c
 A global filter works similar to a controller or method filter, but the filter has to implement the MangooRequestFilter interface instead.
 
 ```java
-import io.mangoo.interfaces.MangooRequestFilter;
+import io.mangoo.interfaces.filters.OncePerRequestFilter;
 import io.mangoo.routing.Response;
 import io.mangoo.routing.bindings.Request;
 
-public class MyGlobalFilter implements MangooRequestFilter {
+public class MyGlobalFilter implements OncePerRequestFilter {
 
     @Override
     public Response execute(Request request, Response response) {
@@ -69,7 +69,7 @@ import com.google.inject.Singleton;
 
 import filters.MyGlobalFilter;
 import io.mangoo.interfaces.MangooLifecycle;
-import io.mangoo.interfaces.MangooRequestFilter;
+import io.mangoo.interfaces.filters.OncePerRequestFilter;
 
 @Singleton
 public class Module extends AbstractModule {
@@ -132,4 +132,3 @@ public class AuthenticityFilter implements MangooControllerFilter {
 As you can see in the example, you can change the status code, a long with the content of the response inside a filter. The end\(\) method tells mangoo I/O that i should end the response at this point and should not execute further filters or controllers.
 
 Please note, that you always have to return the response object. Return null will result most certainly in an exception.
-
