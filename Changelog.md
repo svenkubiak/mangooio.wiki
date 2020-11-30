@@ -1,6 +1,6 @@
 ## Version 6.5.0
 
-Unreleased
+Released at 30.11.2020
 
 * Fixed bug that did not serve admin assets when admin was not enabled (svenkubiak)
 * Version bumps \(svenkubiak\)
@@ -12,7 +12,8 @@ Unreleased
   * log4j 2.13.3 -&gt; 2.14.0
   * morphia-core 2.0.2 -&gt; 2.1.0
   * cactoos-matchers 0.21 -&gt; 0.22
-  * jackson-databind 2.12.0-rc1 -&gt; 2.12.0-rc2
+  * jackson-databind 2.12.0-rc1 -&gt; 2.12.0
+  * classgraph 4.8.90 -&gt; 4.8.92
 
 ## Version 6.4.0
 
