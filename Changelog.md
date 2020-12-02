@@ -1,3 +1,10 @@
+## Version 6.5.1
+
+Released at 02.12.2020
+
+* Fixed a bug that was point to a wrong config key (svenkubiak)
+* Fixed a bug in archetype config (svenkubiak)
+
 ## Version 6.5.0
 
 Released at 30.11.2020
