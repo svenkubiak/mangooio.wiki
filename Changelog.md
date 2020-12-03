@@ -1,3 +1,11 @@
+## Version 6.6.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * morphia-core 2.1.0 -&gt; 2.1.1
+  * classgraph 4.8.92 -&gt; 4.8.93
+
 ## Version 6.5.1
 
 Released at 02.12.2020
