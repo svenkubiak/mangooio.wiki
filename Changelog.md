@@ -3,8 +3,8 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
-  * morphia-core 2.1.0 -&gt; 2.1.1
   * classgraph 4.8.92 -&gt; 4.8.93
+  * jBcrypt 0.4.1 -&gt; 0.4.3
 
 ## Version 6.5.1
 
