@@ -6,6 +6,7 @@ Unreleased
   * classgraph 4.8.92 -&gt; 4.8.93
   * jBcrypt 0.4.1 -&gt; 0.4.3
   * undertow-core 2.2.2.Final -&gt; 2.2.3.Final
+  * morphia-core 2.1.0 -&gt; 2.1.2
 
 ## Version 6.5.1
 
