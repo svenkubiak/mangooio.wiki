@@ -22,30 +22,6 @@ Once a file is changed, mangoo I/O will automatically minify the file. Already m
 
 Of course you can configure the folder for the CSS and JS files in your application. See Configuration options for more information about this.
 
-## Preprocessing SASS and LESS
-
-When in dev mode, mangoo I/O offers you the ability to preprocess SASS and LESS resources on-the-fly, giving a front-end developer the opportunity to work in the raw SASS and LESS files and have the raw CSS file available for minification or raw use in a template in the framework.
-
-By default preprocessing of SASS and LESS files is disabled and has to be enabled with the following options
-
-```properties
-[application]
-preprocess.less = true
-preprocess.less = true
-```
-
-By convention, if on-the-fly preprocessing is activated mangoo I/O will check for changes in all files ending with .sass or .less which are located in the following folder or and of its sub-folder
-
-```properties
-/src/main/resources/files/
-```
-
-Once a file is changed, mangoo I/O will automatically preprocess the file and create a corresponding file with the same name and .css as ending. Already existing files will be overwriten. The output files will, by convention, be placed in the following folder
-
-```properties
-/src/main/resources/files/assets/stylsheet
-```
-
 ## Maven goals
 
 Asset minification and preprocessing of SASS/LESS files can not only be done on-the-fly in developement mode, but also via Maven goals, e.g. in your build process.
