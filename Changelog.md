@@ -1,6 +1,6 @@
 ## Version 6.6.0
 
-Unreleased
+Released at 13.12.2020
 
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.92 -&gt; 4.8.95
