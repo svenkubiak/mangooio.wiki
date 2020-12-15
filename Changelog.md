@@ -8,6 +8,7 @@ Unreleased
   * undertow-core 2.2.2.Final -&gt; 2.2.3.Final
   * morphia-core 2.1.0 -&gt; 2.1.3
   * json-path 2.4.0 -&gt; 2.5.0
+  * guave-jre 30.0-jre -&gt; 30.1-jre
 
 ## Version 6.5.1
 
