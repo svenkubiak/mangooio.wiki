@@ -9,6 +9,7 @@ Released at 13.12.2020
   * morphia-core 2.1.0 -&gt; 2.1.3
   * json-path 2.4.0 -&gt; 2.5.0
   * guave-jre 30.0-jre -&gt; 30.1-jre
+  * prettytime 4.0.4.Final -&gt; 5.0.0.Final
 
 ## Version 6.5.1
 
