@@ -1,3 +1,13 @@
+## Version 6.7.0
+
+Unreleased
+
+* [#490](https://github.com/svenkubiak/mangooio/issues/490) Fixed form localization issue (svenkubiak)
+* [#489](https://github.com/svenkubiak/mangooio/issues/489) Fixed on-the-fly minification not working correctly (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * guave-jre 30.0-jre -&gt; 30.1-jre
+  * prettytime 4.0.4.Final -&gt; 5.0.0.Final
+
 ## Version 6.6.0
 
 Released at 13.12.2020
