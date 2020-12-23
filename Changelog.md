@@ -7,6 +7,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * guave-jre 30.0-jre -&gt; 30.1-jre
   * prettytime 4.0.4.Final -&gt; 5.0.0.Final
+  * bouncycastle 1.67 -&gt; 1.68
 
 ## Version 6.6.0
 
