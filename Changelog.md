@@ -13,8 +13,6 @@ Unreleased
 
 Released at 13.12.2020
 
-* [#490](https://github.com/svenkubiak/mangooio/issues/490) Fixed form localization issue (svenkubiak)
-* [#489](https://github.com/svenkubiak/mangooio/issues/489) Fixed on-the-fly minification not working correctly (svenkubiak)
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.92 -&gt; 4.8.95
   * jBcrypt 0.4.1 -&gt; 0.4.3
