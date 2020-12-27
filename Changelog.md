@@ -8,6 +8,8 @@ Unreleased
   * guave-jre 30.0-jre -&gt; 30.1-jre
   * prettytime 4.0.4.Final -&gt; 5.0.0.Final
   * bouncycastle 1.67 -&gt; 1.68
+  * jcasbin 1.6.0 -&gt; 1.6.1
+  * classgraph 4.8.97 -&gt; 4.8.98
 
 ## Version 6.6.0
 
