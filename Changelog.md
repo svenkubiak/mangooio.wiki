@@ -10,7 +10,7 @@ Unreleased
   * bouncycastle 1.67 -&gt; 1.68
   * jcasbin 1.6.0 -&gt; 1.6.1
   * classgraph 4.8.97 -&gt; 4.8.98
-  * mokckito-core 3.6.28 -&gt; 3.7.0
+  * mockito-core 3.6.28 -&gt; 3.7.0
 
 ## Version 6.6.0
 
