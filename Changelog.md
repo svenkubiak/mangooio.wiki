@@ -11,6 +11,7 @@ Unreleased
   * jcasbin 1.6.0 -&gt; 1.6.1
   * classgraph 4.8.97 -&gt; 4.8.98
   * mockito-core 3.6.28 -&gt; 3.7.0
+  * jackson-databind 2.12.0 -&gt; 2.12.1
 
 ## Version 6.6.0
 
