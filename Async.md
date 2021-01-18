@@ -4,16 +4,16 @@ mangoo I/O supports a simple [EventBus based on Google Guava](https://github.com
 
 ```java
 @Inject
-private BusManager busManager;
+private EventBusService eventBus;
 ```
 
 The BusManager provides convenient functions, such as register, unregister and publish, to work with the underlying EventBus. See the following example:
 
 ```java
 MyListener myListener = new MyListener();
-this.busManager.register(myListener);
-this.busManager.publish("This is a test");
-this.busManager.unregister(myListener);
+eventBus.register(myListener);
+eventBus.publish("This is a test");
+eventBus.unregister(myListener);
 
 ```
 
