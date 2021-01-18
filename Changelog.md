@@ -8,9 +8,11 @@ Unreleased
   * guave-jre 30.0-jre -&gt; 30.1-jre
   * prettytime 4.0.4.Final -&gt; 5.0.0.Final
   * bouncycastle 1.67 -&gt; 1.68
-  * jcasbin 1.6.0 -&gt; 1.6.1
+  * jcasbin 1.6.0 -&gt; 1.6.3
+  * cactoos 0.48 -&gt; 0.49
+  * cactoos-matchers 0.22 -&gt; 0.23
   * classgraph 4.8.97 -&gt; 4.8.98
-  * mockito-core 3.6.28 -&gt; 3.7.0
+  * mockito-core 3.6.28 -&gt; 3.7.7
   * jackson-databind 2.12.0 -&gt; 2.12.1
 
 ## Version 6.6.0
