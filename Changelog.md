@@ -1,6 +1,6 @@
 ## Version 6.7.0
 
-Unreleased
+Released at 20.01.2021
 
 * [#490](https://github.com/svenkubiak/mangooio/issues/490) Fixed form localization issue (svenkubiak)
 * [#489](https://github.com/svenkubiak/mangooio/issues/489) Fixed on-the-fly minification not working correctly (svenkubiak)
