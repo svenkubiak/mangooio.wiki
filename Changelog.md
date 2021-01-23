@@ -1,3 +1,9 @@
+## Version 6.8.0
+
+Unreleased
+
+* [#497](https://github.com/svenkubiak/mangooio/issues/490) Added async persistence save and delete (svenkubiak)
+
 ## Version 6.7.0
 
 Released at 20.01.2021
