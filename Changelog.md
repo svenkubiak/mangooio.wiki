@@ -4,7 +4,7 @@ Unreleased
 
 * [#497](https://github.com/svenkubiak/mangooio/issues/490) Added async persistence save and delete (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * classgraph 4.8.98 -&gt; 4.8.100
+  * classgraph 4.8.98 -&gt; 4.8.102
 
 Released at 20.01.2021
 
