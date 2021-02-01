@@ -6,6 +6,8 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * classgraph 4.8.98 -&gt; 4.8.102
   * jcasbin 1.6.3 -&gt; 1.6.4
+  * plexus-archiver 4.2.3 -&gt; 4.2.4
+  * greenmail 1.6.1 -&gt; 1.6.2
 
 Released at 20.01.2021
 
