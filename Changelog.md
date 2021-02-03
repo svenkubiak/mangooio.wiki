@@ -8,6 +8,7 @@ Unreleased
   * jcasbin 1.6.3 -&gt; 1.6.4
   * plexus-archiver 4.2.3 -&gt; 4.2.4
   * greenmail 1.6.1 -&gt; 1.6.2
+  * jpaseto 0.5.0 -&gt; 0.6.0
 
 Released at 20.01.2021
 
