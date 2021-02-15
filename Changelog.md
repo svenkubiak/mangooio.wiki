@@ -9,6 +9,7 @@ Unreleased
   * plexus-archiver 4.2.3 -&gt; 4.2.4
   * greenmail 1.6.1 -&gt; 1.6.2
   * jpaseto 0.5.0 -&gt; 0.6.0
+  * simplejavamail 6.4.4 -&gt; 6.4.5
 
 Released at 20.01.2021
 
