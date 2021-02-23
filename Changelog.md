@@ -11,6 +11,8 @@ Unreleased
   * jpaseto 0.5.0 -&gt; 0.6.0
   * simplejavamail 6.4.4 -&gt; 6.5.0
   * freemarker 2.3.0 -&gt; 2.3.1
+  * cactoos-matcher 0.23 -&gt; 0.24 
+  * mockito-core 3.7.7 -&gt; 3.8.0
 
 Released at 20.01.2021
 
