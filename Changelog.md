@@ -1,6 +1,6 @@
 ## Version 6.8.0
 
-Unreleased
+Released at 01.03.2021
 
 * [#497](https://github.com/svenkubiak/mangooio/issues/490) Added async persistence save and delete (svenkubiak)
 * Version bumps \(svenkubiak\)
@@ -13,6 +13,7 @@ Unreleased
   * freemarker 2.3.0 -&gt; 2.3.1
   * cactoos-matcher 0.23 -&gt; 0.24 
   * mockito-core 3.7.7 -&gt; 3.8.0
+  * jodd-propds 6.0.1 -&gt; 6.0.2
 
 Released at 20.01.2021
 
