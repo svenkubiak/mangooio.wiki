@@ -4,6 +4,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * commons-lang3 3.11 -&gt; 3.12.0
+  * jackson-databind 2.12.1 -&gt; 2.12.2
   * jcasbin 1.6.4 -&gt; 1.7.1
 
 ## Version 6.8.0
