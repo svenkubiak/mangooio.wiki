@@ -7,6 +7,7 @@ Unreleased
   * jackson-databind 2.12.1 -&gt; 2.12.2
   * jcasbin 1.6.4 -&gt; 1.7.2
   * undertow-core 2.2.4.Final -&gt; 2.2.5.Final
+  * re2j 1.5 -&gt; 1.6
 
 ## Version 6.8.0
 
