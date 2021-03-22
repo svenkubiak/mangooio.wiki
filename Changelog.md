@@ -8,6 +8,7 @@ Unreleased
   * jcasbin 1.6.4 -&gt; 1.7.2
   * undertow-core 2.2.4.Final -&gt; 2.2.5.Final
   * re2j 1.5 -&gt; 1.6
+  * guava 1.6.1 -&gt; 1.6.2
 
 ## Version 6.8.0
 
