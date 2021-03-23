@@ -9,6 +9,7 @@ Unreleased
   * undertow-core 2.2.4.Final -&gt; 2.2.5.Final
   * re2j 1.5 -&gt; 1.6
   * guava 1.6.1 -&gt; 1.6.2
+  * classgraph 4.8.102 -&gt; 4.8.103
 
 ## Version 6.8.0
 
