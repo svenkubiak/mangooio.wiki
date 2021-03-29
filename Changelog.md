@@ -10,6 +10,7 @@ Unreleased
   * re2j 1.5 -&gt; 1.6
   * guava 1.6.1 -&gt; 1.6.2
   * classgraph 4.8.102 -&gt; 4.8.104
+  * greenmail 1.6.2 -&gt; 1.6.3
 
 ## Version 6.8.0
 
