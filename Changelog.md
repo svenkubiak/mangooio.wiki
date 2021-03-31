@@ -6,7 +6,7 @@ Unreleased
   * commons-lang3 3.11 -&gt; 3.12.0
   * jackson-databind 2.12.1 -&gt; 2.12.2
   * jcasbin 1.6.4 -&gt; 1.7.2
-  * undertow-core 2.2.4.Final -&gt; 2.2.5.Final
+  * undertow-core 2.2.4.Final -&gt; 2.2.7.Final
   * re2j 1.5 -&gt; 1.6
   * guava 1.6.1 -&gt; 1.6.2
   * classgraph 4.8.102 -&gt; 4.8.104
