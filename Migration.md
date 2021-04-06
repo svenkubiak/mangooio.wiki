@@ -1,3 +1,6 @@
+## From 6.8.0 to 6.9.0
+This is a drop-in replacement.
+
 ## From 6.7.0 to 6.8.0
 This is a drop-in replacement.
 
