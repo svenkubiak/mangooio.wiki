@@ -1,6 +1,10 @@
-## Version 6.9.0
+## Version 6.10.0
 
 Unreleased
+
+## Version 6.9.0
+
+Released at 06.04.2021
 
 * Version bumps \(svenkubiak\)
   * commons-lang3 3.11 -&gt; 3.12.0
