@@ -4,6 +4,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * mockito-core 3.8.0 -&gt; 3.9.0
+  * mongodb 4.2.2 -&gt; 4.2.3
 
 ## Version 6.9.0
 
