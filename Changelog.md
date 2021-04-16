@@ -5,7 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * mockito-core 3.8.0 -&gt; 3.9.0
   * mongodb 4.2.2 -&gt; 4.2.3
-  * simple-mail 6.5.0 -&gt; 6.5.1
+  * simple-mail 6.5.0 -&gt; 6.5.2
   * jackson-databind 2.12.2 -&gt; 2.12.3
   * morphia-core 2.1.4 -&gt; 2.1.5
 
