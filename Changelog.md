@@ -9,6 +9,7 @@ Unreleased
   * jackson-databind 2.12.2 -&gt; 2.12.3
   * morphia-core 2.1.4 -&gt; 2.1.5
   * jcasbin 1.7.4 -&gt; 1.8.3
+  * ehcache-clustered 3.9.0 -&gt; 3.9.3
 
 ## Version 6.9.0
 
