@@ -11,6 +11,7 @@ Unreleased
   * jcasbin 1.7.4 -&gt; 1.8.4
   * ehcache-clustered 3.9.0 -&gt; 3.9.3
   * classgraph 4.8.104 -&gt; 4.8.105
+  * cactoos 0.49 -&gt; 0.50
   * prettytime 5.0.0 -&gt; 5.0.1
 
 ## Version 6.9.0
