@@ -1,6 +1,6 @@
 ## Version 6.10.0
 
-Unreleased
+Released at 03.05.2021
 
 * Version bumps \(svenkubiak\)
   * mockito-core 3.8.0 -&gt; 3.9.0
