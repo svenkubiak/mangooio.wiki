@@ -1,3 +1,10 @@
+## Version 6.11.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * cactoos-matchers 0.24 -&gt; 0.25
+
 ## Version 6.10.0
 
 Released at 03.05.2021
