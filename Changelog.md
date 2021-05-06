@@ -6,6 +6,7 @@ Unreleased
   * cactoos-matchers 0.24 -&gt; 0.25
   * morphia-core 2.1.5 -&gt; 2.1.6
   * simple-mail 6.5.2 -&gt; 6.5.3
+ * jcasbin 1.8.4 -&gt; 1.8.5
 
 ## Version 6.10.0
 
