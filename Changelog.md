@@ -5,13 +5,15 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * cactoos-matchers 0.24 -&gt; 0.25
   * morphia-core 2.1.5 -&gt; 2.2.1
-  * simple-mail 6.5.2 -&gt; 6.5.4
+  * simple-mail 6.5.2 -&gt; 6.6.0
   * jcasbin 1.8.4 -&gt; 1.10.0
   * awaitility 4.0.3 -&gt; 4.1.0 
   * greenmail 1.6.3 -&gt; 1.6.4
   * mockito-core 3.9.0 -&gt; 3.10.0
   * undertow-core 2.2.8.Final -&gt; 2.2.9.Final
   * commons-io 2.8.0 -&gt; 2.9.0
+  * json-path 2.5.0 -&gt; 2.6.0
+  * classgraph 4.8.106 -&gt; 4.8.107
 
 ## Version 6.10.0
 
