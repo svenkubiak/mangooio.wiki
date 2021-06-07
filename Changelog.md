@@ -1,6 +1,6 @@
 ## Version 6.11.0
 
-Unreleased
+Released at 07.06.2021
 
 * Version bumps \(svenkubiak\)
   * cactoos-matchers 0.24 -&gt; 0.25
@@ -13,7 +13,7 @@ Unreleased
   * undertow-core 2.2.8.Final -&gt; 2.2.9.Final
   * commons-io 2.8.0 -&gt; 2.9.0
   * json-path 2.5.0 -&gt; 2.6.0
-  * classgraph 4.8.106 -&gt; 4.8.107
+  * classgraph 4.8.106 -&gt; 4.8.108
 
 ## Version 6.10.0
 
