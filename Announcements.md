@@ -1,3 +1,8 @@
+## mangoo I/O 6.11.0 has been released
+##### 07.06.2021
+
+I am very pleased to announce the availability of mangoo I/O 6.11.0. This is a maintenance release with minor bug fixes and version bumps.
+
 ## mangoo I/O 6.10.0 has been released
 ##### 06.05.2021
 
