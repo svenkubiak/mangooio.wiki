@@ -1,3 +1,14 @@
+## Version 6.12.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * bouncycastle 1.68 -&gt; 1.69
+  * commons-io 2.9.0 -&gt; 2.10.0
+  * mockito-core 3.11.0 -&gt; 3.11.1
+  * jcasbin 1.10.0 -&gt; 1.10.2
+  * simple-mail 6.6.0 -&gt; 6.6.1
+
 ## Version 6.11.0
 
 Released at 07.06.2021
