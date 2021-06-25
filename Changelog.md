@@ -8,6 +8,7 @@ Unreleased
   * mockito-core 3.11.0 -&gt; 3.11.1
   * jcasbin 1.10.0 -&gt; 1.10.2
   * simple-mail 6.6.0 -&gt; 6.6.1
+  * okhttp-eventsource 2.3.1 -&gt; 2.3.2
 
 ## Version 6.11.0
 
