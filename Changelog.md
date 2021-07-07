@@ -9,6 +9,8 @@ Unreleased
   * jcasbin 1.10.0 -&gt; 1.10.2
   * simple-mail 6.6.0 -&gt; 6.6.1
   * okhttp-eventsource 2.3.1 -&gt; 2.3.2
+  * classgraph 4.8.109 -&gt;4.9.110
+  * jackson-databind 2.12.3 -&gt; 2.12.4
 
 ## Version 6.11.0
 
