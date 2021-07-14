@@ -4,13 +4,14 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * bouncycastle 1.68 -&gt; 1.69
-  * commons-io 2.9.0 -&gt; 2.10.0
+  * commons-io 2.9.0 -&gt; 2.11.0
   * mockito-core 3.11.0 -&gt; 3.11.1
-  * jcasbin 1.10.0 -&gt; 1.10.2
+  * jcasbin 1.10.0 -&gt; 1.12.1
   * simple-mail 6.6.0 -&gt; 6.6.1
   * okhttp-eventsource 2.3.1 -&gt; 2.3.2
   * classgraph 4.8.109 -&gt;4.9.110
-  * jackson-databind 2.12.3 -&gt; 2.12.4
+  * commons-compress 1.20 -&gt; 1.21
+  * jackson-databind 2.12.3 -&gt; 2.13.0-rc1
 
 ## Version 6.11.0
 
