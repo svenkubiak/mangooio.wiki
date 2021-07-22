@@ -3,10 +3,11 @@
 Unreleased
 
 * Version bumps \(svenkubiak\)
+  * undertow 2.2.8.Final -&gt; 2.2.9.Final
   * bouncycastle 1.68 -&gt; 1.69
   * commons-io 2.9.0 -&gt; 2.11.0
   * mockito-core 3.11.0 -&gt; 3.11.1
-  * jcasbin 1.10.0 -&gt; 1.12.1
+  * jcasbin 1.10.0 -&gt; 1.13.0
   * simple-mail 6.6.0 -&gt; 6.6.1
   * okhttp-eventsource 2.3.1 -&gt; 2.3.2
   * classgraph 4.8.109 -&gt;4.9.110
