@@ -1,6 +1,6 @@
 ## Version 6.12.0
 
-Unreleased
+Released at 26.07.2021
 
 * Version bumps \(svenkubiak\)
   * undertow 2.2.8.Final -&gt; 2.2.9.Final
