@@ -1,3 +1,12 @@
+## Version 6.13.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * jcasbin 1.13.0 -&gt; 1.13.1
+  * plexus-utils 3.3.0 -&gt; 3.4.0
+  * ehcache-clustered 3.9.4 -&gt; 3.9.5
+
 ## Version 6.12.0
 
 Released at 26.07.2021
