@@ -6,7 +6,9 @@ Unreleased
   * jcasbin 1.13.0 -&gt; 1.13.1
   * plexus-utils 3.3.0 -&gt; 3.4.0
   * ehcache-clustered 3.9.4 -&gt; 3.9.5
-
+  * classgraph 4.8.110 -&gt; 4.9.111
+  * mongodb 4.3.0 -&gt; 4.3.1
+ 
 ## Version 6.12.0
 
 Released at 26.07.2021
@@ -19,7 +21,7 @@ Released at 26.07.2021
   * jcasbin 1.10.0 -&gt; 1.13.0
   * simple-mail 6.6.0 -&gt; 6.6.1
   * okhttp-eventsource 2.3.1 -&gt; 2.3.2
-  * classgraph 4.8.109 -&gt;4.9.110
+  * classgraph 4.8.109 -&gt; 4.9.110
   * commons-compress 1.20 -&gt; 1.21
   * jackson-databind 2.12.3 -&gt; 2.13.0-rc1
 
