@@ -8,6 +8,8 @@ Unreleased
   * ehcache-clustered 3.9.4 -&gt; 3.9.5
   * classgraph 4.8.110 -&gt; 4.9.111
   * mongodb 4.3.0 -&gt; 4.3.1
+  * mockito-core 3.11.2 -&gt; 3.12.1
+  * greenmail-standalone 1.6.4 -&gt; 1.6.5
  
 ## Version 6.12.0
 
