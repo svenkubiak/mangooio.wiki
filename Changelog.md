@@ -5,10 +5,10 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * jcasbin 1.13.0 -&gt; 1.13.1
   * plexus-utils 3.3.0 -&gt; 3.4.0
-  * ehcache-clustered 3.9.4 -&gt; 3.9.5
+  * ehcache-clustered 3.9.4 -&gt; 3.9.6
   * classgraph 4.8.110 -&gt; 4.9.111
   * mongodb 4.3.0 -&gt; 4.3.1
-  * mockito-core 3.11.2 -&gt; 3.12.1
+  * mockito-core 3.11.2 -&gt; 3.12.4
   * greenmail-standalone 1.6.4 -&gt; 1.6.5
  
 ## Version 6.12.0
