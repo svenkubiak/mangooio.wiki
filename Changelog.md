@@ -1,3 +1,9 @@
+## Version 7.0.0
+
+Unreleased
+
+* Switch (password) hashing vom JBcrypt to Argon2 (svenkubiak)
+
 ## Version 6.13.0
 
 Unreleased
