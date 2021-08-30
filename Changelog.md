@@ -5,8 +5,8 @@ Unreleased
 * [#509](https://github.com/svenkubiak/mangooio/issues/509) Removed build-in rate limit handling (svenkubiak)
 * [#504](https://github.com/svenkubiak/mangooio/issues/504) Removed slim-jar deployment feature (svenkubiak)
 * [#501](https://github.com/svenkubiak/mangooio/issues/501) Removed JCasbin and authroization handling (svenkubiak)
-* [#483](https://github.com/svenkubiak/mangooio/issues/483) Switch Scheduler from Quartz to ScheduledExecutorService (svenkubiak)
-* Switch (password) hashing vom JBcrypt to Argon2 (svenkubiak)
+* [#483](https://github.com/svenkubiak/mangooio/issues/483) Switched Scheduler from Quartz to ScheduledExecutorService (svenkubiak)
+* Switched (password) hashing vom JBcrypt to Argon2 (svenkubiak)
 
 ## Version 6.13.0
 
