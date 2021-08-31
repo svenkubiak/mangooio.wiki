@@ -6,11 +6,12 @@ Unreleased
 * [#504](https://github.com/svenkubiak/mangooio/issues/504) Removed slim-jar deployment feature (svenkubiak)
 * [#501](https://github.com/svenkubiak/mangooio/issues/501) Removed JCasbin and authroization handling (svenkubiak)
 * [#483](https://github.com/svenkubiak/mangooio/issues/483) Switched Scheduler from Quartz to ScheduledExecutorService (svenkubiak)
+* Removed authenticity handling (svenkubiak)
 * Switched (password) hashing vom JBcrypt to Argon2 (svenkubiak)
 
 ## Version 6.13.0
 
-Unreleased
+Released at 30.08.2021
 
 * Version bumps \(svenkubiak\)
   * jcasbin 1.13.0 -&gt; 1.13.1
