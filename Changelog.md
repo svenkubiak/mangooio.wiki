@@ -10,6 +10,18 @@ Unreleased
 * Removed authenticity handling (svenkubiak)
 * Switched (password) hashing vom JBcrypt to Argon2 (svenkubiak)
 
+## Version 6.14.0
+
+Released at 26.10.2021
+
+* Version bumps \(svenkubiak\)
+  * maven 3.8.2 -&gt; 3.8.3
+  * junit 5.8.0 -&gt; 5.8.1
+  * jpasteo 0.6.0 -&gt; 0.7.0
+  * undertow-core 2.2.10.Final -&gt; 2.2.12.Final 
+  * prettytime 2.2.1 -&gt; 2.2.2
+  * jcasbin 1.13.1 -&gt; 1.16.0
+
 ## Version 6.13.0
 
 Released at 30.08.2021
