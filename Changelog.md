@@ -9,6 +9,9 @@ Unreleased
 * Require and Support Java 17 (svenkubiak)
 * Removed authenticity handling (svenkubiak)
 * Switched (password) hashing vom JBcrypt to Argon2 (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * awaitility 4.1.0 -&gt; 4.1.1
+  * reflections 0.10.1 -&gt; 0.10.2
 
 ## Version 6.14.0
 
