@@ -12,7 +12,8 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * awaitility 4.1.0 -&gt; 4.1.1
   * reflections 0.10.1 -&gt; 0.10.2
-  * classgraph 4.8.128 -&gt; 4.8.129
+  * classgraph 4.8.128 -&gt; 4.8.131
+  * mongodb 4.3.2 -&gt; 4.4.0
 
 ## Version 6.14.0
 
