@@ -12,8 +12,10 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * awaitility 4.1.0 -&gt; 4.1.1
   * reflections 0.10.1 -&gt; 0.10.2
-  * classgraph 4.8.128 -&gt; 4.8.131
+  * classgraph 4.8.128 -&gt; 4.8.132
   * mongodb 4.3.2 -&gt; 4.4.0
+  * cron-utils 9.1.5 -&gt; 9.1.6
+  * morphia-core 2.2.2 -&gt; 2.2.3
 
 ## Version 6.14.0
 
