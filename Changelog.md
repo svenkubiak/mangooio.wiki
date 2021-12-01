@@ -18,7 +18,7 @@ Unreleased
   * morphia-core 2.2.2 -&gt; 2.2.3
   * undertow 2.2.12.Final -&gt; 2.2.13.Final
   * morphia-core 2.2.2 -&gt; 2.2.3
-
+  * bouncy castle 1.69 -&gt; 1.70
 
 ## Version 6.14.0
 
