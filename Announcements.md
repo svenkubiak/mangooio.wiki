@@ -1,3 +1,8 @@
+## mangoo I/O 6.15.0 has been released
+##### 10.12.2021
+
+I am very pleased to announce the availability of mangoo I/O 6.15.0. This is a security release including an immediate version upgrade of log4j.
+
 ## mangoo I/O 6.14.0 has been released
 ##### 26.10.2021
 
