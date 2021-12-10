@@ -21,6 +21,13 @@ Unreleased
   * bouncy castle 1.69 -&gt; 1.70
   * log4j 2.14.1 -&gt; 2.15.0
 
+## Version 6.15.0
+
+Released at 10.12.2021
+
+* Version bumps \(svenkubiak\)
+  * log4j 2.14.1 -&gt; 2.15.0
+
 ## Version 6.14.0
 
 Released at 26.10.2021
