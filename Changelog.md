@@ -27,7 +27,7 @@ Released at 10.12.2021
 
 * Version bumps \(svenkubiak\)
   * log4j 2.14.1 -&gt; 2.15.0
-  * maven-core 3.8.3 -&gt; 3.8.4.  
+  * maven-core 3.8.3 -&gt; 3.8.4 
   * mongodb 4.3.1 -&gt; 4.4.0
 
 ## Version 6.14.0
