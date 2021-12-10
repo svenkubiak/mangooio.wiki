@@ -1,3 +1,6 @@
+## From 6.14.0 to 6.15.0
+This is a drop-in replacement.
+
 ## From 6.13.0 to 6.14.0
 This is a drop-in replacement.
 
