@@ -12,14 +12,15 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * awaitility 4.1.0 -&gt; 4.1.1
   * reflections 0.10.1 -&gt; 0.10.2
-  * classgraph 4.8.128 -&gt; 4.8.134
+  * classgraph 4.8.128 -&gt; 4.8.138
   * mongodb 4.3.2 -&gt; 4.4.0
   * cron-utils 9.1.5 -&gt; 9.1.6
   * morphia-core 2.2.2 -&gt; 2.2.3
   * undertow 2.2.12.Final -&gt; 2.2.13.Final
   * morphia-core 2.2.2 -&gt; 2.2.3
   * bouncy castle 1.69 -&gt; 1.70
-  * log4j 2.14.1 -&gt; 2.15.0
+  * log4j 2.14.1 -&gt; 2.16.0
+  * hamcrest-date 2.0.7 -&gt; 2.0.8
 
 ## Version 6.15.0
 
