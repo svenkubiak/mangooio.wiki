@@ -17,9 +17,9 @@ Unreleased
   * cron-utils 9.1.5 -&gt; 9.1.6
   * morphia-core 2.2.2 -&gt; 2.2.3
   * undertow 2.2.12.Final -&gt; 2.2.13.Final
-  * morphia-core 2.2.2 -&gt; 2.2.3
+  * mockito-core 4.1.0 -&gt; 4.3.0
   * bouncy castle 1.69 -&gt; 1.70
-  * log4j 2.14.1 -&gt; 2.16.0
+  * log4j 2.14.1 -&gt; 2.17.0
   * hamcrest-date 2.0.7 -&gt; 2.0.8
 
 ## Version 6.15.0
