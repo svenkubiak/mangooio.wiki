@@ -1,3 +1,5 @@
+## From 6.x.x to 7.0.0
+
 ## From 6.14.0 to 6.15.0
 This is a drop-in replacement.
 
