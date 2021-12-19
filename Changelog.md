@@ -22,6 +22,20 @@ Unreleased
   * log4j 2.14.1 -&gt; 2.17.0
   * hamcrest-date 2.0.7 -&gt; 2.0.8
 
+## Version 6.15.2
+
+Released at 19.12.2021
+
+* Version bumps \(svenkubiak\)
+  * log4j 2.16.0 -&gt; 2.17.0
+
+## Version 6.15.1
+
+Released at 15.12.2021
+
+* Version bumps \(svenkubiak\)
+  * log4j 2.15.0 -&gt; 2.16.0
+
 ## Version 6.15.0
 
 Released at 10.12.2021
