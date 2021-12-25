@@ -6,19 +6,19 @@ mangoo I/O 7.0.0 is a major release and contains code that will break API compat
 
 mangoo I/O now requires and uses Java 17.
 
-*Removed build-in rate limit handling*
+**Removed build-in rate limit handling**
 
 The built-in rate limit handling has been remove, as rate limiting should be done in a HTTP-Proxy (e.g. nginx).
 
-*Removed slim-jar deployment feature*
+**Removed slim-jar deployment feature**
 
 The slim-jar deployment feature has been removed as at was to error prune.
 
-*Removed JCasbin and authroization handling*
+**Removed JCasbin and authroization handling**
 
 The JCasbin library and he authorization feature has been remove as the integration and maintenance was to cumbersome.
 
-*Switched (password) hashing fromJBcrypt to Argon2*
+**Switched (password) hashing fromJBcrypt to Argon2**
 
 The built-in password hashing has changed to Argon2. If you have used the build-in authentication mechanism you need to update your stored passwords.
 
