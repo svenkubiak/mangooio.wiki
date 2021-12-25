@@ -1,5 +1,27 @@
 ## From 6.x.x to 7.0.0
 
+mangoo I/O 7.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading to 7.x:
+
+*Java 17*
+
+mangoo I/O now requires and uses Java 17.
+
+*Removed build-in rate limit handling*
+
+The built-in rate limit handling has been remove, as rate limiting should be done in a HTTP-Proxy (e.g. nginx).
+
+*Removed slim-jar deployment feature*
+
+The slim-jar deployment feature has been removed as at was to error prune.
+
+*Removed JCasbin and authroization handling*
+
+The JCasbin library and he authorization feature has been remove as the integration and maintenance was to cumbersome.
+
+*Switched (password) hashing fromJBcrypt to Argon2*
+
+The built-in password hashing has changed to Argon2. If you have used the build-in authentication mechanism you need to update your stored passwords.
+
 ## From 6.14.0 to 6.15.0
 This is a drop-in replacement.
 
