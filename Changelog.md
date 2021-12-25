@@ -1,6 +1,6 @@
 ## Version 7.0.0
 
-Unreleased
+Released at 24.12.2021
 
 * [#509](https://github.com/svenkubiak/mangooio/issues/509) Removed build-in rate limit handling (svenkubiak)
 * [#504](https://github.com/svenkubiak/mangooio/issues/504) Removed slim-jar deployment feature (svenkubiak)
