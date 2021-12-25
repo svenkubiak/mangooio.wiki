@@ -2,7 +2,7 @@
 
 mangoo I/O 7.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading to 7.x:
 
-*Java 17*
+**Java 17**
 
 mangoo I/O now requires and uses Java 17.
 
