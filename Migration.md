@@ -10,6 +10,10 @@ mangoo I/O now requires and uses Java 17.
 
 The built-in rate limit handling has been remove, as rate limiting should be done in a HTTP-Proxy (e.g. nginx).
 
+**Authenticity handling has been removed**
+
+Authenticity handling has been removed, as now all major browser support SameSite Cookies which is default in mangoo I/O.
+
 **Removed slim-jar deployment feature**
 
 The slim-jar deployment feature has been removed as at was to error prune.
