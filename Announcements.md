@@ -1,3 +1,14 @@
+## mangoo I/O 7.0.0 has been released
+##### 24.12.2021
+
+I am very pleased to announce the next major step in mangoo I/O with the release of 7.0.0.
+
+This major version focuses on improving the overall framework experience as well as changes that make it even more developer friendly.
+
+See the [full changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog) for all release information and the [migration guide](https://github.com/svenkubiak/mangooio/wiki/Migration#from-6xx-to-700) for migration instructions. As this is a major release it will definitely break API compatibility.
+
+mangoo I/O 5.x.x has now reached legacy status and 6.x.x will go into maintenance mode.
+
 ## mangoo I/O 6.15.0 has been released
 ##### 10.12.2021
 
