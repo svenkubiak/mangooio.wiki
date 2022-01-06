@@ -1,3 +1,10 @@
+## Version 7.0.1
+
+Released at 06.01.2022
+
+* Version bumps \(svenkubiak\)
+  * log4j 2.17.0 -&gt; 2.17.1
+
 ## Version 7.0.0
 
 Released at 24.12.2021
