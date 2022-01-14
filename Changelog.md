@@ -2,8 +2,11 @@
 
 Unreleased
 
+* Change mail handling from SimpleMail to Jakarta (svenkubiak)
 * Version bumps \(svenkubiak\)
   * mongodb 4.4.0 -&gt; 4.4.1
+  * okhttp-eventsource 2.4.0 -&gt; 2.5.0
+  * jboss-logging 3.4.2.Final -&gt; 3.4.3.Final
 
 ## Version 7.0.1
 
