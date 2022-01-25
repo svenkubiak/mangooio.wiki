@@ -7,6 +7,8 @@ Unreleased
   * mongodb 4.4.0 -&gt; 4.4.1
   * okhttp-eventsource 2.4.0 -&gt; 2.5.0
   * jboss-logging 3.4.2.Final -&gt; 3.4.3.Final
+  * guice 5.0.1 -&gt; 5.1.0
+  * mockito-core 4.2.0 -&gt; 4.3.0
 
 ## Version 7.0.1
 
