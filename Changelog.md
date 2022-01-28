@@ -1,8 +1,8 @@
 ## Version 7.1.0
 
-Unreleased
+Released at 28.01.2022
 
-* Change mail handling from SimpleMail to Jakarta (svenkubiak)
+* Changed mail handling from SimpleMail to Jakarta (svenkubiak)
 * Version bumps \(svenkubiak\)
   * mongodb 4.4.0 -&gt; 4.4.1
   * okhttp-eventsource 2.4.0 -&gt; 2.5.0
