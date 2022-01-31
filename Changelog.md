@@ -1,3 +1,11 @@
+## Version 7.2.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * embedded mongodb 6.0.1 -&gt; 6.0.2
+  * json-path 2.6.0 -&gt; 2.7.0
+
 ## Version 7.1.0
 
 Released at 28.01.2022
