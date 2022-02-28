@@ -6,8 +6,9 @@ Unreleased
   * embedded mongodb 6.0.1 -&gt; 6.0.2
   * json-path 2.6.0 -&gt; 2.7.0
   * undertow-core 2.2.14.Final -&gt; 2.2.15.Final
-  * classgraph 4.8.138 -&gt; 4.8.139
+  * classgraph 4.8.138 -&gt; 4.8.141
   * mongodb 4.4.1 -&gt; 4.5.0
+  * log4j 2.17.1 -&gt; 2.17.2
 
 ## Version 7.1.0
 
