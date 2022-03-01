@@ -9,6 +9,7 @@ Unreleased
   * classgraph 4.8.138 -&gt; 4.8.141
   * mongodb 4.4.1 -&gt; 4.5.0
   * log4j 2.17.1 -&gt; 2.17.2
+  * guava 31.0.1-jre -&gt; 31.1-jre
 
 ## Version 7.1.0
 
