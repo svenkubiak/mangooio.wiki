@@ -1,6 +1,6 @@
 ## Version 7.2.0
 
-Unreleased
+Released at 01.03.2022
 
 * Version bumps \(svenkubiak\)
   * embedded mongodb 6.0.1 -&gt; 6.0.2
