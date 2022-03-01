@@ -1,3 +1,6 @@
+## From 7.1.0 to 7.2.0
+This is a drop-in replacement.
+
 ## From 7.0.0 to 7.1.0
 This is a drop-in replacement.
 
