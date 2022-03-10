@@ -1,3 +1,14 @@
+## Version 7.3.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * morphia-core 2.2.3 -&gt; 2.2.5
+  * wildfly-common 1.5.4 -&gt; 1.6.0
+  * jackson-databind 2.13.1 -&gt; 2.13.2
+  * awaitility 4.1.1 -&gt; 4.2.0
+  * mockito-core 4.3.1 -&gt; 4.4.0
+
 ## Version 7.2.0
 
 Released at 01.03.2022
