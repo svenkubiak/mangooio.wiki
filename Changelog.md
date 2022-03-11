@@ -8,7 +8,7 @@ Unreleased
   * jackson-databind 2.13.1 -&gt; 2.13.2
   * awaitility 4.1.1 -&gt; 4.2.0
   * mockito-core 4.3.1 -&gt; 4.4.0
-  * ehcache-custered 3.9.9 -&gt; 3.10.
+  * ehcache-custered 3.9.9 -&gt; 3.10.0
 
 ## Version 7.2.0
 
