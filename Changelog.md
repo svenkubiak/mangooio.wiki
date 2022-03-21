@@ -2,6 +2,8 @@
 
 Unreleased
 
+* Removed WebSocket support (svenkubiak)
+* Switched Cache implementation from ehCache to Guava (svenkubiak)
 * Version bumps \(svenkubiak\)
   * wildfly-common 1.5.4 -&gt; 1.6.0
   * jackson-databind 2.13.1 -&gt; 2.13.2
