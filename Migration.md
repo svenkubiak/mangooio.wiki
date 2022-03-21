@@ -1,3 +1,8 @@
+## From 7.2.0 to 7.3.0
+With this release the cache implementation was switched from ehCache to Google Guava cache. This was a drop-in replacement and should be in no effect to end-users. 
+
+The WebSocket implementation had to be removed and will not be replacement.
+
 ## From 7.1.0 to 7.2.0
 This is a drop-in replacement.
 
