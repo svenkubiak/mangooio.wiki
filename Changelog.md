@@ -2,6 +2,7 @@
 
 Unreleased
 
+* Complete refactoring of ServerSentEvent support (svenkubiak)
 * Removed WebSocket support (svenkubiak)
 * Switched Cache implementation from ehCache to Guava (svenkubiak)
 * Version bumps \(svenkubiak\)
