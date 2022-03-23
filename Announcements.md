@@ -1,3 +1,8 @@
+## mangoo I/O 7.3.0 has been released
+##### 23.03.2021
+
+I am very pleased to announce the availability of mangoo I/O 7.3.0. This is a maintenance release but contains (unfortunately) breaking changes which were required. See [migration](https://github.com/svenkubiak/mangooio/wiki/Migration) for more details.
+
 ## mangoo I/O 7.2.0 has been released
 ##### 01.03.2021
 
