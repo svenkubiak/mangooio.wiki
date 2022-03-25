@@ -3,7 +3,7 @@
 Released at 25.03.2022
 
 * Version bumps \(svenkubiak\)
-  * jackson-databind 2.13.2 -&gt; 2.13.2.1 (svenkubiak)
+  * jackson-databind 2.13.2 -&gt; 2.13.2.1
 
 ## Version 7.3.0
 
