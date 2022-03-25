@@ -1,6 +1,6 @@
 ## Version 7.3.0
 
-Unreleased
+Released at 23.03.2022
 
 * Complete refactoring of ServerSentEvent support (svenkubiak)
 * Removed WebSocket support (svenkubiak)
