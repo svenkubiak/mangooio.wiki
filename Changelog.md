@@ -1,3 +1,17 @@
+## Version 7.4.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * undertow 2.2.16.Final -&gt; 2.2.17.Final
+
+## Version 7.3.2
+
+Released at 29.03.2022
+
+* Version bumps \(svenkubiak\)
+  * jackson-databind 2.13.2.1 -&gt; 2.13.2.2
+
 ## Version 7.3.1
 
 Released at 25.03.2022
