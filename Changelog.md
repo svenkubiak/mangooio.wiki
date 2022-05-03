@@ -2,6 +2,10 @@
 
 Unreleased
 
+## Version 7.4.0
+
+Released at 03.05.2022
+
 * Version bumps \(svenkubiak\)
   * undertow 2.2.16.Final -&gt; 2.2.17.Final
   * classgraph 4.8.143 -&gt; 4.8.146
