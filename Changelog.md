@@ -1,6 +1,7 @@
 ## Version 7.4.0
 
-Unreleased
+* Version bumps \(svenkubiak\)
+  * jackson-databind 2.13.2.2 -&gt; 2.13.3
 
 ## Version 7.4.0
 
