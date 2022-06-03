@@ -1,4 +1,4 @@
-## Version 7.4.0
+## Version 7.5.0
 
 * Version bumps \(svenkubiak\)
   * jackson-databind 2.13.2.2 -&gt; 2.13.3
