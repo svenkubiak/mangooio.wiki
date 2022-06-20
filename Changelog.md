@@ -1,10 +1,17 @@
+## Version 7.6.0
+
+Unreleased
+
 ## Version 7.5.0
+
+Released at 20.06.2022
 
 * Version bumps \(svenkubiak\)
   * jackson-databind 2.13.2.2 -&gt; 2.13.3
   * prettytime 5.0.2.Final -&gt; 5.0.3.Final
   * morphia 2.2.6 -&gt; 2.2.7
   * mockito-core 4.6.0 -&gt; 4.6.1
+  * undertow-core 2.2.17-Final -&gt; 2.3.0-Alpha1
 
 ## Version 7.4.0
 
