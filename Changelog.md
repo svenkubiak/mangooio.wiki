@@ -2,6 +2,10 @@
 
 Unreleased
 
+* Version bumps \(svenkubiak\)
+  * re2j 1.6 -&gt; 1.7
+  * log4j 2.17.2 -&gt; 2.18.0
+
 ## Version 7.5.0
 
 Released at 20.06.2022
