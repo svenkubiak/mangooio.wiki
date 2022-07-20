@@ -1,6 +1,6 @@
 ## Version 7.6.0
 
-Unreleased
+Released at 20.07.2022
 
 * Version bumps \(svenkubiak\)
   * re2j 1.6 -&gt; 1.7
