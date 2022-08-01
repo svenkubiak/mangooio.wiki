@@ -5,10 +5,11 @@ Released at 20.07.2022
 * Version bumps \(svenkubiak\)
   * re2j 1.6 -&gt; 1.7
   * log4j 2.17.2 -&gt; 2.18.0
-  * cron-util 0.96 -&gt; 0.98
+  * cron-util 9.1.2 -&gt; 9.2.0
   * cactoos 0.51.0 -&gt; 0.52.0
   * freemarker-java8 2.0.0 -&gt; 2.1.0
   * okhttp-eventsource 2.6.1 -&gt; 2.6.2
+  * mongodb 4.7.0 -&gt; 4.7.1
 
 ## Version 7.5.0
 
