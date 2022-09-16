@@ -2,11 +2,12 @@
 
 Unreleased
 
+* Added additional Async persistence methods (svenkubiak)
 * Version bumps \(svenkubiak\)
   * mockito-core 4.7.0 -&gt; 4.8.0
   * prettytime 5.0.3.Final -&gt; 5.0.4.Final
   * jackson-databind 2.13.3 -&gt; 2.13.4
-  * morphia-core 2.2.7 -&gt; 2.2.8
+  * morphia-core 2.2.7 -&gt; 2.2.9
   * cactoos 0.53.0 -&gt; 0.54.0
   * slf4j 1.7.36 -&gt; 2.0.0
 
