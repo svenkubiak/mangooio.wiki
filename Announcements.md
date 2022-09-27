@@ -1,40 +1,40 @@
 ## mangoo I/O 7.8.0 has been released
-##### 26.08.2021
+##### 26.09.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.8.0. This is a maintenance release with minor bug fixes and version bumps.
 
 ## mangoo I/O 7.7.0 has been released
-##### 19.08.2021
+##### 19.08.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.7.0. This is a maintenance release with minor bug fixes and version bumps.
 
 ## mangoo I/O 7.6.0 has been released
-##### 20.07.2021
+##### 20.07.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.6.0. This is a maintenance release with minor bug fixes and version bumps.
 
 ## mangoo I/O 7.5.0 has been released
-##### 20.06.2021
+##### 20.06.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.5.0. This is a maintenance release with minor bug fixes and version bumps.
 
 ## mangoo I/O 7.4.0 has been released
-##### 03.05.2021
+##### 03.05.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.4.0. This is a maintenance release with minor bug fixes and version bumps.
 
 ## mangoo I/O 7.3.0 has been released
-##### 23.03.2021
+##### 23.03.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.3.0. This is a maintenance release but contains (unfortunately) breaking changes which were required. See [migration](https://github.com/svenkubiak/mangooio/wiki/Migration) for more details.
 
 ## mangoo I/O 7.2.0 has been released
-##### 01.03.2021
+##### 01.03.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.2.0. This is a maintenance release with minor bug fixes and version bumps.
 
 ## mangoo I/O 7.1.0 has been released
-##### 28.01.2021
+##### 28.01.2022
 
 I am very pleased to announce the availability of mangoo I/O 7.1.0. This is a maintenance release with minor bug fixes and version bumps.
 
