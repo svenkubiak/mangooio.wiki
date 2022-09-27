@@ -1,3 +1,9 @@
+## Version 7.9.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+
 ## Version 7.8.0
 
 Released at 26.09.2022
