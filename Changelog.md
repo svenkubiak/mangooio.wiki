@@ -1,6 +1,6 @@
 ## Version 7.8.0
 
-Unreleased
+Released at 26.09.2022
 
 * Added additional Async persistence methods (svenkubiak)
 * Version bumps \(svenkubiak\)
