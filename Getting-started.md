@@ -1,6 +1,6 @@
 # Requirements
 
-mangoo I/O requires Maven in at least version 3.3.1 and Java in at least version 11.
+mangoo I/O requires Maven in at least version 3.3.1 and Java in at least version 17.
 
 To verify that you have Java installed correctly, the version check should look something like this
 
@@ -29,7 +29,7 @@ If all requirements are fulfilled, you are read to go to create your first mango
 mangoo I/O comes with a ready-to-use Maven archetype, which will get your first application started in no time. To create your first application execute the following Maven command:
 
 ```bash
-mvn archetype:generate -DarchetypeGroupId=io.mangoo -DarchetypeArtifactId=mangooio-maven-archetype -DarchetypeVersion=6.4.0
+mvn archetype:generate -DarchetypeGroupId=io.mangoo -DarchetypeArtifactId=mangooio-maven-archetype -DarchetypeVersion=7.8.0
 ```
 
 You will be prompted for a group and artifact id. You also have to set an application name which is mandatory. 
