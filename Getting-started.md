@@ -1,6 +1,6 @@
 # Requirements
 
-mangoo I/O requires Maven in at least version 3.3.1 and Java in at least version 17.
+mangoo I/O requires Maven in at least version 3.6.0 and Java in at least version 17.
 
 To verify that you have Java installed correctly, the version check should look something like this
 
