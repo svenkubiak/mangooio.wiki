@@ -5,7 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * slf4j 2.0.0 -&gt; 2.0.2
   * mongodb 4.7.1 -&gt; 4.7.2
-  * undertow-core 2.3.0-Beta1 -&gt; 2.3.0-Final 
+  * undertow-core 2.3.0.Beta1 -&gt; 2.3.0.Final 
 
 ## Version 7.8.0
 
