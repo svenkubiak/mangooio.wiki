@@ -2,6 +2,7 @@
 
 Unreleased
 
+* Sonar refactorings \(svenkubiak\)
 * Version bumps \(svenkubiak\)
   * slf4j 2.0.0 -&gt; 2.0.2
   * mongodb 4.7.1 -&gt; 4.7.2
