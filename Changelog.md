@@ -1,6 +1,13 @@
-## Version 7.9.0
+## Version 7.10.0
 
 Unreleased
+
+* Version bumps \(svenkubiak\)
+
+
+## Version 7.9.0
+
+Released at 31.10.2022
 
 * Sonar refactorings \(svenkubiak\)
 * Switched to V2.local paesto for all cookies (svenkubiak)
@@ -9,6 +16,7 @@ Unreleased
   * slf4j 2.0.0 -&gt; 2.0.2
   * mongodb 4.7.1 -&gt; 4.7.2
   * undertow-core 2.3.0.Beta1 -&gt; 2.3.0.Final 
+  * pretty-time 5.0.4.Final -&gt; 5.0.5.Final
 
 ## Version 7.8.0
 
