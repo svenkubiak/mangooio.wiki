@@ -2,6 +2,7 @@
 
 Unreleased
 
+* Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * commons-comporess 1.21 -&gt; 1.22
   * prettytime 5.0.4.Final -&gt; 5.0.6.Final
