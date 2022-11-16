@@ -4,8 +4,12 @@ Unreleased
 
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
+  * classgraph 4.8.149 -&gt; 4.8.150
+  * mockito-core 4.8.1 -&gt; 4.8.2
+  * cactoos 0.54.0 -&gt; 0.55.0
   * commons-compress 1.21 -&gt; 1.22
   * prettytime 5.0.4.Final -&gt; 5.0.6.Final
+  * jackson-databin 2.14.0-rc3 -&gt; 2.14.0
 
 ## Version 7.9.0
 
