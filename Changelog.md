@@ -11,6 +11,8 @@ Unreleased
   * prettytime 5.0.4.Final -&gt; 5.0.6.Final
   * jackson-databin 2.14.0-rc3 -&gt; 2.14.1
   * morphia-core 2.2.9 -&gt; 2.2.10
+  * okhttp-eventsource 2.7.1 -&gt; 3.0.0
+  * httpmime 4.5.13 -&gt; 4.5.14
 
 ## Version 7.9.0
 
