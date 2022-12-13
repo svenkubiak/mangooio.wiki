@@ -4,7 +4,7 @@ Unreleased
 
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
-  * classgraph 4.8.149 -&gt; 4.8.150
+  * classgraph 4.8.149 -&gt; 4.8.152
   * mockito-core 4.8.1 -&gt; 4.8.2
   * cactoos 0.54.0 -&gt; 0.55.0
   * commons-compress 1.21 -&gt; 1.22
