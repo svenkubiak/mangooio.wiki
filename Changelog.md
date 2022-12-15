@@ -13,7 +13,7 @@ Unreleased
   * morphia-core 2.2.9 -&gt; 2.2.10
   * okhttp-eventsource 2.7.1 -&gt; 3.0.0
   * httpmime 4.5.13 -&gt; 4.5.14
-  * undertow-core 2.3.0.Final -&gt; 2.3.1.Final
+  * undertow-core 2.3.0.Final -&gt; 2.3.2.Final
   * slf4j 2.0.5 -&gt; 2.0.6
 
 ## Version 7.9.0
