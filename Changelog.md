@@ -1,6 +1,6 @@
 ## Version 7.10.0
 
-Unreleased
+Released at 22.12.2022
 
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
