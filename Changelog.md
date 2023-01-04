@@ -1,3 +1,11 @@
+## Version 7.11.0
+
+Unreleased
+
+* Sonar refactorings (svenkubiak)
+* Version bumps \(svenkubiak\)
+  * undertow-core 2.3.2.Final -&gt; 2.3.3.Final
+
 ## Version 7.10.0
 
 Released at 22.12.2022
