@@ -5,6 +5,7 @@ Unreleased
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.3.2.Final -&gt; 2.3.3.Final
+  * mongodb 4.8.1 -&gt; 4.8.2
 
 ## Version 7.10.0
 
