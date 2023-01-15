@@ -6,6 +6,8 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * undertow-core 2.3.2.Final -&gt; 2.3.3.Final
   * mongodb 4.8.1 -&gt; 4.8.2
+  * freemarker 2.3.31 -&gt; 2.3.32
+  * mockito 4.11.0 -&gt; 5.0.0
 
 ## Version 7.10.0
 
