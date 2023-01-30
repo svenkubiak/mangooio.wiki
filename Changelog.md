@@ -2,12 +2,14 @@
 
 Unreleased
 
+* Refactored handling of unrendered body content
 * Sonar refactorings (svenkubiak)
 * Version bumps \(svenkubiak\)
   * undertow-core 2.3.2.Final -&gt; 2.3.3.Final
   * mongodb 4.8.1 -&gt; 4.8.2
   * freemarker 2.3.31 -&gt; 2.3.32
-  * mockito 4.11.0 -&gt; 5.0.0
+  * mockito 4.11.0 -&gt; 5.1.0
+  * jackson-databind 2.14.1 -&gt; 2.14.2
 
 ## Version 7.10.0
 
