@@ -1,6 +1,6 @@
 ## Version 7.11.0
 
-Unreleased
+Released at 10.02.2023
 
 * Refactored handling of unrendered body content
 * Sonar refactorings (svenkubiak)
