@@ -1,3 +1,10 @@
+## Version 7.12.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * mongodb 4.8.2 -&gt; 4.9.0
+
 ## Version 7.11.0
 
 Released at 10.02.2023
