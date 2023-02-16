@@ -4,6 +4,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * mongodb 4.8.2 -&gt; 4.9.0
+  * undertow-core 2.3.3.Final -&gt; 2.3.4.Final
 
 ## Version 7.11.0
 
