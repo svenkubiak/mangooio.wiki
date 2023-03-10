@@ -7,6 +7,8 @@ Unreleased
   * mongodb 4.8.2 -&gt; 4.9.0
   * undertow-core 2.3.3.Final -&gt; 2.3.4.Final
   * log4j 2.19.0 -&gt; 2.20.0
+  * mockito-core 5.1.1 -&gt; 5.2.0
+  * classgraph 4.8.156 -&gt; 4.8.156
 
 ## Version 7.11.0
 
