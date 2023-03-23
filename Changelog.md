@@ -9,6 +9,7 @@ Unreleased
   * log4j 2.19.0 -&gt; 2.20.0
   * mockito-core 5.1.1 -&gt; 5.2.0
   * classgraph 4.8.156 -&gt; 4.8.156
+  * commons-compress 1.22 -&gt; 1.23
 
 ## Version 7.11.0
 
