@@ -1,15 +1,17 @@
 ## Version 7.12.0
 
-Unreleased
+Released at 27.03.2023
 
 * Added additional cache method fetch() and getAll() (svenkubiak)
 * Version bumps \(svenkubiak\)
   * mongodb 4.8.2 -&gt; 4.9.0
-  * undertow-core 2.3.3.Final -&gt; 2.3.4.Final
+  * undertow-core 2.3.3.Final -&gt; 2.3.5.Final
   * log4j 2.19.0 -&gt; 2.20.0
   * mockito-core 5.1.1 -&gt; 5.2.0
   * classgraph 4.8.156 -&gt; 4.8.156
   * commons-compress 1.22 -&gt; 1.23
+  * json-path 2.7.0 -&gt; 2.8.0
+  * cron-utils 9.2.0 -&gt; 9.2.1
 
 ## Version 7.11.0
 
