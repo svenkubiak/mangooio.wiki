@@ -1,3 +1,9 @@
+## From 7.11.0 to 7.12.0
+This is a drop-in replacement.
+
+## From 7.10.0 to 7.11.0
+This is a drop-in replacement.
+
 ## From 7.9.0 to 7.10.0
 This is a drop-in replacement.
 
