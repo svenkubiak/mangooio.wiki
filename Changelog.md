@@ -4,6 +4,8 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * mongodb 4.9.0 -&gt; 4.9.1
+  * bouncy-castle 1.72 -&gt; 1.73
+  * mockito-core 5.2.0 -&gt; 5.3.0
 
 ## Version 7.12.0
 
