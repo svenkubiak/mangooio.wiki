@@ -7,6 +7,7 @@ Unreleased
   * bouncy-castle 1.72 -&gt; 1.73
   * mockito-core 5.2.0 -&gt; 5.3.0
   * morphia-core 2.3.0 -&gt; 2.3.1
+  * junit 5.9.2 -&gt; 5.9.3
 
 ## Version 7.12.0
 
