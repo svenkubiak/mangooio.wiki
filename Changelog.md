@@ -3,6 +3,7 @@
 Unreleased
 
 * Removed @admin overview of configured routes (svenkubiak)
+* Added jackson-afterburn module (svenkubiak)
 * Version bumps \(svenkubiak\)
   * mongodb 4.9.0 -&gt; 4.9.1
   * bouncy-castle 1.72 -&gt; 1.73
