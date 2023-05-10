@@ -2,12 +2,14 @@
 
 Unreleased
 
+* Removed @admin overview of configured routes (svenkubiak)
 * Version bumps \(svenkubiak\)
   * mongodb 4.9.0 -&gt; 4.9.1
   * bouncy-castle 1.72 -&gt; 1.73
   * mockito-core 5.2.0 -&gt; 5.3.0
   * morphia-core 2.3.1 -&gt; 2.3.2
   * junit 5.9.2 -&gt; 5.9.3
+  * classgraph 4.8.156 -&gt; 4.8.158
 
 ## Version 7.12.0
 
