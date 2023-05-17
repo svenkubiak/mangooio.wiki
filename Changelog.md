@@ -2,7 +2,7 @@
 
 Unreleased
 
-* Move @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
+* Moved @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
 * Removed @admin overview of configured routes (svenkubiak)
 * Added jackson-afterburner module (svenkubiak)
 * Version bumps \(svenkubiak\)
