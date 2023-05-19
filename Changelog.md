@@ -5,6 +5,7 @@ Unreleased
 * Moved @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
 * Removed @admin overview of configured routes (svenkubiak)
 * Added jackson-afterburner module (svenkubiak)
+* Added option to dispose a cookie (Svenkubiak)
 * Version bumps \(svenkubiak\)
   * mongodb 4.9.0 -&gt; 4.9.1
   * bouncy-castle 1.72 -&gt; 1.73
