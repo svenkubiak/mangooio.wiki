@@ -2,6 +2,7 @@
 
 Unreleased
 
+* Fixed an issue where a filter returned a redirect but the controller was invoked additionally (svenkubiak)
 * Moved @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
 * Removed @admin overview of configured routes (svenkubiak)
 * Added jackson-afterburner module (svenkubiak)
