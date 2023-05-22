@@ -1,6 +1,6 @@
 ## Version 7.13.0
 
-Unreleased
+Released at 22.05.2023
 
 * Fixed an issue where a filter returned a redirect but the controller was invoked additionally (svenkubiak)
 * Moved @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
