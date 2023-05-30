@@ -1,3 +1,10 @@
+## Version 7.14.0
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * guava 31.1-jre -&gt; 32.0.0-jre
+
 ## Version 7.13.0
 
 Released at 22.05.2023
