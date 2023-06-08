@@ -5,6 +5,7 @@ Unreleased
 * Version bumps \(svenkubiak\)
   * guava 31.1-jre -&gt; 32.0.0-jre
   * jackson 2.15.1 -&gt; 2.15.2
+  * commons-io 2.12.0 -&gt; 2.13.0
 
 ## Version 7.13.0
 
