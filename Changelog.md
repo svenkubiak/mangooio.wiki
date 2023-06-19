@@ -13,6 +13,8 @@ Released at 18.06.2023
 
 Released at 22.05.2023
 
+Full changelog [https://github.com/svenkubiak/mangooio/compare/7.12.0...7.13.0](https://github.com/svenkubiak/mangooio/compare/7.12.0...7.13.0)
+
 * Fixed an issue where a filter returned a redirect but the controller was invoked additionally (svenkubiak)
 * Moved @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
 * Removed @admin overview of configured routes (svenkubiak)
