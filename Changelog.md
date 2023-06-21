@@ -1,6 +1,17 @@
+## Version 7.15.0
+
+Full changelog [https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0](https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0)
+
+Unreleased
+
+* Version bumps \(svenkubiak\)
+  * bouncycastle 1.74 -&gt; 1.75
+
 ## Version 7.14.0
 
 Released at 18.06.2023
+
+Full changelog [https://github.com/svenkubiak/mangooio/compare/7.13.0...7.14.0](https://github.com/svenkubiak/mangooio/compare/7.13.0...7.14.0)
 
 * Version bumps \(svenkubiak\)
   * guava 31.1-jre -&gt; 32.0.1-jre
