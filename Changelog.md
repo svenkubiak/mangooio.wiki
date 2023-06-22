@@ -5,6 +5,8 @@ Full changelog [https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0](
 Unreleased
 
 * Version bumps \(svenkubiak\)
+  * commons-codec 1.15 -&gt; 1.16.0
+  * mongodb 4.91 -&gt; 4.10.
   * bouncycastle 1.74 -&gt; 1.75
 
 ## Version 7.14.0
