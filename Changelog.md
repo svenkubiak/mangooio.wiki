@@ -6,7 +6,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * commons-codec 1.15 -&gt; 1.16.0
-  * mongodb 4.91 -&gt; 4.10.
+  * mongodb 4.9.1 -&gt; 4.10.2
   * bouncycastle 1.74 -&gt; 1.75
 
 ## Version 7.14.0
