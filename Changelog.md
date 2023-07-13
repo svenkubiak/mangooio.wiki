@@ -1,6 +1,6 @@
 ## Version 7.15.0
 
-Full changelog [https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0](https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0)
+Full changelog [https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0](aaahttps://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0)
 
 Unreleased
 
