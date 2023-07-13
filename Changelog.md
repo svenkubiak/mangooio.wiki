@@ -8,6 +8,7 @@ Unreleased
   * commons-codec 1.15 -&gt; 1.16.0
   * mongodb 4.9.1 -&gt; 4.10.2
   * bouncycastle 1.74 -&gt; 1.75
+  * mockito-core 5.3.0 -&gt; 5.4.1
 
 ## Version 7.14.0
 
