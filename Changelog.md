@@ -1,6 +1,6 @@
 ## Version 7.15.0
 
-Full changelog [https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0](aaahttps://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0)
+[Full changelog](https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0)
 
 Unreleased
 
@@ -14,7 +14,7 @@ Unreleased
 
 Released at 18.06.2023
 
-Full changelog [https://github.com/svenkubiak/mangooio/compare/7.13.0...7.14.0](https://github.com/svenkubiak/mangooio/compare/7.13.0...7.14.0)
+[Full changelog](https://github.com/svenkubiak/mangooio/compare/7.13.0...7.14.0)
 
 * Version bumps \(svenkubiak\)
   * guava 31.1-jre -&gt; 32.0.1-jre
@@ -27,7 +27,7 @@ Full changelog [https://github.com/svenkubiak/mangooio/compare/7.13.0...7.14.0](
 
 Released at 22.05.2023
 
-Full changelog [https://github.com/svenkubiak/mangooio/compare/7.12.0...7.13.0](https://github.com/svenkubiak/mangooio/compare/7.12.0...7.13.0)
+[Full changelog](https://github.com/svenkubiak/mangooio/compare/7.12.0...7.13.0)
 
 * Fixed an issue where a filter returned a redirect but the controller was invoked additionally (svenkubiak)
 * Moved @FilterWith and @Run annotation close to the corresponding packages (svenkubiak)
