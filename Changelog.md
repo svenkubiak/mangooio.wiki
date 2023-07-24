@@ -1,6 +1,6 @@
 ## Version 7.15.0
 
-Unreleased
+Released at 24.07.2023
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.14.0...7.15.0)
 
@@ -9,6 +9,7 @@ Unreleased
   * mongodb 4.9.1 -&gt; 4.10.2
   * bouncycastle 1.74 -&gt; 1.75
   * mockito-core 5.3.0 -&gt; 5.4.1
+  * morphia-core 2.3.5 -&gt; 2.3.6
 
 ## Version 7.14.0
 
