@@ -1,3 +1,12 @@
+## Version 7.16.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.15.0...7.16.0)
+
+* Version bumps \(svenkubiak\)
+  * morphia-core 2.3.6 -&gt; 2.4.0
+
 ## Version 7.15.0
 
 Released at 24.07.2023
