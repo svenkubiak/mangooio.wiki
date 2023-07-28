@@ -6,6 +6,7 @@ Unreleased
 
 * Version bumps \(svenkubiak\)
   * morphia-core 2.3.6 -&gt; 2.4.0
+  * commons-lang 3.12.0 -&gt; 3.13.0
 
 ## Version 7.15.0
 
