@@ -5,8 +5,10 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.15.0...7.16.0)
 
 * Version bumps \(svenkubiak\)
-  * morphia-core 2.3.6 -&gt; 2.4.0
-  * commons-lang 3.12.0 -&gt; 3.13.0
+  * morphia-core 2.3.6 -&gt; 2.4.1
+  * commons-lang3 3.12.0 -&gt; 3.13.0
+  * bouncy-castle 1.75 -&gt; 1.76
+  * instancio-junit 3.0.0 -&gt; 3.0.1
 
 ## Version 7.15.0
 
