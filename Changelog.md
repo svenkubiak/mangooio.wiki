@@ -8,7 +8,7 @@ Unreleased
   * morphia-core 2.3.6 -&gt; 2.4.1
   * commons-lang3 3.12.0 -&gt; 3.13.0
   * bouncy-castle 1.75 -&gt; 1.76
-  * instancio-junit 3.0.0 -&gt; 3.0.1
+  * instancio-junit 3.0.0 -&gt; 3.1.0
   * guava 32.1.1-jre -&gt; 32.1.2-jre
   * classgraph 4.8.161 -&gt; 4.8.162
 
