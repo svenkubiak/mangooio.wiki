@@ -11,6 +11,7 @@ Unreleased
   * instancio-junit 3.0.0 -&gt; 3.1.0
   * guava 32.1.1-jre -&gt; 32.1.2-jre
   * classgraph 4.8.161 -&gt; 4.8.162
+  * undertow-core 2.3.7 -&gt; 2.3.8
 
 ## Version 7.15.0
 
