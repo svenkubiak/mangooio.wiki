@@ -1,3 +1,12 @@
+## Version 7.17.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.16.0...7.17.0)
+
+* Version bumps \(svenkubiak\)
+  * instancio-junit 3.1.0 -&gt; 3.2.0
+
 ## Version 7.16.0
 
 Released at 24.08.2023
