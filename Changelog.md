@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.16.0...7.17.0)
 
+* Added Fury (https://github.com/alipay/fury) for faster serialization/deserialization
 * Version bumps \(svenkubiak\)
   * instancio-junit 3.1.0 -&gt; 3.2.0
 
