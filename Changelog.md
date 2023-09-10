@@ -7,7 +7,8 @@ Unreleased
 * Added Fury (https://github.com/alipay/fury) for faster serialization/deserialization
 * Version bumps \(svenkubiak\)
   * instancio-junit 3.1.0 -&gt; 3.2.0
-  * morphia-core ´2.4.2 -&gt; 2.4.3
+  * morphia-core 2.4.2 -&gt; 2.4.4
+  * commons-compress 1.23.0 -&gt; 1.24.0
 
 ## Version 7.16.0
 
