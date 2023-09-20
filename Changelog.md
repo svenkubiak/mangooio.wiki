@@ -1,6 +1,6 @@
 ## Version 7.17.0
 
-Unreleased
+Released at 20.09.2023
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.16.0...7.17.0)
 
