@@ -4,7 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.17.0...7.18.0)
 
-* Version bumps \(svenkubiak\)
+* Version bumps (svenkubiak)
   * fury-core 0.1.1 -&gt; 0.1.2
 
 ## Version 7.17.0
