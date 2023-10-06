@@ -8,6 +8,7 @@ Unreleased
   * fury-core 0.1.1 -&gt; 0.1.2
   * commons-io 2.13.0 -&gt; 2.14.0
   * morphia-core 2.4.5 -&gt; 2.4.6
+  * instancio 3.3.0 -&gt; 3.3.1
 
 ## Version 7.17.0
 
