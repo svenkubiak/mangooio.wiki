@@ -10,6 +10,8 @@ Unreleased
   * morphia-core 2.4.5 -&gt; 2.4.6
   * instancio 3.3.0 -&gt; 3.3.1
   * mockito-core 5.5.0 -&gt; 5.6.0
+  * guava 32.1.2-jre -&gt; 32.1.3-jre
+  * mongodb 4.10.2 -&gt; 4.11.0
 
 ## Version 7.17.0
 
