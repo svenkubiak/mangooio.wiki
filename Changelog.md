@@ -12,6 +12,7 @@ Unreleased
   * mockito-core 5.5.0 -&gt; 5.6.0
   * guava 32.1.2-jre -&gt; 32.1.3-jre
   * mongodb 4.10.2 -&gt; 4.11.0
+  * undertow-core 2.3.8.Final -&gt; 2.3.9.Final
 
 ## Version 7.17.0
 
