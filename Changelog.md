@@ -1,18 +1,19 @@
 ## Version 7.18.0
 
-Unreleased
+Released at 25.10.2023
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.17.0...7.18.0)
 
 * Version bumps (svenkubiak)
-  * fury-core 0.1.1 -&gt; 0.2.0
+  * fury-core 0.1.1 -&gt; 0.2.1
   * commons-io 2.13.0 -&gt; 2.14.0
   * morphia-core 2.4.5 -&gt; 2.4.6
   * instancio 3.3.0 -&gt; 3.3.1
   * mockito-core 5.5.0 -&gt; 5.6.0
   * guava 32.1.2-jre -&gt; 32.1.3-jre
   * mongodb 4.10.2 -&gt; 4.11.0
-  * undertow-core 2.3.8.Final -&gt; 2.3.9.Final
+  * undertow-core 2.3.8.Final -&gt; 2.3.10.Final
+  * classgraph 4.8.162 -&gt; 4.8.163
 
 ## Version 7.17.0
 
