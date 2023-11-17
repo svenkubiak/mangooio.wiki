@@ -1,17 +1,20 @@
 ## Version 7.19.0
 
-Unreleased
+Released at 17.11.2023
 
-[Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.18.0...7.10.0)
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.18.0...7.19.0)
 
 * Version bumps (svenkubiak)
   * commons-io 2.14.0 -&gt; 2.15.0
-  * morphia-core 2.4.6 -&gt; 2.4.7
-  * classgraph 4.8.163 -&gt; 4.8.164
+  * morphia-core 2.4.6 -&gt; 2.4.8
+  * classgraph 4.8.163 -&gt; 4.8.165
   * mockito-core 5.6.0 -&gt; 5.7.0
   * fury-core 0.2.1 -&gt; 0.3.0
   * junit 5.10.0 -&gt; 5.10.1
   * mongodb-driver 4.11.0 -&gt; 4.11.1
+  * jackson 2.15.0 -&gt; 2.16.0
+  * commons-compress 1.24.0 -&gt; 1.25.0
+  * bouncy-castle 1.76 -&gt; 1.77
 
 ## Version 7.18.0
 
