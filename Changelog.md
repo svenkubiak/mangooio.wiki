@@ -5,7 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.19.0...8.0.0)
 
 * Version bumps (svenkubiak)
-  * commons-lang3 2.14.0 -&gt; 3.14.0
+  * commons-lang3 3.13.0 -&gt; 3.14.0
   * fury-core 0.3.0 -&gt; 0.3.1
 
 ## Version 7.19.0
