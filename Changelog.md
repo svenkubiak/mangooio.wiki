@@ -1,10 +1,14 @@
 ## Version 8.0.0
 
-Unreleased
+Released at 28.11.2023
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/7.19.0...8.0.0)
 
-* Version bumps (svenkubiak)
+* Removed Morphia in favour of a direct MongoDB integration (svenkubiak)
+* Removed all deprecated methods and classes (svenkubiak)
+* Updated to Java 21
+* Sonar refactorings (svenkubiak)
+* Version bumps (svenkubiak)  
   * commons-lang3 3.13.0 -&gt; 3.14.0
   * fury-core 0.3.0 -&gt; 0.3.1
 
