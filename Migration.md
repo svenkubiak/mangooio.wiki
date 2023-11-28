@@ -1,5 +1,13 @@
 ## From 7.19.0 to 8.0.0
-This is a drop-in replacement.
+mangoo I/O 8.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading to 7.x:
+
+**Java 21**
+
+mangoo I/O now requires and uses Java 21.
+
+**Removed Morphia in favour of direct MongoDB integration**
+
+One of the major changes in 8.0.0 is the removal of Morphia in favour of a direct MongoDB integration. mangoo I/O now directly works with the native MongoDB Java Driver. Please check the documentation on how to handle persistence from now on.
 
 ## From 7.18.0 to 7.19.0
 This is a drop-in replacement.
