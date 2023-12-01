@@ -1,3 +1,13 @@
+## Version 8.1.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.0.0...8.1.0)
+
+* Switcher scheduler execution to virtual threads (svenkubiak)
+* Version bumps (svenkubiak)
+  * commons-io 2.15.0 -&gt; 2.16.0
+
 ## Version 8.0.0
 
 Released at 28.11.2023
