@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.0.0...8.1.0)
 
+* Added additional cache statistics to /@admin (svenkubiak)
 * Switched scheduler execution to virtual threads (svenkubiak)
 * Version bumps (svenkubiak)
   * commons-io 2.15.0 -&gt; 2.16.0
