@@ -6,6 +6,7 @@ Unreleased
 
 * Added additional cache statistics to /@admin (svenkubiak)
 * Switched scheduler execution to virtual threads (svenkubiak)
+* Switched cache handling from Guava to Caffeine (svenkubiak)
 * Version bumps (svenkubiak)
   * commons-io 2.15.0 -&gt; 2.16.0
 
