@@ -9,6 +9,8 @@ Unreleased
 * Switched cache handling from Guava to Caffeine (svenkubiak)
 * Version bumps (svenkubiak)
   * commons-io 2.15.0 -&gt; 2.16.0
+  * fure-core 0.3.1 -&gt; 0.4.0
+  * mockito-core 5.7.0 -&gt; 5.8.0
 
 ## Version 8.0.0
 
