@@ -5,6 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.0.0...8.1.0)
 
 * Added additional cache statistics to /@admin (svenkubiak)
+* Added additional cache retrieval method with fallback option (svenkubiak)
 * Switched scheduler execution to virtual threads (svenkubiak)
 * Switched cache handling from Guava to Caffeine (svenkubiak)
 * Version bumps (svenkubiak)
