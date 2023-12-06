@@ -73,15 +73,5 @@ Here are some used libraries and their purpose in mangoo I/O.
 **Support**   
 [https://github.com/svenkubiak/mangooio/issues](https://github.com/svenkubiak/mangooio/issues)  
 
-or
-
-[https://stackoverflow.com](https://stackoverflow.com) - use the tag "mangooio"
-
-**Apidocs**   
-[http://svenkubiak.github.io/mangooio/](http://svenkubiak.github.io/mangooio/)
-
-**Twitter**  
-[https://twitter.com/mangoo_io](https://twitter.com/mangoo_io)
-
 **Contact**  
 Security, Support, etc.: sk@svenkubiak.de
