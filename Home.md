@@ -13,22 +13,19 @@ Here are some key features of mangoo I/O in a nutshell:
 * Hot-Compiling development mode for high productivity
 * Straightforward persistence integration
 * Easy to use template engine
-* Super minimal use of Annotations
 * Dependency Injection
-* Deploy as FatJAR or ThinJAR
 * Simplified Caching
 * Build-in asynchronous email handling
-* Support for Web Sockets and Server-Sent Events
+* Support for Server-Sent Events
 * Simple and self-explaining form handling and validation
 * Plain scheduling for recurring tasks  
-* Build-in authentication and authorization
+* Build-in authentication
 * Programmatically routing configuration
 * Easy handling of JSON in- and output
 * Simple global or per request filters
 * Strong cryptography and enforced security
 * Build-in EventBus for asynchronous tasks
 * Administrative interface
-* Supports CORS
 * Build-in asset minification
 * Flexible testing tools
 * Simple Deployment and CI-Integration
@@ -41,26 +38,26 @@ Here are some used libraries and their purpose in mangoo I/O.
 
 * [Maven](https://maven.apache.org/) – Dependency management, built-system, packaging
 * [Undertow](http://undertow.io/) – Web Server
-* [mongoDB](https://www.mongodb.com/) – Persistence
+* [MongoDB](https://www.mongodb.com/) – Persistence
 * [Google Guice](https://github.com/google/guice) – Dependency injection
+* [Google Guava](https://github.com/google/guava) – EventBus
+* [Classgraph](https://github.com/classgraph/classgraph) – Classpath scanning
+* [Caffeine](https://github.com/ben-manes/caffeine) – Caching
 * [Log4j 2](http://logging.apache.org/log4j/2.x/) – Logging
-* [Ehcache](http://www.ehcache.org/) – Cacheing
 * [Freemarker](http://freemarker.org/) – Template engine
-* [Quartz Scheduler](http://www.quartz-scheduler.org/) – Scheduling
 * [Jackson](https://github.com/FasterXML/jackson), [JSONPath](https://github.com/jayway/JsonPath) – Handling JSON
 * [JUnit](http://junit.org/junit4/), [Mockito](http://site.mockito.org/) – Testing
-* [JBcrypt](http://www.mindrot.org/projects/jBCrypt/) – Strong hashing
-* [Bouncy Castle](https://www.bouncycastle.org/) – Strong cryptography
+* [Bouncy Castle](https://www.bouncycastle.org/) – Strong hashing and cryptography
 * And many more …
 
 ## By the numbers
 
-* 1.233 Sonar rules
-* 8.959 Lines of code
-* 2.843 Commits
-* 549 Unit tests
-* 5+ years development maturity
-* 294 cups of coffee (estimated)
+* 1.307 Sonar rules
+* 7.706 Lines of core code
+* 4.032 Commits
+* 547 Unit tests
+* 7+ years development maturity
+* 242 cups of coffee (estimated)
 
 ## Resources
 
