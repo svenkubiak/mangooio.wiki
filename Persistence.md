@@ -47,16 +47,16 @@ public DataService(Datastore datastore) {
 The datastore offers some useful methods for working with entites, e.g.
 
 ```java
-    findById(String id, Class<T> clazz);
-    findAll(Class<T> clazz);
-    countAll(Class<T> clazz);
-    save(Object object);
-    delete(Object object);
-    deleteAll(Class<T> clazz);
-    dropDatabase();
+findById(String id, Class<T> clazz);
+findAll(Class<T> clazz);
+countAll(Class<T> clazz);
+save(Object object);
+delete(Object object);
+deleteAll(Class<T> clazz);
+dropDatabase();
 ```
 
-For specific queries you can use the fluent Morphia API, using the query() method. See the following example:
+For specific queries you can use the fluent MongoDB API, using the query() method. See the following example:
 
 ```java
 List<Booking> bookings = datastore
