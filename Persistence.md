@@ -17,7 +17,7 @@ To setup a mongoDB connection use the follow configuration values
 		
 One important value is `mongo.embedded = true`. This will start an embedded mongoDB for local development and testing purposes. Make sure that this is set to false (default) on production environments.
 
-## Morphia
+## Entity configuration
 
 Morphia makes it easy to model the persitence objects. See the following example.
 
