@@ -1,4 +1,4 @@
-mangoo I/O comes with a ready-to-use integration into [mongoDB](https://www.mongodb.com/) and leverages [Morphia](https://morphia.dev/) as an ORM.
+mangoo I/O comes with a ready-to-use integration into [MongoDB](https://www.mongodb.com/).
 
 ## Configuration
 
