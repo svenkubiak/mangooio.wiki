@@ -1,4 +1,4 @@
-mangoo I/O ships with pre-configures Caches based on [Ehcache](http://www.ehcache.org/). To use the default cache in your application, simply inject the cache class.
+mangoo I/O ships with a pre-configured application Cache based on [Caffeine](https://github.com/ben-manes/caffeine). To use the cache in your application, simply inject the cache class.
 
 ```java
 @Inject
@@ -10,25 +10,23 @@ The cache offers some convenient functions for adding and removing values from t
 To use the cache, simply add or remove an entry by a specific key.
 
 ```java
-String foo = cache.get("myvalue");
+cache.put("foo", "bar);
 ```
-
-The default mangoo I/O cache has no expiration of entries. So you need to handle expiration yourself.
-
-#### Creating a custom cache
-
-mangoo I/O enables your to create custom caches according to your requirement. See the following example on how to register a custom cache.
 
 ```java
-
-CacheConfiguration<String, Object> configuration = CacheConfigurationBuilder
-    .newCacheConfigurationBuilder(String.class, Object.class, ResourcePoolsBuilder.heap(20000))
-    .withExpiry(Expirations.timeToLiveExpiration(Duration.of(10, TimeUnit.MINUTES)))
-    .build();
-
-Cache cache = Application.getInstance(CacheProvider.class).registerCacheConfiguration(CACHE_NAME, configuration);
+String value = cache.get("foo");
 ```
 
-This examples creates a cache with 20.000 entries and an expiration timeoout of 10 minutes.
+```java
+cache.remove("foo");
+```
 
-Probably a good place to do such a cache initialization is the [Bootstrap](https://github.com/svenkubiak/mangooio/wiki/Bootstrap) Class.
+The cache has a expiration of cache entry of 30 days after access. If you neither read or write a specific value of cache it will be evicted after 30 days.
+
+Besides population the cache as seen above, you can also use a get call incorporated by a fallback method
+
+```java
+cache.get("foo", v -> getValue());
+```
+
+This call will try to lookup the value fro key "foo" and if not found will call the method getValue, return that value and populate the cache with the returned value.
