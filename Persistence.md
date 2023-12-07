@@ -19,62 +19,63 @@ One important value is `mongo.embedded = true`. This will start an embedded mong
 
 ## Entity configuration
 
-Morphia makes it easy to model the persitence objects. See the following example.
+To map a Class to the persistence datastore, simply add the @Collection annotation to your Pojo
 
-	@Entity(value = "bookings", useDiscriminator = false)
-	public class Booking extends BaseModel implements Serializable {
-	    private static final long serialVersionUID = -6100120384019667578L;
-	
-	    @Reference
-	    private User user;
-	
-	    @Reference
-	    private Market market;
-	    
-	...
+```java
+@Collection(name = "people")
+public class Person extends Entity {
+...
+}
 
+```
 
-@Enity marks a Class as a mongoDB entity. Please refere to the Morphia documentation for more details.
+Extending Entity is optional, but provides you with method for getting the Id of the entity.
 
 ## Datastore
 
-Once the configuration is done and your models are mapped, you can start working using the Datastore.
+Once the configuration is done and your models are mapped, you can start working with the ready-to-use Datastore.
 
-    private final Datastore datastore;
+```java
+private final Datastore datastore;
 
-    @Inject
-    public DataService(Datastore datastore) {
-        Objects.requireNonNull(datastore, "datastore can not be null");
-        datastore.ensureIndexes();
-    }
+@Inject
+public DataService(Datastore datastore) {
+    this.datastore = Objects.requireNonNull(datastore, "datastore can not be null");
+}
+```
 
-The datastore already offers some useful methods for working with entites, e.g.
+The datastore offers some useful methods for working with entites, e.g.
 
-    <T extends Object> T findById(String id, Class<T> clazz);
-    <T extends Object> List<T> findAll(Class<T> clazz);
-    <T extends Object> long countAll(Class<T> clazz);
-    void save(Object object);
-    void delete(Object object);
-    <T extends Object> void deleteAll(Class<T> clazz);
-    void dropDatabase();
+```java
+    findById(String id, Class<T> clazz);
+    findAll(Class<T> clazz);
+    countAll(Class<T> clazz);
+    save(Object object);
+    delete(Object object);
+    deleteAll(Class<T> clazz);
+    dropDatabase();
+```
 
 For specific queries you can use the fluent Morphia API, using the query() method. See the following example:
 
-	datastore.query().find(Booking.class)
-                .filter(Filters.gte("booked", fromDate),
-                        Filters.lte("booked", toDate))
-                .iterator()
-                .toList();
-                
+```java
+List<Booking> bookings = datastore
+          .query(Booking.class)
+          .find(and(gte("booked", fromDate), lte("booked", toDate)))
+          .into(bookings);
+```
+             
 ## Multiple connections/users
 
 If you want to setup multiple connection with e.g. multiple users, you need to slightly change the way you retrieve the datastore.
 
-    @Inject
-    public DataService(DatastoreProvider datastoreProvider) {
-        Objects.requireNonNull(datastoreProvider, "datastoreProvider can not be null");
-        datastore = datastoreProvider.getDatastore("readonly");
-    }
+```java
+@Inject
+public DataService(DatastoreProvider datastoreProvider) {
+    Objects.requireNonNull(datastoreProvider, "datastoreProvider can not be null");
+    datastore = datastoreProvider.getDatastore("readonly");
+}
+```
 
 The passed "readonly" string matches a prefix that you can setup in your configuration.
 
