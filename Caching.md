@@ -21,7 +21,7 @@ String value = cache.get("foo");
 cache.remove("foo");
 ```
 
-The cache has a expiration of cache entry of 30 days after access. If you neither read or write a specific value of cache it will be evicted after 30 days.
+The cache has a expiration of of 30 days after access. So, if you neither read or write a specific value of the cache it will be evicted after 30 days.
 
 Besides population the cache as seen above, you can also use a get call incorporated by a fallback method
 
