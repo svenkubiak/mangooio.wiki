@@ -26,7 +26,7 @@ The cache has a expiration of of 30 days after access. So, if you neither read o
 Besides population the cache as seen above, you can also use a get call incorporated by a fallback method
 
 ```java
-cache.get("foo", v -> getValue());
+String value = cache.get("foo", v -> getValue());
 ```
 
-This call will try to lookup the value fro key "foo" and if not found will call the method getValue, return that value and populate the cache with the returned value.
+This call will try to lookup the value from key "foo" and if not found will call the method getValue(), return that value and populate the cache with the returned value.
