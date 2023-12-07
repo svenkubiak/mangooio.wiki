@@ -15,9 +15,9 @@ public class InfoJob {
 
 The "at" parameter configures the repeating of the task. You can either use
 
-s = seconds ("Every 5s")
-m = minutes ("Every 15m")
-h = hours ("Every 4h")
+* s = seconds ("Every 5s")
+* m = minutes ("Every 15m")
+* h = hours ("Every 4h")
 
 ## Cron task
 
