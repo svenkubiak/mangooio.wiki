@@ -12,6 +12,7 @@ Unreleased
   * commons-io 2.15.0 -&gt; 2.16.0
   * fure-core 0.3.1 -&gt; 0.4.0
   * mockito-core 5.7.0 -&gt; 5.8.0
+  * commons-validator 1.7 -&gt; 1.8
 
 ## Version 8.0.0
 
