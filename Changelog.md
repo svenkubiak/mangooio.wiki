@@ -1,6 +1,6 @@
 ## Version 8.1.0
 
-Unreleased
+Released at 19.12.2023
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.0.0...8.1.0)
 
@@ -13,6 +13,7 @@ Unreleased
   * fury-core 0.3.1 -&gt; 0.4.1
   * mockito-core 5.7.0 -&gt; 5.8.0
   * commons-validator 1.7 -&gt; 1.8
+  * guava 32.1.3-jre -&gt; 33.0.0-jre
 
 ## Version 8.0.0
 
