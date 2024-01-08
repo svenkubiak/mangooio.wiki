@@ -1,3 +1,14 @@
+## Version 8.2.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.1.0...8.2.0)
+
+* Added new event bus based on reactive streams (svenkubiak)
+* Version bumps (svenkubiak)
+  * log4j 2.22.0 -&gt; 2.22.1
+  * jackson 2.16.0 -&gt; 2.16.1
+
 ## Version 8.1.0
 
 Released at 19.12.2023
