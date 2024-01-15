@@ -9,6 +9,7 @@ Unreleased
 * Version bumps (svenkubiak)
   * log4j 2.22.0 -&gt; 2.22.1
   * jackson 2.16.0 -&gt; 2.16.1
+  * mockito-core 5.8.0 -&gt; 5.9.0
 
 ## Version 8.1.0
 
