@@ -1,3 +1,6 @@
+## From 8.1.0 to 8.2.0
+This is a drop-in replacement.
+
 ## From 8.0.0 to 8.1.0
 This is a drop-in replacement.
 
