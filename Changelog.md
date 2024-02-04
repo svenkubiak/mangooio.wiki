@@ -6,6 +6,7 @@ Unreleased
 
 * Version bumps (svenkubiak)
   * mockito-core 5.9.0 -&gt; 5.10.0
+  * junit 5.10.1 -&gt; 5.10.2
 
 ## Version 8.2.0
 
