@@ -8,7 +8,8 @@ Unreleased
   * mockito-core 5.9.0 -&gt; 5.10.0
   * junit 5.10.1 -&gt; 5.10.2
   * commons-codec 1.16.0 -&gt; 1.16.1
-  * undertow-core 2.3.10.Final -&gt; 2.3.11.Final
+  * undertow-core 2.3.10.Final -&gt; 2.3.12.Final
+  * log4j 2.22.1 -&gt; 2.23.0
 
 ## Version 8.2.0
 
