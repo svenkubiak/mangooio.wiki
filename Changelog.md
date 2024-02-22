@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.2.0...8.3.0)
 
+* Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mockito-core 5.9.0 -&gt; 5.10.0
   * junit 5.10.1 -&gt; 5.10.2
