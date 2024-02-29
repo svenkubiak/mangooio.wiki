@@ -5,6 +5,8 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.3.0...8.4.0)
 
 * Sonar refactorings (svenkubiak)
+* Version bumps (svenkubiak)
+  * mongodb-driver-sync 4.11.1 -&gt; 5.0.0
 
 ## Version 8.3.0
 
