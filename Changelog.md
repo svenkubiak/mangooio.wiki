@@ -7,6 +7,7 @@ Unreleased
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 4.11.1 -&gt; 5.0.0
+  * commons-compress 1.26.0 -&gt; 1.26.1
 
 ## Version 8.3.0
 
