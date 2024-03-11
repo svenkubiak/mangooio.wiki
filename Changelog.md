@@ -8,6 +8,7 @@ Unreleased
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 4.11.1 -&gt; 5.0.0
   * commons-compress 1.26.0 -&gt; 1.26.1
+  * log4j 2.23.0 -&gt; 2.23.1
 
 ## Version 8.3.0
 
