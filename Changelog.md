@@ -11,6 +11,7 @@ Unreleased
   * commons-compress 1.26.0 -&gt; 1.26.1
   * log4j 2.23.0 -&gt; 2.23.1
   * guava 33.0.0-jre -&gt; 33.1.0-jre
+  * commons-io 2.15.1 -&gt; 2.16.0
 
 ## Version 8.3.0
 
