@@ -4,6 +4,11 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.4.0...8.5.0)
 
+* Sonar refactorings (svenkubiak)
+* Version bumps (svenkubiak)
+  * mongodb-driver-sync 5.0.0 -&gt; 5.0.1
+  * classgraph 4.8.168 -&gt; 4.8.170
+
 ## Version 8.4.0
 
 Released at 02.04.2024
