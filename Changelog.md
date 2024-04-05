@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.4.0...8.5.0)
 
+* Added additional method for database quering (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.0 -&gt; 5.0.1
