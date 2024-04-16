@@ -6,6 +6,7 @@ Unreleased
 
 * Added additional methods for database quering (svenkubiak)
 * Added additional failsafe when task is scheduled (svenkubiak)
+* Added @Indexed annotation for field indexing (svenkubiak)
 * Updated admin dashboard to latest version of bulma (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
