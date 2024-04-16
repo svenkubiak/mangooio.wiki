@@ -6,6 +6,7 @@ Unreleased
 
 * Added additional methods for database quering (svenkubiak)
 * Added additional failsafe when task is scheduled (svenkubiak)
+* Updated admin dashboard to latest version of bulma (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.0 -&gt; 5.0.1
