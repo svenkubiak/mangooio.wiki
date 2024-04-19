@@ -8,6 +8,7 @@ Unreleased
 * Added additional failsafe when task is scheduled (svenkubiak)
 * Added @Indexed annotation for field indexing (svenkubiak)
 * Updated admin dashboard to latest version of bulma (svenkubiak)
+* Fix bug that set the wrong cache value when using expiry (svenkubiak)
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.0 -&gt; 5.0.1
