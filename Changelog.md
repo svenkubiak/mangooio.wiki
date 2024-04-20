@@ -12,8 +12,9 @@ Unreleased
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.0 -&gt; 5.0.1
-  * classgraph 4.8.168 -&gt; 4.8.171
+  * classgraph 4.8.168 -&gt; 4.8.172
   * bouncycastle 1.77 -&gt; 1.78.1
+  * undertow-core 2.3.12.Final -&gt; 2.3.13.Final
 
 ## Version 8.4.0
 
