@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.4.0...8.5.0)
 
+* Reduced start-up time by around 50% (svenkubiak)
 * Added additional methods for database quering (svenkubiak)
 * Added additional failsafe when task is scheduled (svenkubiak)
 * Added @Indexed annotation for field indexing (svenkubiak)
