@@ -5,6 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.5.0...8.6.0)
 
 * Added scheduler overview page in @admin area
+* Remove logger overview page in @admin area
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.1 -&gt; 5.1.0
