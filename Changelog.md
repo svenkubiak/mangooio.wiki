@@ -1,3 +1,14 @@
+## Version 8.6.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.5.0...8.6.0)
+
+* Added scheduler overview page in @admin area
+* Sonar refactorings (svenkubiak)
+* Version bumps (svenkubiak)
+  * mongodb-driver-sync 5.0.1 -&gt; 5.1.0
+
 ## Version 8.5.0
 
 Released at 28.04.2024
