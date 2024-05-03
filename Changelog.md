@@ -9,6 +9,7 @@ Unreleased
 * Sonar refactorings (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.1 -&gt; 5.1.0
+  * guava-jre 33.1.0-jre -&gt; 33.2.0-jre
 
 ## Version 8.5.0
 
