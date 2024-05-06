@@ -10,6 +10,7 @@ Unreleased
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.0.1 -&gt; 5.1.0
   * guava-jre 33.1.0-jre -&gt; 33.2.0-jre
+  * jackson 2.17.0 -&gt; 2.17.1
 
 ## Version 8.5.0
 
