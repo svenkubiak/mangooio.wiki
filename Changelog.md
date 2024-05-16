@@ -14,6 +14,7 @@ Unreleased
   * jackson 2.17.0 -&gt; 2.17.1
   * pretty-time 5.0.7.Final -&gt; 5.0.8.Final
   * mockito-core 5.11.0 -&gt; 5.12.0
+  * commong-logging 1.3.1 -&gt; 1.3.2
 
 ## Version 8.5.0
 
