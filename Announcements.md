@@ -1,3 +1,9 @@
+## mangoo I/O 8.6.0 has been released
+##### 28.04.2024
+
+I am very pleased to announce the availability of mangoo I/O 8.6.0. This is a maintenance release with minor bug fixes and version bumps.
+Please note that due to a release error, the actual release is 8.6.1.
+
 ## mangoo I/O 8.5.0 has been released
 ##### 28.04.2024
 
