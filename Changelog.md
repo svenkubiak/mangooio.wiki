@@ -5,7 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.6.0...8.7.0)
 
 * Version bumps (svenkubiak)
-
+  * commong-validator 1.8.0 -&gt; 1.9.0
 
 ## Version 8.6.0
 
