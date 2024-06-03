@@ -6,6 +6,8 @@ Unreleased
 
 * Version bumps (svenkubiak)
   * commons-validator 1.8.0 -&gt; 1.9.0
+  * guava 33.2.0-jre -&gt; 33.2.1-jre
+  * freemarker 2.3.32 -> 2.3.33
 
 ## Version 8.6.0
 
