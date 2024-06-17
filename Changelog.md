@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.6.0...8.7.0)
 
+* Updated design of default error pages (svenkubiak)
 * Version bumps (svenkubiak)
   * commons-validator 1.8.0 -&gt; 1.9.0
   * guava 33.2.0-jre -&gt; 33.2.1-jre
