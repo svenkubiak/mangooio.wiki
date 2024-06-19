@@ -10,6 +10,7 @@ Unreleased
   * guava 33.2.0-jre -&gt; 33.2.1-jre
   * freemarker 2.3.32 -&gt; 2.3.33
   * mongodb-driver-sync 5.1.0 -&gt; 5.1.1
+  * classgraph 4.8.173 -&gt; 4.8.174
 
 ## Version 8.6.0
 
