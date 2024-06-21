@@ -1,6 +1,6 @@
 ## Version 8.7.0
 
-Unreleased
+Released at 21.06.2024
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.6.0...8.7.0)
 
@@ -11,6 +11,7 @@ Unreleased
   * freemarker 2.3.32 -&gt; 2.3.33
   * mongodb-driver-sync 5.1.0 -&gt; 5.1.1
   * classgraph 4.8.173 -&gt; 4.8.174
+  * undertow-core 2.3.13.Final -&gt; 2.3.14.Final
 
 ## Version 8.6.0
 
