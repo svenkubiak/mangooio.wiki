@@ -1,3 +1,12 @@
+## Version 8.8.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.7.0...8.8.0)
+
+* Version bumps (svenkubiak)
+  * pretty-time 5.0.8.Final -&gt; 5.0.9.Final
+
 ## Version 8.7.0
 
 Released at 21.06.2024
