@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.7.0...8.8.0)
 
+* Added utils method to generate a UUIDv5 in CodecUtils (svenkubiak)
 * Version bumps (svenkubiak)
   * pretty-time 5.0.8.Final -&gt; 5.0.9.Final
 
