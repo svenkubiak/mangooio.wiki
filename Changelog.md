@@ -8,7 +8,8 @@ Unreleased
 * Version bumps (svenkubiak)
   * pretty-time 5.0.8.Final -&gt; 5.0.9.Final
   * jackson 2.17.1 -&gt; 2.17.2
-  * commons-code 1.17.0 -&gt; 1.17.1
+  * commons-codec 1.17.0 -&gt; 1.17.1
+  * undertow-core 2.3.14.Final -&gt; 2.3.15.Final
 
 ## Version 8.7.0
 
