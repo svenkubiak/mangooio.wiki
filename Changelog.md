@@ -11,6 +11,7 @@ Unreleased
   * commons-codec 1.17.0 -&gt; 1.17.1
   * undertow-core 2.3.14.Final -&gt; 2.3.15.Final
   * commons-lang3 3.14.0 -&gt; 3.15.0
+  * fury-core 0.4.1 -&gt; 0.6.0
 
 ## Version 8.7.0
 
