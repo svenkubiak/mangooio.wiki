@@ -5,6 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.8.0...8.9.0)
 
 * Version bumps (svenkubiak)
+  * fury-core 0.6.0 -&gt; 0.7.0
 
 ## Version 8.8.0
 
