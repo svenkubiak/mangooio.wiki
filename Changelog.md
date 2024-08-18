@@ -7,6 +7,11 @@ Unreleased
 * Added additional response methods for default templates without rendering (svenkubiak)
 * Version bumps (svenkubiak)
   * fury-core 0.6.0 -&gt; 0.7.0
+  * guava 33.2.1-jre -&gt; 33.3.0-jre
+  * commons-compress 1.26.2 -&gt; 1.27.0
+  * commons-lang 3.15.0 -&gt; 3.16.0
+  * mongodb-driver-sync 5.1.2 -&gt; 5.1.3
+  * awaitility 4.2.1 -&gt; 4.2.2
 
 ## Version 8.8.0
 
