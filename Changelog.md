@@ -12,6 +12,8 @@ Unreleased
   * commons-lang 3.15.0 -&gt; 3.16.0
   * mongodb-driver-sync 5.1.2 -&gt; 5.1.3
   * awaitility 4.2.1 -&gt; 4.2.2
+  * commons-compress 1.27.0 -&gt; 1.27.1
+  * classgraph 4.8.174 -&gt; 4.8.175
 
 ## Version 8.8.0
 
