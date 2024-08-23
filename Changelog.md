@@ -14,6 +14,7 @@ Unreleased
   * awaitility 4.2.1 -&gt; 4.2.2
   * commons-compress 1.27.0 -&gt; 1.27.1
   * classgraph 4.8.174 -&gt; 4.8.175
+  * undertow-core 2.3.15.Final -&gt; 2.3.16.Final
 
 ## Version 8.8.0
 
