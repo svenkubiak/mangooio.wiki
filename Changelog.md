@@ -5,6 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.8.0...8.9.0)
 
 * Added additional response methods for default templates without rendering (svenkubiak)
+* Added an option to pass an auth origin parameter to the default /login redirect (svenkubiak)
 * Version bumps (svenkubiak)
   * fury-core 0.6.0 -&gt; 0.7.0
   * guava 33.2.1-jre -&gt; 33.3.0-jre
