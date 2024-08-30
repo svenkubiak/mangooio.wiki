@@ -4,6 +4,8 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.8.0...8.9.0)
 
+* Added sanity checks for multiple mappings with the same URL (svenkubiak)
+* Added new JSON error response method (svenkubiak)
 * Added additional response methods for default templates without rendering (svenkubiak)
 * Added an option to pass an auth origin parameter to the default /login redirect (svenkubiak)
 * Added a method for dropping all indexes of all collections in the connected database (svenkubiak)
