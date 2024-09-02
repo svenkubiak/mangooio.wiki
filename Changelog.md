@@ -4,7 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.8.0...8.9.0)
 
-* Added sanity checks for multiple mappings with the same URL (svenkubiak)
+* Added sanity checks on application startup for multiple mappings with the same URL (svenkubiak)
 * Added new JSON error response method (svenkubiak)
 * Added additional response methods for default templates without rendering (svenkubiak)
 * Added an option to pass an auth origin parameter to the default /login redirect (svenkubiak)
@@ -18,7 +18,7 @@ Unreleased
   * awaitility 4.2.1 -&gt; 4.2.2
   * commons-compress 1.27.0 -&gt; 1.27.1
   * classgraph 4.8.174 -&gt; 4.8.175
-  * undertow-core 2.3.15.Final -&gt; 2.3.16.Final
+  * undertow-core 2.3.15.Final -&gt; 2.3.17.Final
   * freemarker-java8 2.1.0 -&gt; 3.0.0
 
 ## Version 8.8.0
