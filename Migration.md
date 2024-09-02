@@ -26,7 +26,7 @@ This is a drop-in replacement.
 This is a drop-in replacement.
 
 ## From 7.19.0 to 8.0.0
-mangoo I/O 8.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading to 7.x:
+mangoo I/O 8.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading from 7.x:
 
 **Java 21**
 
