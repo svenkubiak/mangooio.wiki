@@ -1,3 +1,12 @@
+## Version 8.10.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.9.0...8.10.0)
+
+* Version bumps (svenkubiak)
+  * mongodb-driver-sync 5.13.0 -&gt; 5.14.0
+
 ## Version 8.9.0
 
 Released at 02.09.2024
