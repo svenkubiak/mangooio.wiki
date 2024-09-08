@@ -7,6 +7,7 @@ Unreleased
 * Removed external (web) dependency for generating QR code in @admin (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.13.0 -&gt; 5.14.0
+  * log4j 2.23.1 -&gt; 2.24.0
 
 ## Version 8.9.0
 
