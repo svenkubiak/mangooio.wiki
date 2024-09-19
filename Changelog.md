@@ -10,6 +10,7 @@ Unreleased
   * log4j 2.23.1 -&gt; 2.24.0
   * fury-core 0.7.0 -&gt; 0.7.1
   * classgraph 4.8.175 -&gt; 4.8.176
+  * commons-io 2.16.1 -&gt; 2.17.0
 
 ## Version 8.9.0
 
