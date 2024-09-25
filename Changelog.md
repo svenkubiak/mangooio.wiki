@@ -13,6 +13,8 @@ Unreleased
   * classgraph 4.8.175 -&gt; 4.8.176
   * commons-io 2.16.1 -&gt; 2.17.0
   * guava 33.3.0-jre -&gt; 33.3.1-jre
+  * mongodb-driver-sync 5.1.4 -&gt; 5.2.0
+  * junit 5.11.0 -&gt; 5.11.1 
 
 ## Version 8.9.0
 
