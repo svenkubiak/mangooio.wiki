@@ -10,7 +10,7 @@ Unreleased
   * mongodb-driver-sync 5.13.0 -&gt; 5.14.0
   * log4j 2.23.1 -&gt; 2.24.0
   * fury-core 0.7.0 -&gt; 0.7.1
-  * classgraph 4.8.175 -&gt; 4.8.176
+  * classgraph 4.8.175 -&gt; 4.8.177
   * commons-io 2.16.1 -&gt; 2.17.0
   * guava 33.3.0-jre -&gt; 33.3.1-jre
   * mongodb-driver-sync 5.1.4 -&gt; 5.2.0
