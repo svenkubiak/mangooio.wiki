@@ -1,6 +1,6 @@
 ## Version 8.10.0
 
-Unreleased
+Released at 04.10.2024
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.9.0...8.10.0)
 
