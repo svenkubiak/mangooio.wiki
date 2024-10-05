@@ -1,3 +1,12 @@
+## Version 8.12.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.10.0...8.11.0)
+
+* Version bumps (svenkubiak)
+  * junit 5.11.1 -&gt; 5.11.2
+
 ## Version 8.10.0
 
 Released at 04.10.2024
