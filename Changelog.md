@@ -1,4 +1,4 @@
-## Version 8.12.0
+## Version 8.11.0
 
 Unreleased
 
@@ -6,6 +6,7 @@ Unreleased
 
 * Version bumps (svenkubiak)
   * junit 5.11.1 -&gt; 5.11.2
+  * fury-core 0.7.1 -&gt; 0.8.0
 
 ## Version 8.10.0
 
