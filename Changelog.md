@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.10.0...8.11.0)
 
+* Added option to make an index unique via @Indexed annotation (svenkubiak)
 * Version bumps (svenkubiak)
   * junit 5.11.1 -&gt; 5.11.2
   * fury-core 0.7.1 -&gt; 0.8.0
