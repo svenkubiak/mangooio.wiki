@@ -6,6 +6,7 @@ Unreleased
 
 * Added option to make an index unique via @Indexed annotation (svenkubiak)
 * Version bumps (svenkubiak)
+  * undertow-core 2.3.17.Final -&gt; 2.3.18.Final
   * junit 5.11.1 -&gt; 5.11.2
   * fury-core 0.7.1 -&gt; 0.8.0
 
