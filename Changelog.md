@@ -9,6 +9,8 @@ Unreleased
   * undertow-core 2.3.17.Final -&gt; 2.3.18.Final
   * junit 5.11.1 -&gt; 5.11.3
   * fury-core 0.7.1 -&gt; 0.8.0
+  * jackson-databind 2.18.0 -&gt; 2.18.1
+  * cactoos 0.56.0 -&gt; 0.56.1
 
 ## Version 8.10.0
 
