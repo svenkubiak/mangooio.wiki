@@ -11,6 +11,7 @@ Unreleased
   * fury-core 0.7.1 -&gt; 0.8.0
   * jackson-databind 2.18.0 -&gt; 2.18.1
   * cactoos 0.56.0 -&gt; 0.56.1
+  * bouncy-castle 1.78.1 -&gt; 1.79
 
 ## Version 8.10.0
 
