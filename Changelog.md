@@ -1,3 +1,14 @@
+## Version 9.0.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/8.11.0...9.0.0)
+
+* [#601](https://github.com/svenkubiak/mangooio/issues/601) Removed Basic HTTP authentication (svenkubiak)
+* [#591](https://github.com/svenkubiak/mangooio/issues/591) Refactored Response class (svenkubiak)
+* [#588](https://github.com/svenkubiak/mangooio/issues/588) Removed @admin/health endpoint (svenkubiak)
+* [#576](https://github.com/svenkubiak/mangooio/issues/588) Removed all deprecated classes and methods (svenkubiak)
+
 ## Version 8.11.0
 
 Released at 04.11.2024
