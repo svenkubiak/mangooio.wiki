@@ -8,6 +8,7 @@ Unreleased
 * [#591](https://github.com/svenkubiak/mangooio/issues/591) Refactored Response class (svenkubiak)
 * [#588](https://github.com/svenkubiak/mangooio/issues/588) Removed @admin/health endpoint (svenkubiak)
 * [#576](https://github.com/svenkubiak/mangooio/issues/588) Removed all deprecated classes and methods (svenkubiak)
+* Switched to new Paseto library and upgraded to Paseto v4 (svenkubiak)
 
 ## Version 8.11.0
 
