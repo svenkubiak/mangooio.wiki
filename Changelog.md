@@ -8,6 +8,8 @@ Unreleased
 * [#591](https://github.com/svenkubiak/mangooio/issues/591) Refactored Response class (svenkubiak)
 * [#588](https://github.com/svenkubiak/mangooio/issues/588) Removed @admin/health endpoint (svenkubiak)
 * [#576](https://github.com/svenkubiak/mangooio/issues/588) Removed all deprecated classes and methods (svenkubiak)
+* Upgraded SHA hashing to SHA3-512 (svenkubiak)
+* Increase iterations, memory, and parallelism of Argon2 hashing (svenkubiak)
 * Switched to new Paseto library and upgraded to Paseto v4 (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.2.0 -&gt; 5.2.1
