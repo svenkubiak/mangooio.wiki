@@ -15,6 +15,7 @@ Unreleased
   * mongodb-driver-sync 5.2.0 -&gt; 5.2.1
   * fury-core 0.8.0 -&gt; 0.9.0
   * classgraph 4.8.177 -&gt; 4.8.179
+  * greenmail 2.1.0 -&gt; 2.1.1
 
 ## Version 8.11.0
 
