@@ -12,6 +12,7 @@ Unreleased
 * Increase iterations, memory, and parallelism of Argon2 hashing (svenkubiak)
 * Switched to new Paseto library and upgraded to Paseto v4 (svenkubiak)
 * Removed searchbar and table sorter from @admin dashboard (svenkubiak)
+* Added new TokenFilter to handle easy API authentication handling (svenkubiak)
 * Version bumps (svenkubiak)
   * mongodb-driver-sync 5.2.0 -&gt; 5.2.1
   * fury-core 0.8.0 -&gt; 0.9.0
