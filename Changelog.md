@@ -19,6 +19,7 @@ Unreleased
   * classgraph 4.8.177 -&gt; 4.8.179
   * greenmail 2.1.0 -&gt; 2.1.1
   * commons-io 2.17.0 -&gt; 2.18.0
+  * log4j 2.24.1 -&gt; 2.24.2
 
 ## Version 8.11.0
 
