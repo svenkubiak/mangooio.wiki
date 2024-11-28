@@ -8,6 +8,8 @@ Unreleased
 * [#591](https://github.com/svenkubiak/mangooio/issues/591) Refactored Response class (svenkubiak)
 * [#588](https://github.com/svenkubiak/mangooio/issues/588) Removed @admin/health endpoint (svenkubiak)
 * [#576](https://github.com/svenkubiak/mangooio/issues/588) Removed all deprecated classes and methods (svenkubiak)
+* Switched from props based configuration yaml based configuration (svenkubiak)
+* Added copy-to-clipboard function to @admin dashboard (svenkubiak)
 * Upgraded SHA hashing to SHA3-512 (svenkubiak)
 * Increase iterations, memory, and parallelism of Argon2 hashing (svenkubiak)
 * Switched to new Paseto library and upgraded to Paseto v4 (svenkubiak)
