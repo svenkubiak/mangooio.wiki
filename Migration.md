@@ -1,3 +1,15 @@
+## From 8.11.0 to 9.0.0
+mangoo I/O 9.0.0 is a major release and contains code that will break API compatibility. These are the changes you need to consider when upgrading from 8.x:
+
+**Removed Basic HTTP authentication**
+
+The basic HTTP authentication that came with mangoo I/O bas been removed. This should be done in a HTTP Proxy in front of your application.
+
+**Refactored Response class**
+
+The Response class and the handling of a response in a controller has been changed. 
+
+
 ## From 8.10.0 to 8.11.0
 This is a drop-in replacement.
 
