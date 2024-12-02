@@ -7,8 +7,7 @@ The basic HTTP authentication that came with mangoo I/O bas been removed. This s
 
 **Refactored Response class**
 
-The Response class and the handling of a response in a controller has been changed. 
-
+The Response class and the handling of a response in a controller has been changed. Previously when a Response was returned in a controller, mangoo I/O automatically looked up the corresponding .ftl template and rendered it. No when returning a Response.ok() it returns an empty response. Rendering only takes place when calling Response.ok().render() or when passing a variable to the template via Response.ok().render ("foo", "bar").
 
 ## From 8.10.0 to 8.11.0
 This is a drop-in replacement.
