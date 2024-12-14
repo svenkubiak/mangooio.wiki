@@ -1,3 +1,13 @@
+## Version 9.1.0
+
+Released at 04.11.2024
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.0.0...9.1.0)
+
+* Version bumps (svenkubiak)
+  * log4j 2.24.2 -&gt; 2.24.3
+  * freemarker-java8 3.0.0 -&gt; 3.0.1
+
 ## Version 9.0.0
 
 Released at 10.12.2024
