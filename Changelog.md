@@ -7,6 +7,8 @@ Unreleased
 * Version bumps (svenkubiak)
   * log4j 2.24.2 -&gt; 2.24.3
   * freemarker-java8 3.0.0 -&gt; 3.0.1
+  * junit 5.11.3 -&gt; 5.11.4
+  * guava 33.3.1-jre -&gt; 33.4.0-jre
 
 ## Version 9.0.0
 
