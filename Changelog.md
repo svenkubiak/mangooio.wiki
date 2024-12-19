@@ -5,7 +5,7 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.0.0...9.1.0)
 
 * Fixed bug in CodecUtils that generated the same uuid (svenkubiak)
-* Fixed potential NPE in LocaleHanlder (svenkubiak)
+* Fixed potential NPE in LocaleHandler (svenkubiak)
 * Version bumps (svenkubiak)
   * log4j 2.24.2 -&gt; 2.24.3
   * freemarker-java8 3.0.0 -&gt; 3.0.1
