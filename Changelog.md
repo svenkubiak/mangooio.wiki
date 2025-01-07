@@ -5,6 +5,8 @@ Unreleased
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.0.0...9.1.0)
 
 * Fixed bug in CodecUtils that generated the same uuid (svenkubiak)
+* Fixed bug that did not send the correct cookie when rememberMe was 'true' (svenkubiak)
+* Fixed bug that send the authentication cookie on every request after valid authentication (svenkubiak)
 * Fixed potential NPE in LocaleHandler (svenkubiak)
 * Version bumps (svenkubiak)
   * log4j 2.24.2 -&gt; 2.24.3
