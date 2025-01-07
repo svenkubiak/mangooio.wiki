@@ -14,7 +14,7 @@ Unreleased
   * freemarker 2.3.33 -&gt; 2.3.34
   * junit 5.11.3 -&gt; 5.11.4
   * guava 33.3.1-jre -&gt; 33.4.0-jre
-  * commond-codec 1.17.1 -&gt; 1.17.2
+  * commons-codec 1.17.1 -&gt; 1.17.2
 
 ## Version 9.0.0
 
