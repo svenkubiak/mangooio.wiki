@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.0.0...9.1.0)
 
+* Added handling of boolean request and URL parameter (svenkubiak)
 * Fixed bug in CodecUtils that generated the same uuid (svenkubiak)
 * Fixed bug that did not send the correct cookie when rememberMe was 'true' (svenkubiak)
 * Fixed bug that send the authentication cookie on every request after valid authentication (svenkubiak)
