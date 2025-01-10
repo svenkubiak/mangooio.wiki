@@ -16,6 +16,7 @@ Unreleased
   * junit 5.11.3 -&gt; 5.11.4
   * guava 33.3.1-jre -&gt; 33.4.0-jre
   * commons-codec 1.17.1 -&gt; 1.17.2
+  * re2j 1.7 -&gt; 1.8
 
 ## Version 9.0.0
 
