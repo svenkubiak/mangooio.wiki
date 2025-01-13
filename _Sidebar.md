@@ -1,5 +1,4 @@
 * [Home](https://github.com/svenkubiak/mangooio/wiki)
-* [Announcements](https://github.com/svenkubiak/mangooio/wiki/Announcements)
 * [Changelog](https://github.com/svenkubiak/mangooio/wiki/Changelog)
 * [Migrations](https://github.com/svenkubiak/mangooio/wiki/Migration)
 
