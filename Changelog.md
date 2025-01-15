@@ -1,3 +1,13 @@
+## Version 9.2.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.1.0...9.2.0)
+
+* Version bumps (svenkubiak)
+  * bouncy-castle 1.79 -&gt; 1.80
+
+
 ## Version 9.1.0
 
 Released at 13.01.2025
