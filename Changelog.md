@@ -6,7 +6,7 @@ Unreleased
 
 * Version bumps (svenkubiak)
   * bouncy-castle 1.79 -&gt; 1.80
-
+  * caffeine 3.1.8 -&gt; 3.2.0
 
 ## Version 9.1.0
 
