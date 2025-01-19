@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.1.0...9.2.0)
 
+* Added .notModified() to Response class (svenkubiak)
 * Version bumps (svenkubiak)
   * bouncy-castle 1.79 -&gt; 1.80
   * caffeine 3.1.8 -&gt; 3.2.0
