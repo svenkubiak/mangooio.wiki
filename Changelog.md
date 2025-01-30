@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.1.0...9.2.0)
 
+* Fixed an issue where the default messages.properties was not loaded (svenkubiak)
 * Added .notModified() to Response class (svenkubiak)
 * Version bumps (svenkubiak)
   * bouncy-castle 1.79 -&gt; 1.80
