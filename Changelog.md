@@ -4,9 +4,10 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.1.0...9.2.0)
 
-* Fixed an issue where the default messages.properties was not loaded (svenkubiak)
+* Added parsing of a default value from an arg{} config value (svenkubiak)
 * Added cleaner handling of authentication when using mfa (svenkubiak)
 * Added .notModified() to Response class (svenkubiak)
+* Fixed an issue where the default messages.properties was not loaded (svenkubiak)
 * Version bumps (svenkubiak)
   * bouncy-castle 1.79 -&gt; 1.80
   * caffeine 3.1.8 -&gt; 3.2.0
