@@ -1,6 +1,6 @@
 ## Version 9.2.0
 
-Unreleased
+Released at 11.02.2025
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.1.0...9.2.0)
 
