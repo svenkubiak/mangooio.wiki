@@ -1,3 +1,12 @@
+## Version 9.3.0
+
+Unreleased
+
+[Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.2.0...9.3.0)
+
+* Version bumps (svenkubiak)
+  * snakeyaml 2.3 -&gt; 2.4
+
 ## Version 9.2.0
 
 Released at 11.02.2025
