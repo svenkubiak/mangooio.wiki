@@ -4,6 +4,7 @@ Unreleased
 
 [Full Changelog](https://github.com/svenkubiak/mangooio/compare/9.2.0...9.3.0)
 
+* Added utility method to retrieve all configured translations / resource bundles (svenkubiak)
 * Version bumps (svenkubiak)
   * snakeyaml 2.3 -&gt; 2.4
   * fury-core 0.9.0 -&gt; 0.10.0
